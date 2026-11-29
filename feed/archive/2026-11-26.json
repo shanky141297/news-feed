@@ -1,7 +1,174 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-26T06:53:13Z",
+  "lastUpdated": "2026-11-26T18:51:02Z",
   "entries": [
+    {
+      "id": "2026-11-26-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-11-26",
+      "generatedAt": "2026-11-26T18:51:02Z",
+      "title": "Evening Briefing · 26 November 2026",
+      "artifactUrl": "https://claude.ai/artifact/CEJs914utS8LqeCqkBm934",
+      "headlines": [
+        "Houthis claim a strike on Saudi Arabia's biggest refinery; a projectile hits Jazan port",
+        "EU leaders split over a 1.58 trillion euro budget and a 45 billion euro Ukraine loan",
+        "India recalls Parliament from Monday 30 November, with a delimitation bill expected",
+        "FTSE 100 closes up 1.8% at 10,609.30",
+        "India A knocked out by Sri Lanka A; the NZ v India decider starts at 22:00 GMT"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 1
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Houthi attacks on Saudi Arabia widen to ports and the Ras Tanura refinery",
+          "summary": "The Houthis say they hit Ras Tanura, Saudi Arabia's largest refinery, on Wednesday. The coalition says it downed four drones there and saw only falling debris. A projectile caused minor damage at Jazan port, a drone was stopped near Jeddah port, missiles at Riyadh were intercepted, and rebel-run media report new Saudi strikes on Sanaa.",
+          "whyItMatters": "Attacks on Gulf energy sites and Red Sea ports put oil and shipping at risk; Brent rose 3.5% on Wednesday.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.thenationalnews.com/news/gulf/2026/11/26/saudi-arabia-intercepts-wave-of-retaliatory-houthi-attacks/"
+        },
+        {
+          "headline": "Iran says tankers hit mines in the Strait of Hormuz",
+          "summary": "Iranian state media say two tankers struck mines and caught fire in a restricted zone of the strait on Wednesday. Nobody has confirmed this independently. Brent was down 0.87% at 93.79 dollars a barrel at 09:39 GMT after Wednesday's jump.",
+          "whyItMatters": "About a fifth of the world's oil normally passes through Hormuz, so any confirmed attack there would move energy prices.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.brecorder.com/news/40450825/oil-prices-fall-as-supply-concerns-linger-after-iran-claims-mine-strikes-on-ships"
+        },
+        {
+          "headline": "EU summit deadlocked on the 2028-34 budget and a Ukraine loan",
+          "summary": "Leaders in Brussels are split over a 1.58 trillion euro seven-year budget and a 45 billion euro loan to Ukraine that would be repaid only if Russia pays reparations. Hungary, Slovakia, Czechia and Bulgaria object to the loan. Costa says talks could run into Friday, and a deal is now targeted for December.",
+          "whyItMatters": "Ukraine's funding for 2027 depends on the deal, and all 27 members must agree.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cp24.com/news/world/2026/11/26/eu-leaders-divided-over-budget-spending-as-they-weigh-a-us49-billion-loan-to-ukraine/"
+        },
+        {
+          "headline": "Explosion at Bangkok's Bangchak oil depot injures seven",
+          "summary": "A blast and fire hit the Bangchak facility in eastern Bangkok at about 14:45 local time, injuring seven people, four of them critically. The company says the fire was out within about half an hour, shut production units and is investigating the cause.",
+          "whyItMatters": "The site is one of Bangkok's main fuel plants, so investigators and the market will watch how long it stays offline.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.yahoo.com/news/world/articles/seven-hurt-huge-explosion-bangkok-094534891.html"
+        },
+        {
+          "headline": "Tube strike under way, the first of eight driver walkouts this winter",
+          "summary": "RMT drivers walked out at midday. The Circle and Piccadilly lines, including the Heathrow branch, did not run today, and service should be back to normal by about 18:00 on Friday. Seven more 24-hour strikes are set for 17 and 19 December, 4 and 6 January, and 17, 23 and 25 February.",
+          "whyItMatters": "The dispute over a voluntary four-day week for drivers is unresolved, so London faces repeated disruption into February.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://uk.news.yahoo.com/london-tube-drivers-kick-off-121310988.html"
+        },
+        {
+          "headline": "Babcock wins an 8.7 billion pound MoD submarine support contract",
+          "summary": "The Ministry of Defence awarded Babcock a five-year deal worth about 8.7 billion pounds to maintain and support Royal Navy submarines. Its shares rose 6.6%.",
+          "whyItMatters": "It secures work at the UK's submarine bases as defence spending rises.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.lbc.co.uk/article/538d412b5e40421f829886fed938b8cf-5HjdncJ_2/"
+        },
+        {
+          "headline": "Government recalls Parliament for 30 November to 3 December",
+          "summary": "Kiren Rijiju said the Lok Sabha will sit from Monday 30 November and the Rajya Sabha from 2 December, for essential government business, without naming bills. Congress says the aim is a delimitation bill that would raise Lok Sabha seats to 850, which failed in April, and calls it an attack on the Constitution. Opposition strategists meet on Friday at 16:30 IST.",
+          "whyItMatters": "Delimitation would redraw how seats are shared between states and is tied to women's reservation, and passing it needs a two-thirds majority.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://newsable.asianetnews.com/india/congress-slams-centre-over-move-to-reconvene-parliament-for-delimitation-articleshow-ptrse7m"
+        },
+        {
+          "headline": "No new Immigration Rules or fee changes today",
+          "summary": "The Home Office's GOV.UK page shows no visa, settlement, fee or citizenship announcements on 24 to 26 November, and no new Statement of Changes. The latest items are from 18 to 19 November: the Immigration and Asylum Bill passed the Commons and went to the Lords, and Professor Jackline Wahba became chair of the Migration Advisory Committee.",
+          "whyItMatters": "Earned settlement is confirmed but has no in-force date yet. The rules are due to start being laid from the December Immigration Rules and phased in during 2027, so Indian Skilled Workers should watch the December Statement of Changes.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/organisations/home-office"
+        },
+        {
+          "headline": "Sri Lanka A knock India A out of the Rising Stars Asia Cup",
+          "summary": "India A made 317 for 8 in Doha, with 78 from Abhishek Sharma. Sri Lanka A won by eight wickets with 51 balls left, led by centuries from Lasith Croospulle (116) and Sineth Jayawardena (105). Sri Lanka A play the final on Sunday 29 November.",
+          "whyItMatters": "It is an early exit for a strong India A squad that included several senior internationals.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.india.com/sports/cricket/tilak-varmas-india-a-knocked-out-of-asia-cup-rising-stars-2026-as-sri-lanka-a-chase-318-runs-with-ease-8548321/"
+        },
+        {
+          "headline": "NZ v India second Test starts tonight at 22:00 GMT",
+          "summary": "The toss at Hagley Oval, Christchurch, is at 21:30 GMT. The series is 0-0 after the draw in Wellington, so India must win to level it. NZ seamer Blair Tickner is out injured and Matt Fisher has been called up.",
+          "whyItMatters": "India are fourth in the World Test Championship and need wins to stay in the race for the final.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.nationpress.com/sports/indias-must-win-christchurch-test-how-to-watch"
+        },
+        {
+          "headline": "FCC approves SpaceX's plan for a million data-centre satellites",
+          "summary": "The US Federal Communications Commission authorised SpaceX's Starmind constellation of up to one million satellites for computing in orbit. The first satellites must launch by November 2033 and the full system must be running by 2040. There was no major ISRO or NASA mission news today.",
+          "whyItMatters": "A system that size would dwarf every satellite now in orbit and adds to concerns about space debris and astronomy.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+        },
+        {
+          "headline": "FTSE 100 closes up 1.8% at 10,609.30 on bid talk, miners and defence",
+          "summary": "Thursday close: FTSE 100 10,609.30, up 182.36 points (1.75%). Imperial Brands rose about 13% after Altria said it is considering a possible cash offer, miners rallied on higher metal prices, and Babcock added 6.6%. The FTSE 250 rose 1.9%.",
+          "whyItMatters": "London recovered Wednesday's tariff and inflation losses, with thin volumes because US markets were shut.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.lbc.co.uk/article/538d412b5e40421f829886fed938b8cf-5HjdncJ_2/"
+        },
+        {
+          "headline": "Sensex and Nifty end a choppy day higher, led by IT and realty",
+          "summary": "Thursday close: Sensex 84,328.59, up 390.31 points (0.46%), and Nifty 50 25,884.50, up 65.25 (0.25%), a third straight gain. Indices gave up early gains on oil worries before IT stocks such as TCS and HCL Tech and property shares led a recovery.",
+          "whyItMatters": "Foreign buying is holding up Indian stocks despite the US tariff threat and higher oil prices.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-26-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112600049_1.html"
+        },
+        {
+          "headline": "Wall Street closed for Thanksgiving; Wednesday's late rebound still stands",
+          "summary": "US exchanges are closed today. Wednesday 25 November close: Dow 50,182.95 (up 0.33%), S&P 500 7,182.78 (down 0.25%), Nasdaq Composite 23,585.80 (down 0.62%), after a sharp early drop on inflation data and the US tariff plan.",
+          "whyItMatters": "Friday's short session and any oil moves from the Gulf will set the tone for next week.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-11252026-138453529"
+        }
+      ]
+    },
     {
       "id": "2026-11-26-morning",
       "type": "briefing",
