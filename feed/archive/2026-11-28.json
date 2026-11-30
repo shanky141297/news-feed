@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-11-28T06:51:19Z",
+  "entries": [
+    {
+      "id": "2026-11-28-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-11-28",
+      "generatedAt": "2026-11-28T06:51:19Z",
+      "title": "Morning Briefing · 28 November 2026",
+      "artifactUrl": "https://claude.ai/artifact/QVoNcTVJ5jTVxiTrMwFDQ4",
+      "headlines": [
+        "Taiwan votes in nationwide local elections today, with Taipei the main test for President Lai's DPP",
+        "New Zealand take control in Christchurch: India 116/6, trailing by 240 after NZ made 356",
+        "INDIA bloc meets today to plan its fight over the delimitation bills before Monday's special sitting",
+        "DWP takes some online services offline after a cyber incident; payments unaffected",
+        "Hackers breached the US Air Force's Cloud One computing platform, Reuters reports"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 4
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 1
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Taiwan holds nine-in-one local elections",
+          "summary": "Taiwan votes today for about 11,000 posts across 22 cities and counties; polls close at 08:00 GMT and results are expected from late morning UK time. The main race is Taipei, where KMT mayor Chiang Wan-an faces the DPP's Puma Shen.",
+          "whyItMatters": "It is a big test for President Lai Ching-te and the DPP, though local results are a weak guide to the 2028 presidential vote. China flew 33 military sorties around the island on Friday and Saturday.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders"
+        },
+        {
+          "headline": "Hackers breach the US Air Force's Cloud One platform",
+          "summary": "Reuters reported on Friday that attackers got into Cloud One, the Air Force's flagship cloud computing platform, which holds personnel and military data. It is the latest in a string of intrusions into US federal systems.",
+          "whyItMatters": "Who was behind it and what data was taken have not been confirmed publicly.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559"
+        },
+        {
+          "headline": "Israeli strike targets the family of Hamas leader al-Hayya in Gaza",
+          "summary": "An Israeli air strike on Friday hit the family of Hamas chief Khalil al-Hayya; his son Izzeldeen survived, though several relatives were wounded, according to Hamas sources. Israeli attacks killed four other Palestinians elsewhere in Gaza the same day.",
+          "whyItMatters": "Such strikes strain the October 2025 ceasefire. Gaza's Health Ministry says at least 1,705 people have been killed since the truce began.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike"
+        },
+        {
+          "headline": "Ukraine: Kushner says peace talks are deadlocked over territory",
+          "summary": "US envoy Jared Kushner said talks have hit a deadlock over Ukrainian land and that Putin has agreed not to use nuclear weapons. Zelensky's warning that Russia is preparing a new mass strike on energy and logistics still stands; no such strike had been reported in the sources checked.",
+          "whyItMatters": "Kyiv's gains in Kharkiv have not shifted the core dispute over land, and a winter strike on the grid would hit civilians hard.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.denvergazette.com/2026/11/27/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraine/"
+        },
+        {
+          "headline": "DWP pulls some online services after a cyber incident",
+          "summary": "The Department for Work and Pensions took some services offline as a precaution on Friday, including Universal Credit applications, account sign-ins and job search, and is working with the National Cyber Security Centre. There was no evidence on Friday that claimants' personal data had been stolen.",
+          "whyItMatters": "Pension and benefit payments are not affected and will be paid as normal.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.itv.com/news/2026-11-27/dwp-removes-some-online-services-amid-cyber-incident"
+        },
+        {
+          "headline": "Government brings the EU reset deal to Parliament",
+          "summary": "The European Partnership Bill, introduced on Thursday, would put the UK-EU reset into law, including an SPS food and farming agreement that removes most post-Brexit checks and a link between the UK and EU carbon trading schemes. A Commons debate is expected on 7 December, and the Conservatives and Reform UK say they would seek repeal.",
+          "whyItMatters": "It is the biggest legal change to UK-EU trade since Brexit, but it is not law until Parliament passes it.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://commonslibrary.parliament.uk/research-briefings/cbp-12323/"
+        },
+        {
+          "headline": "Grid issues a fourth tight-supply warning in a week",
+          "summary": "The electricity system operator has issued its fourth tight-supply warning in a week. The Times counts 13 such warnings this year, more than in the previous five years combined.",
+          "whyItMatters": "Tight margins push up the cost of balancing the grid, which feeds into household bills.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.telegraph.co.uk/business/2026/11/27/grid-under-unprecedented-pressure-as-supply-warnings-surge/"
+        },
+        {
+          "headline": "Tory candidates must pledge to leave the ECHR",
+          "summary": "Kemi Badenoch has told prospective Conservative candidates they must sign a pledge backing withdrawal from the European Convention on Human Rights and the repeal of Net Zero laws.",
+          "whyItMatters": "It sets a clear dividing line with Labour on human rights law, which shapes future debate on asylum and deportation.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.telegraph.co.uk/politics/2026/11/27/tory-candidates-pledge-leaving-echr/"
+        },
+        {
+          "headline": "Opposition plans its strategy on the delimitation bills",
+          "summary": "INDIA bloc leaders meet today to agree a joint line on the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill before the special sitting opens on Monday 30 November. Congress has issued a three-line whip; the NCP (SP) has backed the revised bill and the DMK has not said how it will vote.",
+          "whyItMatters": "The revised bill meets the DMK's main demands, so its vote is likely to decide whether the government reaches two-thirds. A similar bill failed in April.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.outlookindia.com/national/congress-turns-to-dmk-india-bloc-allies-to-stall-delimitation-bills"
+        },
+        {
+          "headline": "No new Immigration Rules, fees or visa changes overnight",
+          "summary": "HC 584 of 3 September is still the latest Statement of Changes. Earned settlement, announced on 2 November with a 10-year default route to ILR, 5 years for people earning over 50,271 pounds and some public service workers, and 3 years for the highest earners, still has no detailed rules, start dates or transitional arrangements laid.",
+          "whyItMatters": "For Skilled Worker visa holders, including Indian nationals, the current ILR rules still apply.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk"
+        },
+        {
+          "headline": "NZ v India, 2nd Test, day 2: India 116/6, trail by 240",
+          "summary": "New Zealand resumed on 246/5 and were bowled out for 356, with Akash Deep taking at least four wickets. NZ's seamers then reduced India to 116/6 at stumps, with Dhruv Jurel still in.",
+          "whyItMatters": "India need 41 more to avoid the follow-on and the series is 0-0. Day 3 starts at 22:00 GMT tonight.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/match-report"
+        },
+        {
+          "headline": "Forest beat Chelsea 3-2 as pressure on Alonso grows",
+          "summary": "Igor Jesus scored early and Morgan Gibbs-White added a penalty and a second goal for Nottingham Forest; substitute Emmanuel Emegha scored twice for Chelsea.",
+          "whyItMatters": "Chelsea have lost four of their last five league games under Xabi Alonso, and Forest climb out of the bottom places.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.skysports.com/football/nottingham-forest-vs-chelsea/report/559562"
+        },
+        {
+          "headline": "No major space news overnight; Cygnus still set for Sunday",
+          "summary": "NASA's Cygnus NG-25 cargo launch to the ISS is still targeting 15:47 GMT on Sunday 29 November on a Falcon 9 from Cape Canaveral. ISRO has not announced a date for the uncrewed Gaganyaan G1 flight.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+        },
+        {
+          "headline": "FTSE 100 ends its best week in about eight months",
+          "summary": "Friday 27 November close: FTSE 100 10,698.81 (+0.84%). Miners led as copper had its best day since February, and banks gained on the Bank of England's lower capital requirements. Markets are closed today.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://live.euronext.com/en/financial-news/britains-ftse-100-posts-biggest-weekly-gain-eight-months-miners-banks-rally"
+        },
+        {
+          "headline": "Sensex and Nifty fall over 1% as IT stocks are sold",
+          "summary": "Friday 27 November close: Sensex 83,339.26 (-1.17%), Nifty 50 25,607.20 (-1.07%). The Nifty IT index fell 1.88% while metals rose; profit-taking, US tariff worries and high crude prices weighed.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-fall-amid-domestic-and-global-headwinds/"
+        },
+        {
+          "headline": "Wall Street caps its best week since April 2025",
+          "summary": "Friday 27 November half-day close: S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq Composite 24,129.50 (+2.31%). Over the week the S&P 500 gained 5.6% and the Nasdaq 6.7% as chip and AI stocks rebounded.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+        }
+      ]
+    }
+  ]
+}
