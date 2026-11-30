@@ -1,7 +1,165 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-28T06:51:19Z",
+  "lastUpdated": "2026-11-28T18:51:00Z",
   "entries": [
+    {
+      "id": "2026-11-28-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-11-28",
+      "generatedAt": "2026-11-28T18:51:00Z",
+      "title": "Evening Briefing · 28 November 2026",
+      "artifactUrl": "https://claude.ai/artifact/XoMVkMj6BuKutvhisfvHNp",
+      "headlines": [
+        "Taiwan: KMT holds Taipei, but the DPP takes Taichung and several counties in local elections",
+        "Netanyahu offers Eisenkot the first turn as prime minister; Eisenkot gives him 24 hours to prove it is genuine",
+        "INDIA bloc will jointly oppose the delimitation bill due in the Lok Sabha on Monday; DMK backs it",
+        "DWP online services still down on Saturday; benefit payments going out as normal",
+        "At least 10 killed across Ukraine as Russia claims it downed 1,246 Ukrainian drones"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 1
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Taiwan local elections: KMT keeps Taipei, DPP gains ground",
+          "summary": "Taipei mayor Chiang Wan-an of the KMT won a second term and the DPP's Puma Shen conceded within hours of polls closing. The KMT also kept New Taipei and Taoyuan, but the DPP took Taichung and, per the Taipei Times, several other cities and counties from the KMT.",
+          "whyItMatters": "The KMT keeps its grip on the capital region, but the DPP's gains give President Lai a better start to the 2028 campaign than the 2022 rout did.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+        },
+        {
+          "headline": "Netanyahu offers Eisenkot a rotation deal with Eisenkot as PM first",
+          "summary": "Benjamin Netanyahu said he would let Yashar leader Gadi Eisenkot serve first as prime minister in a unity government. Eisenkot, who holds the mandate to form a government after the 27 October election, invited Likud to talks and gave Netanyahu 24 hours to prove the offer is genuine. Yair Lapid dismissed it; Naftali Bennett was cautiously open.",
+          "whyItMatters": "It could decide whether Israel gets a new government soon or heads for more deadlock. Critics warn it may be a tactic to force another election.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.timesofisrael.com/liveblog-november-28-2026/"
+        },
+        {
+          "headline": "Ukraine: at least 10 killed; Russia says it downed 1,246 drones",
+          "summary": "Seven people were killed in a Russian strike on a business in Nizhyn, Chernihiv region, and one woman died in Kyiv, where the mayor said a critical infrastructure site was hit and warned of power and water cuts. Russia's defence ministry said it shot down 1,246 Ukrainian drones overnight, one of the highest figures of the war.",
+          "whyItMatters": "Both sides are hitting energy and industrial targets while US-led peace talks remain stuck on territory.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
+        },
+        {
+          "headline": "MSF says two of its staff were killed in an Israeli strike on a Gaza clinic",
+          "summary": "Medecins Sans Frontieres said two watchmen died when a strike hit one of its clearly marked clinics in Gaza City on Friday night. The Israeli military said the two were Hamas members acting as guards. MSF says 17 of its staff have now been killed in Gaza.",
+          "whyItMatters": "It adds to pressure on Israel over the safety of aid workers in Gaza.",
+          "category": "world",
+          "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/"
+        },
+        {
+          "headline": "DWP online services stay offline for a third day",
+          "summary": "Services were still down on Saturday with no restoration date, including Universal Credit sign-ins and applications, PIP applications, Tell Us Once and some pension services. Work and Pensions Secretary Pat McFadden called it a serious cyber incident; the NCSC is helping. No data theft has been confirmed and no attacker named.",
+          "whyItMatters": "Benefits and pensions are still being paid as normal, and nobody will be sanctioned for missing appointments or updates because of the outage.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.itv.com/news/2026-11-27/dwp-removes-some-online-services-amid-cyber-incident"
+        },
+        {
+          "headline": "INDIA bloc agrees to jointly oppose the delimitation bill",
+          "summary": "Opposition floor leaders including Mallikarjun Kharge, Rahul Gandhi and TMC's Abhishek Banerjee agreed to vote against the Constitution (132nd Amendment) Bill, which would raise the Lok Sabha's maximum size to 850, give women one-third of seats through delimitation and freeze seat allocations until 2051. DMK, AAP and BJD stayed away from the meeting, and DMK chief M.K. Stalin says his party backs the bill.",
+          "whyItMatters": "The bill needs a two-thirds majority, and an earlier version fell short by 54 votes in April. DMK's backing improves the government's arithmetic before the special sitting opens on Monday 30 November.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.tribuneindia.com/news/india/india-bloc-to-jointly-oppose-delimitation-bill-kharge-says-bjp-wants-to-end-democracy/"
+        },
+        {
+          "headline": "No new Immigration Rules, fees or visa changes today",
+          "summary": "HC 584 of 3 September 2026 is still the latest Statement of Changes. Earned settlement, announced on 2 November with a 10-year default route to ILR and shorter routes for higher earners and some public service workers, still has no detailed rules, start dates or transitional arrangements laid.",
+          "whyItMatters": "Law firm Lewis Silkin expects the rules to be published in December, before Parliament rises on 17 December. Indian Skilled Workers approaching five years should watch for transitional protection before planning ILR applications.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk"
+        },
+        {
+          "headline": "Christchurch Test: India resume on 116/6, 41 short of saving the follow-on",
+          "summary": "Day 3 starts at 21:30 GMT tonight with India 240 behind New Zealand's 356; they need 157 to make NZ bat again. Tom Blundell made 89 not out and Akash Deep took 5/99, while Matt Henry and Kyle Jamieson removed India's top order.",
+          "whyItMatters": "The series is 0-0 after a drawn first Test in Wellington, so this Test decides it.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/match-report"
+        },
+        {
+          "headline": "Man Utd 0-4 Brentford in Pochettino's first home game",
+          "summary": "Callum Wilson scored twice in the first half, and Kristoffer Ajer and Kevin Schade added late goals for Brentford's first win at Old Trafford since 1937. United sit 19th, ten league games without a win. Leeds beat Coventry 3-0 with two goals from Sean Longstaff.",
+          "whyItMatters": "United could be bottom before Wednesday's trip to Newcastle.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879226"
+        },
+        {
+          "headline": "Sunday: Arsenal v Man City and the Merseyside derby",
+          "summary": "Leaders Arsenal, six points clear of City, host them at 16:30 GMT. Everton v Liverpool kicks off at 12:00, and four 14:05 games include second-placed Brighton v Newcastle.",
+          "whyItMatters": "A home win would put Arsenal nine points clear of City.",
+          "category": "sport",
+          "sourceUrl": "https://www.skysports.com/premier-league-scores-fixtures"
+        },
+        {
+          "headline": "Cygnus NG-25 still go for Sunday's ISS cargo launch",
+          "summary": "No new space news since this morning. Northrop Grumman's Cygnus is set to launch on a Falcon 9 from Cape Canaveral at 15:47 GMT on Sunday 29 November. ISRO has no dated launch yet; its next SSLV flight is pencilled in for December.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+        },
+        {
+          "headline": "FTSE 100 ends its best week in about eight months",
+          "summary": "Friday 27 November close, markets closed today: FTSE 100 10,698.81 (+0.84%). Miners led as copper had its best day since February, and banks rose after the Bank of England eased capital requirements.",
+          "category": "markets",
+          "sourceUrl": "https://live.euronext.com/en/financial-news/britains-ftse-100-posts-biggest-weekly-gain-eight-months-miners-banks-rally"
+        },
+        {
+          "headline": "Sensex and Nifty drop over 1% as IT stocks slide",
+          "summary": "Friday 27 November close: Sensex 83,339.26 (-1.17%), Nifty 50 25,607.20 (-1.07%). The Nifty IT index fell 1.88% while metals rose; profit-taking, US tariff worries and high crude prices weighed.",
+          "category": "markets",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-fall-amid-domestic-and-global-headwinds/"
+        },
+        {
+          "headline": "Wall Street caps its best week since April 2025",
+          "summary": "Friday 27 November half-day close: S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq Composite 24,129.50 (+2.31%). US markets are closed for the weekend; chip and AI stocks led the weekly rebound.",
+          "category": "markets",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-morning",
       "type": "briefing",
