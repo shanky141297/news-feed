@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-11-30T06:51:43Z",
+  "entries": [
+    {
+      "id": "2026-11-30-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T06:51:43Z",
+      "title": "Morning Briefing · 30 November 2026",
+      "artifactUrl": "https://claude.ai/artifact/4wEQhn4tLGp6vyxz7Jv7ZM",
+      "headlines": [
+        "Sánchez concedes as PP and Vox win a majority in Spain",
+        "India's delimitation bill is introduced amid uproar in the Lok Sabha",
+        "India need 303 on the final day in Christchurch to win the series",
+        "Houthis claim strikes on Saudi gas sites; Iran says tankers hit mines in Hormuz",
+        "Asian and Indian stocks rally on an AI rebound; FTSE 100 seen opening higher"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Sánchez concedes defeat in Spain's snap election",
+          "summary": "Feijóo's People's Party won 132 seats and Vox 52, giving the two parties 184 of 350, eight more than the 176 needed for a majority. Pedro Sánchez's Socialists took 116 seats and he called Feijóo to congratulate him. The new Congress meets on 23 December, and Sánchez stays on as caretaker until a successor takes office.",
+          "whyItMatters": "One of the EU's largest left-led governments is set to give way to a coalition in which a far-right party almost doubles its strength. Expect policy shifts on housing, migration and Spain's line in EU debates.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ibtimes.co.uk/spain-election-feijoo-vox-government-influence-1835545"
+        },
+        {
+          "headline": "Israel: Eisenkot has until 6 December to form a government",
+          "summary": "Sunday's two-hour meeting with Netanyahu ended without a unity deal, and Eisenkot told him Likud could join only after a government is formed. Eisenkot's bloc won 48 seats in October against 53 for Netanyahu's camp. His mandate runs to 6 December, and a 14-day extension is possible.",
+          "whyItMatters": "If Eisenkot cannot reach 61 seats with Bennett and others, Israel may head towards another election while the regional war continues.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948"
+        },
+        {
+          "headline": "Houthis claim hits on Saudi gas plants; IRGC says two tankers struck mines",
+          "summary": "Saudi air defences intercepted missiles fired at Riyadh and the Eastern Province overnight. The Houthis say they hit two gas facilities and military sites, but this has not been independently confirmed. The Saudi-led coalition told people to leave Yemen's Ras Isa port ahead of strikes, and Iran's Revolutionary Guards say two oil tankers hit naval mines in the Strait of Hormuz.",
+          "whyItMatters": "Attacks on Gulf energy sites and shipping keep oil and freight risks high, even though crude is still on course for a large monthly fall.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/"
+        },
+        {
+          "headline": "Burnham faces the Liaison Committee for the first time as PM",
+          "summary": "Andy Burnham will be questioned for 90 minutes from 14:30 GMT by 12 select committee chairs, led by Dame Meg Hillier. In the Commons, the Finance Bill begins two days of committee stage on the floor of the House.",
+          "whyItMatters": "It is the longest and most detailed questioning a new prime minister faces, and an early test of his agenda before the Christmas recess.",
+          "category": "uk",
+          "sourceUrl": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026"
+        },
+        {
+          "headline": "DWP online services stay down after the weekend",
+          "summary": "Online Universal Credit, State Pension, PIP and Tell Us Once services are still offline after Thursday's cyber incident, and no return date has been given. Payments that were already set up are not affected, according to DWP.",
+          "whyItMatters": "Monday is the first full working day since the shutdown. People who need to report changes or make new claims have no online route yet.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.nacionale.com/en/articles/how-long-will-dwp-be-down-cyber-incident-universal-credit-back-online-when"
+        },
+        {
+          "headline": "Week ahead: private-school VAT goes to the Supreme Court; Scottish Budget on Thursday",
+          "summary": "On Tuesday the Supreme Court hears the challenge to VAT on private school fees. The Scottish Government publishes its Budget on Thursday, and PMQs is on Wednesday as usual.",
+          "whyItMatters": "The VAT ruling could affect school fees and Treasury income, and Scotland's Budget sets its income tax bands for next year.",
+          "category": "uk",
+          "sourceUrl": "https://pressgazette.co.uk/news/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees/"
+        },
+        {
+          "headline": "Delimitation bill introduced; Lok Sabha adjourned amid protests",
+          "summary": "Law Minister Arjun Ram Meghwal moved the Constitution (132nd Amendment) Bill as opposition MPs protested in the Well, and the House was adjourned until noon. The bill would take the Lok Sabha from 543 seats to about 815 (ceiling 850), freeze seat shares until 2051 and bring in a 33% quota for women. Sixteen hours of debate are planned, with a vote reported for Tuesday at 16:00 IST.",
+          "whyItMatters": "A constitutional amendment needs a two-thirds majority, which the NDA lacks on its own. Support from the DMK and NCP(SP), who opposed the April version, could decide it; that version fell 54 votes short.",
+          "category": "india",
+          "badge": "proposal",
+          "sourceUrl": "https://scroll.in/latest/1097414/updates-centre-introduces-delimitation-bills-in-lok-sabha-house-adjourned-amid-opposition-protests"
+        },
+        {
+          "headline": "Q2 GDP figures due today, with an RBI decision on Friday",
+          "summary": "The statistics ministry publishes July to September GDP today, and economists expect growth of about 7.6% year on year. October industrial output data also comes out today. The RBI's rate-setting committee meets from 2 to 4 December, and some analysts expect a rate rise.",
+          "whyItMatters": "Strong growth alongside high oil prices strengthens the case for a hike, which would affect loan rates and the rupee, now near 93 to the dollar.",
+          "category": "india",
+          "sourceUrl": "https://hdfcsky.com/news/india-vix-falls-over-4percent-today-as-sensex-gains-759-points-ahead-of-gdp-data-november-30-2026"
+        },
+        {
+          "headline": "No new Immigration Rules, fees or visa changes overnight",
+          "summary": "HC 584 of 3 September 2026 is still the latest Statement of Changes. The earned settlement plan set out on 2 November remains a proposal with no rules laid and no start dates, so current Skilled Worker and ILR rules still apply. GOV.UK listing pages could not be loaded directly in this run, so this was checked through search and legal trackers.",
+          "whyItMatters": "Indian nationals on Skilled Worker visas can still plan for settlement under the current five-year route until rules are actually laid.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Higher Student visa maintenance funds apply from today",
+          "summary": "From 30 November, Student visa applicants must show 1,570 pounds a month in London (up from 1,529) and 1,203 pounds a month elsewhere (up from 1,171). Applications made before today fall under the old figures.",
+          "whyItMatters": "New applicants and dependants of students need to show more money in their accounts, for the required period, before applying.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.legal500.com/intelligence/united-kingdom/immigration/important-uk-immigration-rule-changes-from-autumn-2026-but-nothing-yet-on-earned-settlement"
+        },
+        {
+          "headline": "Christchurch Test: India 115/1 chasing 418 for a series win",
+          "summary": "New Zealand declared on 307/5, with Rachin Ravindra making 120, to set a target of 418. At stumps on day 4, KL Rahul was 50 not out and Devdutt Padikkal 36 not out; Jaiswal was the only wicket. Day 5 starts at 22:00 GMT tonight, and some rain is forecast.",
+          "whyItMatters": "The first Test was drawn, so this match decides the series. India need 303 more, far beyond the ground's record fourth-innings chase of 285.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://sundayguardianlive.com/sports/ind-vs-nz-2nd-test-day-4-india-frustrate-new-zealand-as-kl-rahul-devdutt-padikkal-keep-record-chase-alive-329880/"
+        },
+        {
+          "headline": "Cygnus XL due at the ISS early on Tuesday",
+          "summary": "After Sunday's Falcon 9 launch, Northrop Grumman's NG-25 Cygnus is due to be grappled by Canadarm2 at about 07:35 GMT on Tuesday 1 December, with Jessica Watkins and Luke Delaney at the controls. It carries about 11,000 lb (around 5 tonnes) of science and supplies.",
+          "category": "space",
+          "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+        },
+        {
+          "headline": "Gaganyaan G1 uncrewed test still targeted for December",
+          "summary": "ISRO chairman V Narayanan says the first uncrewed Gaganyaan flight, carrying the Vyommitra robot on a human-rated LVM3, is set for December, but no launch date has been announced.",
+          "whyItMatters": "G1 is the first of three uncrewed tests that have to go well before India's first crewed flight, last targeted for early 2027.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.businesstoday.in/latest/trends/photo/gaganyaans-first-test-flight-is-set-for-december-what-flies-what-it-tests-and-when-astronauts-follow-568238-2026-11-18"
+        },
+        {
+          "headline": "Sensex and Nifty rebound in early trade (LIVE)",
+          "summary": "LIVE at 09:18 IST: Sensex 84,099.08 (+759.82, +0.91%) and Nifty 50 25,808.40 (+201.20, +0.79%). Banks, financials, realty and autos led, while IT lagged. Foreign investors were net buyers for a 13th straight session, and Asia rallied, with the Kospi up more than 3% and the Nikkei up more than 1%.",
+          "whyItMatters": "Friday's 1% drop has been recovered ahead of GDP data and the RBI meeting. Later reports put the Sensex gain near 900 points.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://hdfcsky.com/news/india-vix-falls-over-4percent-today-as-sensex-gains-759-points-ahead-of-gdp-data-november-30-2026"
+        },
+        {
+          "headline": "FTSE 100 set to open higher after its best week in eight months",
+          "summary": "Friday 27 November close: FTSE 100 10,698.81 (+0.84%). Futures point to a higher open at 08:00 GMT as tech rebounds in Asia. Oil is heading for a fall of about 20% in November, its first monthly drop since June.",
+          "whyItMatters": "Cheaper oil helps on UK inflation, but miners and energy stocks carry much of the index's weight.",
+          "category": "markets",
+          "sourceUrl": "https://ukpulse.co.uk/news/ftse-100-poised-for-rise-as-tech-stocks-rebound-oil-faces-20-monthly-drop"
+        },
+        {
+          "headline": "US futures extend Wall Street's best week of 2026",
+          "summary": "Friday 27 November half-day close: S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq Composite 24,129.50 (+2.31%). At about 01:20 GMT, S&P 500 futures were up 0.55% and Nasdaq-100 futures up 1.15%. This week brings ISM manufacturing on Tuesday, Nvidia chief Jensen Huang before the Senate on Thursday and US jobs data on Friday.",
+          "whyItMatters": "Huang's testimony on AI chip exports to China and the payrolls report will test whether the tech rebound lasts.",
+          "category": "markets",
+          "sourceUrl": "https://finance.biggo.com/news/4cb05f77-699d-4fe0-aeb3-93a2af50b10d"
+        }
+      ]
+    }
+  ]
+}

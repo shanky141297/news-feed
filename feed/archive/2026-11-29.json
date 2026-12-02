@@ -1,7 +1,192 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T06:45:50Z",
+  "lastUpdated": "2026-11-29T18:52:11Z",
   "entries": [
+    {
+      "id": "2026-11-29-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T18:52:11Z",
+      "title": "Evening Briefing · 29 November 2026",
+      "artifactUrl": "https://claude.ai/artifact/9yqMZPDaRytz2HoVq2Aewa",
+      "headlines": [
+        "Spain's snap election closes with turnout reported at a record high; count starts around 20:00 GMT",
+        "Netanyahu-Eisenkot unity talks appear to collapse, with Eisenkot's mandate running to 6 December",
+        "India's Parliament meets tomorrow on bills to expand the Lok Sabha to about 850 seats",
+        "Saudi-led coalition strikes the Houthis; Iran says the Strait of Hormuz stays shut",
+        "Arsenal 2-2 Man City: Timber's late leveller keeps Arsenal six points clear"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Spain votes in a snap general election as turnout climbs",
+          "summary": "Spaniards voted in the early election Pedro Sanchez called after right-wing parties blocked his emergency housing law, and France 24 reports record turnout. Polls close at 19:00 GMT and the official count follows from about 20:00 GMT. A majority needs 176 of 350 seats.",
+          "whyItMatters": "Final polls pointed to a PP and Vox majority, which would bring the far right into a national government in one of the EU's biggest economies.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+        },
+        {
+          "headline": "Israel's unity government talks appear to collapse",
+          "summary": "Netanyahu and Gadi Eisenkot met for about two hours in Tel Aviv; a joint statement spoke of substantial gaps and Israeli TV reported no further meetings are planned. Eisenkot said he stays committed to his bloc and Likud could join once a government is formed. He also met Naftali Bennett and United Torah Judaism.",
+          "whyItMatters": "Eisenkot's bloc has 48 of the 61 seats needed and his mandate runs to 6 December, with one possible 14-day extension.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+        },
+        {
+          "headline": "Saudi-led coalition hits back at the Houthis; Iran keeps Hormuz closed",
+          "summary": "After intercepting Houthi missiles aimed at Riyadh, the Saudi-led coalition struck Houthi targets in Yemen, and the Houthis threatened Saudi Red Sea ports including Jeddah. Iran reported a tanker on fire after hitting a mine and said the Strait of Hormuz will stay closed until its demands are met.",
+          "whyItMatters": "Threats to both the Red Sea and Hormuz put the two main Gulf oil routes at risk, which has kept crude prices high.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+        },
+        {
+          "headline": "Ukraine: overnight strikes kill two and hit power substations",
+          "summary": "Zelensky said Russian attacks overnight killed two people in Odesa and Zaporizhzhia and hit substations in five regions, after more than 1,960 drones and 1,600 glide bombs in the past week. Russia's defence ministry claimed it downed 1,017 Ukrainian drones.",
+          "whyItMatters": "The strikes on the grid ahead of winter continue while US-brokered peace talks remain stuck over territory.",
+          "category": "world",
+          "sourceUrl": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-russian-overnight-attacks-kill-2-injure-5-in-ukraine/4141936"
+        },
+        {
+          "headline": "DWP online services stay down into a fourth day",
+          "summary": "No return date had been given by Sunday evening for the Universal Credit, State Pension, PIP and Tell Us Once online services taken offline after Thursday's attempted break-in. Work and Pensions Secretary Pat McFadden called it a serious cyber incident, and the government has not said who was behind it.",
+          "whyItMatters": "Benefit and pension payments are still being made as normal, but claimants cannot check or update accounts online. Ministers say there is no evidence personal data was taken.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.lbc.co.uk/article/68c23e7ed20c40c79bf3590dade86254-5Hjdndq_2/"
+        },
+        {
+          "headline": "Parliament's special session opens tomorrow on the delimitation bills",
+          "summary": "The Constitution (132nd Amendment) Bill would raise Lok Sabha seats by 50 percent, from 543 to about 850, and freeze them until 2051, while a Delimitation (Second) Bill would set up a commission using 2011 Census data and reserve a third of seats for women. INDIA bloc floor leaders meet on Monday to agree their approach.",
+          "whyItMatters": "Constitutional amendments need a two-thirds majority, so opposition unity decides whether the bills pass by 3 December.",
+          "category": "india",
+          "badge": "proposal",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications"
+        },
+        {
+          "headline": "Modi's Mann Ki Baat focuses on drugs and cyber fraud",
+          "summary": "In the 140th episode, the Prime Minister called drug abuse a major threat to young people and promoted the Drug-Free Youth Campaign. He also highlighted the Sanchar Saathi anti-fraud app, Fit India and a call to cut cooking-oil use by 10 percent.",
+          "whyItMatters": "The monthly broadcast often signals which national campaigns the government will push next.",
+          "category": "india",
+          "sourceUrl": "https://www.indiatvnews.com/news/india/mann-ki-baat-140th-episode-2026-11-29-1060654"
+        },
+        {
+          "headline": "No new Immigration Rules, fees or visa changes today",
+          "summary": "HC 584 of 3 September 2026 is still the latest Statement of Changes. The earned settlement plan announced on 2 November remains a proposal with no rules laid and no start dates, so current Skilled Worker and ILR rules apply.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Reminder: Student visa maintenance funds rise tomorrow",
+          "summary": "From Monday 30 November, Student visa applicants must show higher living-cost funds. The London figure becomes 1,570 pounds a month, up to 14,130 pounds for nine months.",
+          "whyItMatters": "Applications made from tomorrow need the higher balance.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.otssolicitors.co.uk/news/student-visa-maintenance-funds-increase-from-30-november-2026/"
+        },
+        {
+          "headline": "Christchurch Test: day 4 starts at 22:00 GMT tonight",
+          "summary": "New Zealand resume on 133/3, 243 ahead, with Rachin Ravindra 46 not out. India lost Akash Deep to concussion and Prasidh Krishna comes in as his replacement. The first Test was drawn, so this match decides the series.",
+          "whyItMatters": "India need a big chase or a long rearguard; rain forecast for the final day could help them draw.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://www.tribuneindia.com/news/sports/india-face-uphill-task-against-new-zealand-in-christchurch-test-jurel-says-team-focused-on-ball-by-ball-approach/"
+        },
+        {
+          "headline": "Arsenal 2-2 Manchester City",
+          "summary": "Haaland scored first, Havertz equalised before half-time and Enzo Fernandez put City ahead again early in the second half. Jurrien Timber levelled in the 83rd minute after a long VAR check, and City's stoppage-time penalty appeal was turned down.",
+          "whyItMatters": "Arsenal stay top, six points clear of City after 12 games.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.in/football/match/_/gameId/401878753"
+        },
+        {
+          "headline": "Everton 1-1 Liverpool",
+          "summary": "Szoboszlai put Liverpool ahead in the fifth minute, and a Jeremie Frimpong own goal from a Dewsbury-Hall free kick drew Everton level about 20 minutes later.",
+          "whyItMatters": "Liverpool are fourth on 22 points and Everton eighth on 17.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.thenationalnews.com/sport/football/2026/11/29/liverpool-and-everton-share-the-spoils-after-entertaining-merseyside-derby/"
+        },
+        {
+          "headline": "Antonelli wins in Qatar after debris ruins Russell's race",
+          "summary": "Pole-sitter George Russell was leading when part of a polystyrene marker lodged under his Mercedes and slowed his second pit stop. Kimi Antonelli won by 31 seconds, his 10th win of the season, ahead of Russell, Piastri, Verstappen and Norris.",
+          "whyItMatters": "Champion Antonelli now leads by 111 points, Mercedes have the constructors' title, and the season ends in Abu Dhabi next weekend.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-by-polystyrene-block-at-lusail"
+        },
+        {
+          "headline": "Cygnus NG-25 launches to the ISS",
+          "summary": "A Falcon 9 lifted off from Cape Canaveral at 15:47 GMT with Northrop Grumman's Cygnus XL carrying about 4,990 kg of supplies and experiments, and the booster landed back at the Cape. Capture by the station's robotic arm is due early on Tuesday 1 December.",
+          "whyItMatters": "It keeps the station supplied over the winter. There was no new ISRO announcement today.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+        },
+        {
+          "headline": "FTSE 100: best week in about eight months",
+          "summary": "Friday 27 November close, markets closed today: FTSE 100 10,698.81 (+0.84%). Miners led as copper had its best day since February, and banks rose after the Bank of England eased capital requirements.",
+          "whyItMatters": "Tonight's Spanish result and Gulf oil-route risks could set the tone for Europe on Monday.",
+          "category": "markets",
+          "sourceUrl": "https://live.euronext.com/en/financial-news/britains-ftse-100-posts-biggest-weekly-gain-eight-months-miners-banks-rally"
+        },
+        {
+          "headline": "Sensex and Nifty fell more than 1% on IT selling",
+          "summary": "Friday 27 November close: Sensex 83,339.26 (-1.17%), Nifty 50 25,607.20 (-1.07%). Nifty IT dropped 1.88% while metals gained; high crude prices and profit-taking weighed.",
+          "whyItMatters": "Indian markets reopen Monday as the delimitation session starts and oil stays high.",
+          "category": "markets",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-fall-amid-domestic-and-global-headwinds/"
+        },
+        {
+          "headline": "Wall Street rallied in the Black Friday half-day",
+          "summary": "Friday 27 November half-day close: S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq Composite 24,129.50 (+2.30%). AI and tech stocks rebounded and the S&P 500 had its best week since April 2025, though it is still down about 3.7% for November.",
+          "whyItMatters": "November ends on Monday, so the rebound decides how bad the month looks.",
+          "category": "markets",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-morning",
       "type": "briefing",
