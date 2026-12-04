@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-02T06:52:53Z",
+  "entries": [
+    {
+      "id": "2026-12-02-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T06:52:53Z",
+      "title": "Morning Briefing · 2 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/8tz5mz53Rzx7E2bJLYSR9a",
+      "headlines": [
+        "Warren Buffett has died at 96",
+        "Delimitation amendment reaches the Rajya Sabha today",
+        "Brent near 95 dollars as Hormuz mine strikes keep oil on edge",
+        "Xi and Kim pledge to defend each other's sovereignty and security",
+        "UK launches a plan to pull private money into defence"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Warren Buffett dies at 96",
+          "summary": "Berkshire Hathaway announced on Tuesday that its longtime leader had died peacefully. Greg Abel became chief executive at the start of 2026 and Howard Buffett took over as chairman in September.",
+          "whyItMatters": "Buffett's long-term, value-first approach shaped how ordinary investors think for six decades. Berkshire's succession is already in place.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+        },
+        {
+          "headline": "Hormuz: oil holds near 95 dollars after Iran reports mine strikes",
+          "summary": "Brent was about 95 dollars a barrel overnight after Tehran said three tankers struck mines on Tuesday, a claim not independently verified. Kpler data show Middle East oil flows fell to just over 9 million barrels a day last week, and Iran is threatening pipelines and terminals over the US naval blockade.",
+          "whyItMatters": "Higher oil feeds UK fuel prices and inflation and hurts India, a big importer. ING expects only a limited further rise unless the conflict escalates.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html"
+        },
+        {
+          "headline": "Xi and Kim agree to jointly defend sovereignty and security",
+          "summary": "In about two hours of talks in Beijing, Xi Jinping pledged steadfast support for North Korea and both sides agreed to boost high-level exchanges, trade and cross-border infrastructure. State media summaries did not mention nuclear weapons.",
+          "whyItMatters": "Analysts say Kim is showing he is not dependent on Russia alone, and Beijing's silence on denuclearisation will concern Seoul, Tokyo and Washington.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058"
+        },
+        {
+          "headline": "Government launches its Defence Finance and Investment Strategy",
+          "summary": "Defence Secretary Wes Streeting set out the strategy on Tuesday, creating a Defence Investment Unit and aiming to ease access to bank loans and investment for defence and dual-use firms. Ministers say private firms have pledged about 16 billion pounds of UK defence investment this year.",
+          "whyItMatters": "It is central to the plan to reach 3 percent of GDP on defence, and UK defence shares rose. One economist quoted doubts the promised productivity gains.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aljazeera.com/economy/2026/12/1/uk-unveils-new-strategy-to-boost-private-investment-in-defence"
+        },
+        {
+          "headline": "Delimitation amendment goes to the Rajya Sabha for a 16-hour debate",
+          "summary": "The Rajya Sabha takes up the 132nd Amendment package today, which would raise the Lok Sabha's maximum size from 543 to 850 seats and reserve a third of seats for women. Two-thirds of the 244 sitting members is 163; the NDA has about 154 and is counting on the DMK, NCP (SP), YSRCP and possibly the BJD.",
+          "whyItMatters": "If passed, at least 14 state assemblies must still ratify it. Opposition parties say it shifts power away from southern states.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.theweek.in/news/india/2026/12/02/delimitation-bill-rajya-sabha-numbers.html"
+        },
+        {
+          "headline": "RBI's rate-setting committee meets; decision on Friday",
+          "summary": "The Monetary Policy Committee meets from 2 to 4 December with the decision due on Friday. The repo rate is 5.50 percent after October's hike, and a Reuters poll cited by local market reports expects another 0.25-point rise.",
+          "whyItMatters": "A hike would raise loan EMIs in India and could support the rupee, which matters for UK-India money transfers.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://univest.in/blogs/rbi-policy-december-2026-preview"
+        },
+        {
+          "headline": "No new Immigration Rules or fee changes overnight",
+          "summary": "No new Statement of Changes was found: HC 584 of 3 September 2026 is still the latest, and earned settlement (10-year default route to ILR) is still not in the rules. GOV.UK listing pages could not be opened directly this run, so this rests on searches of gov.uk. Coming up: 9 December, BRPs stop counting as ID for EU Settlement Scheme applications; 31 December, CoS deadline for Temporary Shortage List roles; 1 January, Graduate visas drop to 18 months.",
+          "whyItMatters": "For Indian Skilled Workers, current settlement and salary rules stay as they are until a new Statement of Changes is laid, which is still expected in December.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+        },
+        {
+          "headline": "South Africa beat Bangladesh by six wickets to lead the ODI series 1-0",
+          "summary": "Chasing 246 in East London, South Africa won with 79 balls to spare. Quinton de Kock hit 70 off 48 and Tony de Zorzi made an unbeaten 65, while Duan Jansen took 4 for 45 and was player of the match.",
+          "whyItMatters": "South Africa can win the series in Gqeberha on Friday.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.tribuneindia.com/news/bangladesh/south-africa-thrash-bangladesh-by-six-wickets-in-1st-odi-take-1-0-lead"
+        },
+        {
+          "headline": "Coventry beat Ipswich 2-0 to open the Premier League midweek",
+          "summary": "Brandon Thomas-Asante scored in the 42nd and 88th minutes. Tonight at 19:30 GMT: Liverpool v Sunderland, Chelsea v Crystal Palace, Manchester City v Leeds and Hull v Nottingham Forest.",
+          "whyItMatters": "It is a big night for City after their 2-2 draw with Arsenal at the weekend.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.com/soccer/scoreboard/_/league/eng.1"
+        },
+        {
+          "headline": "England finish the T20 series in Canberra this morning",
+          "summary": "The fifth T20I against Australia at Manuka Oval starts at 08:15 GMT. England have already won the series; Tom Banton captains in Harry Brook's absence and Thomas Rew is set to debut.",
+          "whyItMatters": "It is a dead rubber, so England are using it to try new players.",
+          "category": "sport",
+          "sourceUrl": "https://www.espn.com.au/cricket/series/24273/preview/1528710/australia-vs-england-5th-t20i-24273"
+        },
+        {
+          "headline": "ISRO aims to fly PSLV again in early 2027 after two failures",
+          "summary": "ISRO carried out a third-stage ground test in November and further checks are under way. Chairman V Narayanan says the first PSLV built by L&T and HAL is ready for a debut in the first quarter of 2027, and ISRO looks set to miss its target of 17 launches this financial year.",
+          "whyItMatters": "PSLV is India's workhorse satellite launcher, and moving production to industry is key to India's commercial launch plans.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.newsbytesapp.com/news/science/isro-to-resume-pslv-flights-next-year-after-2-failures/story"
+        },
+        {
+          "headline": "Wall Street rebounds, led by AI and chip stocks",
+          "summary": "Tuesday close (16:00 ET): Nasdaq Composite 24,800.05 (+1.31%), S&P 500 7,404.20 (+0.81%), Dow Jones 50,935.33 (+0.22%). Strong ISM factory data (55.4) and job openings of about 7.74 million supported the rebound, and the 10-year Treasury yield eased to 4.93%.",
+          "whyItMatters": "Markets now expect the Fed to raise rates by a quarter point on 9 December.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+        },
+        {
+          "headline": "FTSE 100 closes at a two-week high",
+          "summary": "Tuesday close (16:30 GMT): FTSE 100 10,785.39 (+0.84%). Banks gained about 1.1%, BP and Shell followed oil higher, Glencore rose 3.9% on copper and defence names rose after the new strategy; Man Group fell 6.4% after a target cut.",
+          "whyItMatters": "UK manufacturing data beat expectations, but higher shop prices keep talk of further Bank of England tightening alive.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.marketscreener.com/news/ftse-100-closes-at-two-week-high-on-gains-in-commodities-banks-ce7851dfd18aff27"
+        },
+        {
+          "headline": "Sensex and Nifty fall more than 1% on oil, yields and the RBI (LIVE)",
+          "summary": "At 10:17 IST on Wednesday, still trading: Sensex 83,440.07 (-1.23%), Nifty 50 25,604.95 (-1.11%), led lower by IT, FMCG and financials. Tuesday's closes were Sensex 84,483.08 (-0.63%) and Nifty 25,893.25 (-0.98%).",
+          "whyItMatters": "Investors are bracing for an RBI hike on Friday, though foreign investors bought a net Rs 604 crore on Tuesday, their 15th buying session in a row.",
+          "category": "markets",
+          "badge": "update",
+          "sourceUrl": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+        }
+      ]
+    }
+  ]
+}
