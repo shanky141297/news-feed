@@ -1,7 +1,205 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-03T18:51:49Z",
+  "lastUpdated": "2026-12-04T06:52:50Z",
   "entries": [
+    {
+      "id": "2026-12-04-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T06:52:50Z",
+      "title": "Morning Briefing · 4 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/ELXVrVm166zCukrrsBAED7",
+      "headlines": [
+        "RBI raises the repo rate by 50 basis points to 6%, its biggest hike since 2022, yet Sensex and Nifty rise as banks rally.",
+        "Russia summons the UK and French ambassadors over an alleged Burnham-Macron call transcript that both governments call a forgery.",
+        "Germany summons Russia's envoy and pledges more air defence after some of the most intense strikes on Kyiv since 2022.",
+        "Bitcoin falls below $52,000, a two-year low, after a US warning that AI advances threaten some encryption.",
+        "US November jobs report lands at 13:30 GMT today, days before the Fed's 8-9 December meeting."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Russia summons UK and French ambassadors over a disputed call transcript",
+          "summary": "Moscow called in the British and French ambassadors over what it says is a transcript of a call between Prime Minister Andy Burnham and President Macron. London calls the document fake and Paris calls it a crude forgery; Lavrov says he believes it is authentic but offered no evidence. Separately, US envoys Witkoff and Kushner described talks in Washington with UK, French and German national security advisers as productive.",
+          "whyItMatters": "A diplomatic row with London and Paris lands just as Western capitals are coordinating on Ukraine, and raises the temperature around any peace talks.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.arabnews.com/world/russia-attacks-kyiv-as-diplomatic-hostilities-intensify-3015161"
+        },
+        {
+          "headline": "Germany summons Russia's envoy after Kyiv strikes; more IRIS-T air defence promised",
+          "summary": "Russian strikes killed at least eight people across Ukraine on Thursday, four of them in an attack on a Kyiv shopping centre, with at least 36 wounded in the capital. Berlin summoned Russia's ambassador after its embassy was damaged a day earlier and will send more IRIS-T SLM systems; the UN called the attacks some of the most intense on Kyiv since 2022. Foreign Secretary Ed Miliband called strikes near diplomatic buildings reckless and dangerous.",
+          "whyItMatters": "Strikes damaging embassies push European governments toward more air-defence aid and harder diplomatic responses.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.arabnews.com/world/russia-attacks-kyiv-as-diplomatic-hostilities-intensify-3015161"
+        },
+        {
+          "headline": "Saudi-led coalition shoots down a Houthi cruise missile over Riyadh",
+          "summary": "The coalition said it intercepted and destroyed a cruise missile over the Riyadh region early on Friday, with no casualties reported. The Houthis claimed four operations against Saudi targets including an airport, an oil pumping station and a power plant; those claims have not been independently verified.",
+          "whyItMatters": "It is the second Houthi strike on the Saudi capital this week, after debris injured four people earlier, pointing to a widening Gulf front.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
+        },
+        {
+          "headline": "UN alarmed as storms flood more than 2,800 shelters in Gaza",
+          "summary": "UN chief Antonio Guterres said storms had flooded or damaged more than 2,800 shelters in Gaza, and a five-year-old boy was reported drowned near Khan Younis. He said it was unacceptable that Palestinians face a fourth winter without adequate shelter.",
+          "whyItMatters": "Winter weather is worsening a humanitarian crisis where most people still live in tents or damaged buildings.",
+          "category": "world",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
+        },
+        {
+          "headline": "Rosebank: Burnham says the government is not dragging its feet",
+          "summary": "The Prime Minister said a decision on whether the Rosebank oilfield can be drilled will come soon but must be legally sound. Reports suggest it will not arrive before Christmas, and possibly not until January, with Labour MPs split on the project.",
+          "whyItMatters": "Rosebank is the biggest test of the government's energy and climate balance, and a delay keeps both the industry and campaigners waiting.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.aol.co.uk/articles/government-not-dragging-feet-rosebank-143904000.html"
+        },
+        {
+          "headline": "Eight Palestine Action supporters convicted over £1m damage",
+          "summary": "Eight supporters of Palestine Action were found guilty of causing about £1 million of criminal damage at an Israeli-linked defence company's UK site, according to media reports.",
+          "whyItMatters": "The verdict is one of the larger criminal cases tied to the group's direct-action campaign against defence firms.",
+          "category": "uk",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
+        },
+        {
+          "headline": "RBI hikes the repo rate by 50 bps to 6% and raises its growth forecast",
+          "summary": "The Reserve Bank of India raised its key rate by half a point to 6% on Friday, against market expectations of a quarter point, and kept its calibrated tightening stance with room for more. It lifted its FY27 GDP forecast to 7.5% from 7.1% and inflation to 5.3% from 5.2%. Governor Sanjay Malhotra flagged low reservoir levels and a strong El Nino as risks to the rabi crop and rural demand.",
+          "whyItMatters": "Home loan and business borrowing costs will rise; it is the largest single increase since September 2022 and signals the RBI is putting inflation first.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/3-reasons-why-stock-market-rebounded-despite-largest-rbi-rate-hike-since-2022-571206-2026-12-04"
+        },
+        {
+          "headline": "Delimitation package passed: what has to happen next",
+          "summary": "After the Rajya Sabha vote on Thursday, the constitutional amendment still needs ratification by at least 14 of the 28 state legislatures and then the President's assent. Only after the Delimitation (Second) Bill comes into force can a commission chaired by a Supreme Court judge be set up to redraw constituencies, with drafts, objections and public hearings to follow.",
+          "whyItMatters": "The government wants the new map and women's reservation in place for the 2029 general election, but the last commission took six years.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.outlookindia.com/national/delimitation-bills-passed-by-parliament-but-implementation-is-still-far-off-what-the-government-needs-to-do-next"
+        },
+        {
+          "headline": "No new Immigration Rules or fee changes in the past 48 hours",
+          "summary": "GOV.UK shows no new Statement of Changes or fee announcement on 2-4 December; the latest statement is still HC 584 of 3 September, whose final stage starts on 9 December (an EU Settlement Scheme identity-document change). Rules already in force: Graduate visa grants fall to 18 months for applications made from 1 January 2027, and Temporary Shortage List roles need a Certificate of Sponsorship issued before 31 December.",
+          "whyItMatters": "For Indian graduates in the UK, applying for the Graduate visa by 31 December still secures two years; sponsors should check shortage-list dates now.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Earned settlement still a proposal; first rules expected from December",
+          "summary": "The plan to make 10 years the standard route to ILR, with shorter 3 and 5 year paths and longer ones for some, has not been written into the Immigration Rules. The Home Secretary told Parliament on 2 November that changes would start to be laid from the December rules, with implementation through 2027; earnings tests, transition details and fees are still being finalised.",
+          "whyItMatters": "Skilled Workers counting down to ILR should watch for this month's statement, which may set the first effective dates.",
+          "category": "immigration",
+          "badge": "proposal",
+          "sourceUrl": "https://www.lewissilkin.com/insights/2026/11/03/home-office-sets-out-revised-earned-settlement-framework-102o7co"
+        },
+        {
+          "headline": "Spurs held 1-1 by Fulham",
+          "summary": "Rodrigo Muniz put Fulham ahead after 21 minutes and Lucas Bergvall's deflected shot levelled on the hour on Thursday night. Spurs managed one shot on target and sit eighth on 19 points; Fulham rise to 16th.",
+          "whyItMatters": "A flat performance for Tottenham before Sunday's north London derby against leaders Arsenal.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.nbcsports.com/soccer/live/tottenham-hotspur-vs-fulham-live-updates-score-goals-highlights-stats-2026-december-3"
+        },
+        {
+          "headline": "Big weekend: Chelsea v Liverpool, Brentford v City, then the north London derby",
+          "summary": "Saturday brings Chelsea v Liverpool at 12:30 and Brentford v Manchester City at 20:00 GMT; Sunday has Tottenham v Arsenal at 16:30. Arsenal lead on 30 points, four clear of City, with Liverpool on 25.",
+          "whyItMatters": "City can cut the gap to one point before Arsenal kick off on Sunday.",
+          "category": "sport",
+          "sourceUrl": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-5-6-december-2026/"
+        },
+        {
+          "headline": "Cricket: India's white-ball squads for Sri Lanka expected today",
+          "summary": "Selectors are reported to be naming India's ODI and T20I squads on Friday; the BCCI has not confirmed timing. Sri Lanka have already named Kusal Mendis captain of both sides. ODIs are on 13, 16 and 19 December in Visakhapatnam, Bengaluru and Ahmedabad, then T20Is on 22, 24 and 27 December in Rajkot, Cuttack and Pune.",
+          "whyItMatters": "Shubman Gill's captaincy and the fitness of Jasprit Bumrah and Hardik Pandya are the main questions.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://www.crictracker.com/cricket-news/sri-lanka-announce-odi-and-t20i-squads-for-india-tour-4142/"
+        },
+        {
+          "headline": "Europa Clipper completes its Earth flyby, heading for Jupiter",
+          "summary": "NASA confirmed the spacecraft completed its gravity assist past Earth on Thursday evening, its last planetary flyby before arriving at Jupiter in 2030.",
+          "whyItMatters": "The boost sets the trajectory for a mission that will study whether Jupiter's moon Europa could support life.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+        },
+        {
+          "headline": "Two Falcon 9 launches scheduled today",
+          "summary": "SpaceX plans to launch MDA's CHORUS imaging satellites from Cape Canaveral at 12:55 GMT, its first Florida Falcon 9 flight in about six weeks, and the NROL-132 reconnaissance mission from Vandenberg from 20:02 GMT. ISRO has no launch this week; its PSLV return to flight is targeted for January.",
+          "category": "space",
+          "sourceUrl": "https://www.yahoo.com/news/weather-news/articles/live-florida-news-updates-spacex-115001010.html"
+        },
+        {
+          "headline": "FTSE 100 notches a second record close at 10,926.52 (+0.02%)",
+          "summary": "London's blue chips closed flat but at a fresh high on Thursday 3 December, as gains in industrials offset losses in banks and energy, with traders cautious ahead of US jobs data.",
+          "category": "markets",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-hits-second-consecutive-record-close-at-10926/"
+        },
+        {
+          "headline": "Wall Street mixed: Dow -0.20%, S&P 500 +0.06%, Nasdaq +0.34%",
+          "summary": "At Thursday's close the Dow was 51,156.87, ending a seven-day winning run as Salesforce fell 4.9%; the S&P 500 was 7,405.98 and the Nasdaq 24,773.02. Chip and cybersecurity stocks rallied after an NSA post-quantum advisory (AMD about +7%, Micron +5.8%), while Nvidia slipped 0.8% after its chief told senators chips are being smuggled.",
+          "category": "markets",
+          "sourceUrl": "https://www.stl.news/stock-market-closing-report-december-3-2026/"
+        },
+        {
+          "headline": "Sensex +0.86%, Nifty 50 +0.53% after the RBI hike (LIVE)",
+          "summary": "At 11:13 IST the Sensex was near 84,060 and the Nifty 50 at 25,784 after an initial dip; banks led as investors bet on wider lending margins (Axis +3.2%), while rate-sensitive realty fell about 1%. Gains had narrowed to about 400 Sensex points by the governor's midday briefing. Markets are still trading; close is 15:30 IST (10:00 GMT).",
+          "whyItMatters": "Foreign investors sold a net Rs 1,096 crore on Thursday, so flows after the hike are worth watching.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://upstox.com/news/market-news/trading/nifty-50-and-sensex-jump-0-3-after-50-bps-rate-hike-nifty-bank-surged-500-points-fy-27-gdp-forecast-raised-to-7-5/article-204473/"
+        },
+        {
+          "headline": "Bitcoin breaks below $52,000; Asian shares and US futures slip",
+          "summary": "Bitcoin fell about 9% to around $51,600 early Friday after a joint US security agencies warning that AI advances threaten some cryptography; Strategy fell 15.5% and Coinbase 9.9% on Thursday. US futures were lower and Brent crude fell 1% to about $92.",
+          "whyItMatters": "The slide is spilling into crypto-linked stocks and risk appetite ahead of the jobs data.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.news4jax.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-evening",
       "type": "briefing",
@@ -722,164 +920,6 @@
           "category": "markets",
           "badge": "update",
           "sourceUrl": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-01",
-      "generatedAt": "2026-12-01T18:51:54Z",
-      "title": "Evening Briefing · 1 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/CHezfuPs535Xpkyoh6B8ST",
-      "headlines": [
-        "Lok Sabha passes the delimitation amendment 363 to 166; the Rajya Sabha takes it up on Wednesday",
-        "Xi gives Kim Jong Un a lavish Beijing welcome and pledges closer economic ties",
-        "Oil jumps about 5% after Iran's Guards claim three tankers hit mines near Hormuz (unverified)",
-        "FTSE 100 closes at a two-week high while Sensex and Nifty end lower",
-        "Burnham sets out a line in the sand on AI and says the DWP hack looks AI-enabled"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 4
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 1
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 1
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 1
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Xi gives Kim a lavish Beijing welcome and pledges closer economic ties",
-          "summary": "Kim Jong Un was received at the Great Hall of the People on his first state visit to China. Xi called for both governments to carry out existing agreements, widen practical cooperation and build cross-border infrastructure. No specific deals were announced and the nuclear issue was not raised in public readouts.",
-          "whyItMatters": "China accounts for about 98% of North Korea's recorded trade, and the visit underlines Pyongyang's tilt back towards Beijing while talks with Washington stay frozen.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.cp24.com/news/world/2026/12/01/xi-gives-north-koreas-kim-a-lavish-welcome-in-beijing-pledges-closer-economic-ties/"
-        },
-        {
-          "headline": "Iran's Guards say three tankers struck mines near Hormuz; oil jumps about 5%",
-          "summary": "Iran's IRGC navy said three oil tankers hit naval mines in the Strait of Hormuz, causing explosions and fires, but named no ships; the claim could not be independently verified. Brent rose 4.7% to about $94.7 and US crude 4.9% to about $86.5.",
-          "whyItMatters": "Higher oil feeds straight into inflation and pushed bond yields up today.",
-          "category": "world",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
-        },
-        {
-          "headline": "Ukraine: strikes kill five as US envoys brief the Senate on peace talks",
-          "summary": "AP reported Russian drone and missile attacks on Kyiv and other cities that killed five people and wounded more than 20. US envoys Steve Witkoff and Jared Kushner were due to brief the Senate Foreign Relations Committee on the talks, and the Kremlin expects another round before year-end.",
-          "whyItMatters": "Strikes and diplomacy are running in parallel, with Estonia's border closure adding to tension on NATO's eastern edge.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-        },
-        {
-          "headline": "Sarkozy loses his appeal over Libyan campaign funding",
-          "summary": "A French appeal court upheld Nicolas Sarkozy's conviction and five-year sentence in the Libya financing case. He says he will take the case to France's highest court.",
-          "whyItMatters": "It is the most serious conviction of a former French president in modern times and lands as France heads towards its 2027 election.",
-          "category": "world",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-        },
-        {
-          "headline": "Burnham draws an AI line in the sand after the DWP hack",
-          "summary": "At the Liaison Committee the prime minister said the DWP cyber attack appears to have been carried out with AI tools and set out four principles: human control, transparency, independent checks and AI for public good. He wants a G20 accord on AI when the UK hosts next year. Affected DWP services remain offline and there is no evidence so far that personal data was taken.",
-          "whyItMatters": "Benefit claimants may still face disruption, and the government is signalling tougher AI rules ahead of its 10-year plan.",
-          "category": "uk",
-          "badge": "update",
-          "sourceUrl": "https://www.publictechnology.net/2026/12/01/news/burnham-indicates-dwp-attack-was-ai-enabled-and-pledges-line-in-the-sand-for-tech/"
-        },
-        {
-          "headline": "Lok Sabha passes the delimitation amendment 363 to 166",
-          "summary": "The Constitution (132nd Amendment) Bill cleared the two-thirds bar by 10 votes after the DMK and NCP (Sharadchandra Pawar) backed the government. It raises the Lok Sabha ceiling from 550 to 850 seats, gives every state 50% more seats while freezing current shares until 2051, and opens the way to a 33% quota for women after delimitation.",
-          "whyItMatters": "The Rajya Sabha takes it up on Wednesday 2 December; it then needs approval from at least half of the state legislatures, so it is not law yet.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01"
-        },
-        {
-          "headline": "No new Immigration Rules or fee changes today",
-          "summary": "GOV.UK shows no new Statement of Changes or fee update on 1 December; the only UKVI items in the past day were routine updates to the sponsor registers and illegal-working penalty reports. HC 584 remains the latest Statement of Changes.",
-          "whyItMatters": "Reminder: Graduate visa grants fall from two years to 18 months for applications made from 1 January 2027, so applying by 31 December keeps the two-year grant. Earned settlement remains a proposal with no confirmed start date.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/organisations/uk-visas-and-immigration"
-        },
-        {
-          "headline": "Premier League midweek opens tonight with Coventry v Ipswich",
-          "summary": "Coventry v Ipswich kicks off at 20:00 GMT. Wednesday brings eight more games, including Brentford v Arsenal and Newcastle v Manchester United at 20:15 and Liverpool v Sunderland, Manchester City v Leeds and Chelsea v Crystal Palace at 19:30.",
-          "whyItMatters": "Arsenal's trip to Brentford is the pick for the title race.",
-          "category": "sport",
-          "badge": "update",
-          "sourceUrl": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/275388"
-        },
-        {
-          "headline": "South Africa bowl Bangladesh out for 245 in the first ODI",
-          "summary": "Duan Jansen took four wickets as South Africa restricted Bangladesh to 245 in the first of three ODIs. The result of the chase was not confirmed at the time of writing.",
-          "category": "sport",
-          "badge": "developing",
-          "sourceUrl": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-report"
-        },
-        {
-          "headline": "Cygnus XL S.S. Jim Lovell captured at the ISS",
-          "summary": "NASA astronaut Jessica Watkins, backed up by Luke Delaney, grabbed the cargo ship with Canadarm2 at 07:54 GMT. Ground controllers will install it on the Unity module; it carries about 11,000 lb of science and supplies and stays until May 2027.",
-          "whyItMatters": "It restocks the station after Sunday's launch. ISRO has posted no new press releases since September.",
-          "category": "space",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/"
-        },
-        {
-          "headline": "FTSE 100 closes at a two-week high",
-          "summary": "Close, Tue 1 Dec, 16:30 GMT: FTSE 100 10,785.39 (+90.23, +0.84%). Banks, miners and energy stocks led as oil and copper rose, with Glencore up 3.9% and Centrica up 3.3%; a strong UK manufacturing PMI also helped.",
-          "whyItMatters": "London's commodity-heavy index benefits when oil and metals rise, unlike tech-led markets.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.marketscreener.com/news/ftse-100-closes-at-two-week-high-on-gains-in-commodities-banks-ce7851dfd18aff27"
-        },
-        {
-          "headline": "Sensex and Nifty fall as oil climbs",
-          "summary": "Close, Tue 1 Dec, 15:30 IST: Sensex 84,483.08 (-537.94, -0.63%); Nifty 50 25,893.25 (-257.30, -0.98%). Autos and realty fell more than 1% and banks weighed, with Bajaj Auto, Power Grid and Sun Pharma the biggest Nifty losers.",
-          "whyItMatters": "Rising oil, a strong dollar and high US yields are weighing on Indian stocks ahead of Friday's RBI decision.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-        },
-        {
-          "headline": "Wall Street extends its rebound, led by AI stocks (LIVE)",
-          "summary": "LIVE, still trading, as of 11:32 ET (16:32 GMT): S&P 500 about 7,401 (+0.76%), Dow Jones about 51,015 (+0.38%), Nasdaq Composite about 24,740 (+1.06%). Chip stocks rose while strong manufacturing and job-openings data pushed the 10-year yield back above 5%.",
-          "whyItMatters": "Investors widely expect the Fed to raise rates on 9 December, which could cap the recovery from a weak November.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
         }
       ]
     }
