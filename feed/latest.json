@@ -1,7 +1,241 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T18:47:00Z",
+  "lastUpdated": "2026-12-05T06:52:25Z",
   "entries": [
+    {
+      "id": "2026-12-05-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T06:52:25Z",
+      "title": "Morning Briefing · 5 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/KyYRWRqgBftCkxmZDKXnbw",
+      "headlines": [
+        "AI sell-off hits Wall Street as Nvidia delays its quarterly filing",
+        "Bitcoin drops below $50,000 for the first time since early 2024",
+        "US F-16 lost near the Strait of Hormuz; pilot rescued",
+        "Earned settlement: first rules to be laid this month, in force from January",
+        "OECD lifts UK growth forecast but sees inflation near 4.5% early next year"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 6
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 3
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "US F-16 goes down near the Strait of Hormuz; pilot rescued",
+          "summary": "An American F-16 crashed near the Strait of Hormuz on Friday. US Central Command confirmed the pilot was recovered and President Trump said he was in good shape; no cause has been given. CENTCOM separately said US aircraft destroyed a second Iranian uncrewed boat it suspected of trying to lay mines in the strait.",
+          "whyItMatters": "Roughly a fifth of the world's oil passes through the strait, so any escalation there feeds straight into energy prices, with Brent already near $90.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "Saudi-led coalition says it intercepted another Houthi missile aimed at Riyadh",
+          "summary": "The coalition said it shot down a ballistic missile fired from Yemen at the Saudi capital overnight. Witnesses reported a loud blast after an early-warning alert. The interception claim comes from the coalition and has not been independently verified.",
+          "whyItMatters": "It is the latest in a run of Houthi attacks on Saudi Arabia this week, a sign the Yemen front is reopening alongside tensions in the Gulf.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "EU adds Russia sanctions; France summons Russian envoy over disputed call record",
+          "summary": "The EU said it is adopting new sanctions on Russia over attacks on Ukrainian civilians. France summoned Russia's charge d'affaires over what Paris and London call a fabricated account of a Macron-Burnham call; the Kremlin insists the record is genuine and says Kyiv wants to drag talks out until 2029.",
+          "whyItMatters": "The row is widening just as peace talks stall, and it puts the UK directly in Moscow's line of fire.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "John Bolton sentenced to six months in prison",
+          "summary": "The former US national security adviser was jailed for six months and fined more than $2 million after pleading guilty to unlawfully keeping national defence information. The judge said probation would not be enough.",
+          "whyItMatters": "A prison term for a former senior official in a classified-documents case is rare, and Bolton is a prominent critic of President Trump.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "US Supreme Court clears the way for the Fort Hood gunman's execution",
+          "summary": "The court refused Nidal Hasan's final request for a stay, with no dissents. Hasan killed 13 people at Fort Hood in 2009; President Trump said the firing-squad execution would go ahead imminently.",
+          "whyItMatters": "It would be the first US military execution since 1961, using a method rights groups have condemned.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "China-linked hackers suspected in US government intrusions, NYT reports",
+          "summary": "The New York Times, citing US officials, reported that hackers most likely linked to China broke into US government systems, including networks used by the CIA and FBI, with help from an AI tool. There is no official attribution yet.",
+          "whyItMatters": "If confirmed, it would mark a serious step up in AI-assisted espionage against core US agencies.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "OECD lifts UK growth forecast but warns inflation will climb towards 4.5%",
+          "summary": "In its Economic Outlook on Friday the OECD raised UK growth to 1.6% for 2026 (from 1.1%) and 1.2% for 2027. It expects inflation to peak around 4.5% early next year and the Bank of England to raise Bank Rate to 4.25% during 2027. World growth for 2026 was raised to 3.2%.",
+          "whyItMatters": "A higher inflation path points to rising borrowing and mortgage costs next year, which matters for anyone fixing a mortgage or budgeting for 2027.",
+          "category": "uk",
+          "sourceUrl": "https://www.taylortailored.co.uk/news-current-affairs/oecd-raises-uk-growth-forecast-inflation-warning-2027"
+        },
+        {
+          "headline": "Man denies murdering Ann Widdecombe and plotting against Nigel Farage",
+          "summary": "Joshua Kerry, 28, appeared at the Old Bailey by video link and pleaded not guilty to the murder of the former minister in July and to preparing terrorist acts aimed at Reform UK leader Nigel Farage and other public figures. His trial is set for June.",
+          "whyItMatters": "It is one of the gravest cases of political violence in Britain in years and keeps the safety of public figures under scrutiny.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://kfgo.com/2026/12/04/uk-man-pleads-not-guilty-to-murder-of-ex-minister-widdecombe-plot-against-farage"
+        },
+        {
+          "headline": "Odisha spurious liquor deaths rise to 37",
+          "summary": "The toll from toxic liquor in the Simulia area of Balasore (Baleshwar) district has reached 37, with more than 50 people in hospital. The state Crime Branch has taken over the inquiry, the accused liquor trader died in jail custody, and the opposition wants the excise minister to resign.",
+          "whyItMatters": "It is one of the deadliest hooch tragedies in the state in years and puts pressure on the government over illicit liquor networks.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://enewsinsight.com/tni-morning-news-headlines-december-5-2026/"
+        },
+        {
+          "headline": "States line up to ratify the delimitation amendment",
+          "summary": "After Parliament passed the Constitution (132nd Amendment) Bill, at least 11 states, including Odisha, are arranging special or brought-forward Assembly sittings to ratify it.",
+          "whyItMatters": "Ratification by at least half the states is the next legal step before the expansion of seats and the women's quota can move ahead.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://enewsinsight.com/tni-morning-news-headlines-december-5-2026/"
+        },
+        {
+          "headline": "Supreme Court Constitution Bench to examine how Election Commissioners are appointed",
+          "summary": "A five-judge bench will take up the legal questions over the law governing the selection of Election Commissioners.",
+          "whyItMatters": "The selection panel, which replaced the Chief Justice with a Union minister, has been contested since 2023 and goes to the heart of the Election Commission's independence.",
+          "category": "india",
+          "sourceUrl": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-5-2026-national-international-education-sports-069659.html"
+        },
+        {
+          "headline": "Earned settlement: first rules to be laid in December, effective January 2027",
+          "summary": "In a response to the Commons Home Affairs Committee published on 4 December, the Government said the first stage of the reforms will be laid as Immigration Rules this month and take effect in January 2027, with more changes in 2027 and 2028. Care workers who entered before May 2025 keep a five-year route, and it rejected exempting people who arrived before 2021; a Lords committee has asked the Home Secretary for draft rules and impact assessments within two weeks.",
+          "whyItMatters": "Under the proposal the standard qualifying period for ILR doubles from 5 to 10 years, which would affect many Indian Skilled Worker visa holders; the transitional rules in the coming Statement of Changes will decide who is caught.",
+          "category": "immigration",
+          "badge": "proposal",
+          "sourceUrl": "https://www.ein.org.uk/news/lords-committee-seeks-greater-clarity-scale-and-impact-earned-settlement-changes"
+        },
+        {
+          "headline": "No new Statement of Changes or fee changes in the past 48 hours",
+          "summary": "Immigration law trackers report nothing new laid between 3 and 5 December. The GOV.UK collection could not be loaded directly during this run, so check it before acting.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "South Africa crush Bangladesh by 123 runs to seal the ODI series",
+          "summary": "Hundreds from Pretorius and Stubbs carried South Africa to 357 in windy Gqeberha, and Bangladesh never got close. South Africa lead 2-0 with one match left.",
+          "whyItMatters": "It locks up the series and frees South Africa to try fringe players in the final game.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-report"
+        },
+        {
+          "headline": "Chelsea v Liverpool at Stamford Bridge, 12:30 today",
+          "summary": "Liverpool arrive third on 25 points after a stoppage-time win at Sunderland; Chelsea are ninth on 19 after 13 games. Previews expect Isak to lead Liverpool's attack with Ekitike unavailable.",
+          "whyItMatters": "A Liverpool win keeps them in the chasing pack at the top; Chelsea need points to stay in touch with the European places.",
+          "category": "sport",
+          "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/chelsea-vs-liverpool-prediction-05-12-2026/"
+        },
+        {
+          "headline": "World Chess Championship: Sindarov two points clear of Gukesh",
+          "summary": "Game nine was drawn, leaving Uzbekistan's Javokhir Sindarov two points ahead of India's defending champion D Gukesh.",
+          "whyItMatters": "Gukesh is running short of games to win back the deficit and keep his title.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-5-2026-national-international-education-sports-069659.html"
+        },
+        {
+          "headline": "Starship Flight 16 could fly as soon as 16 December",
+          "summary": "Tracking lists put SpaceX's next Starship flight no earlier than 16 December, which would be a record 33-day turnaround after Flight 15 on 13 November. The booster and ship have yet to complete static fires, and the FAA has set a ground-testing flight restriction at Starbase until 1 January.",
+          "whyItMatters": "Flight 15 made the first catch of an upper stage; a quick follow-up would show how fast SpaceX can make the system reusable.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15"
+        },
+        {
+          "headline": "Amazon books 120 New Glenn launches for its Leo satellite network",
+          "summary": "Amazon has signed for 120 Blue Origin New Glenn launches from 2029, 70 of them on a larger variant, and announced about $2 billion of new satellite factory and R&D investment in Washington state.",
+          "whyItMatters": "It is a large vote of confidence in Blue Origin as a rival to SpaceX and in Amazon's challenge to Starlink.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"
+        },
+        {
+          "headline": "ISRO: no change, PSLV return still aimed at early 2027",
+          "summary": "No new ISRO launch news overnight. The PSLV is due back in early 2027 after two consecutive failures, and a smaller rocket launch is planned this month.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.newsbytesapp.com/news/science/isro-to-resume-pslv-flights-next-year-after-2-failures/story"
+        },
+        {
+          "headline": "Wall Street close: Nasdaq -2.37%, S&P 500 -1.47%, Dow -0.77%",
+          "summary": "Nvidia fell about 8% after a report it would delay its quarterly 10-Q filing, Oracle lost more than 9%, and a WSJ report that OpenAI's revenue growth has stalled hit AI stocks. November payrolls fell by 6,000 against forecasts of about 90,000 added, though unemployment slipped to 4.0%.",
+          "whyItMatters": "Markets still price a quarter-point Fed rate rise next week, so investors face higher rates just as the AI trade wobbles.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+        },
+        {
+          "headline": "FTSE 100 record close at 10,976.26 (+0.46%) after first move above 11,000",
+          "summary": "London's blue-chip index passed 11,000 during Friday for the first time and closed at a third straight record, as investors moved into defensive stocks and away from US tech.",
+          "whyItMatters": "The FTSE's light exposure to AI stocks is making it a relative safe haven while Wall Street sells off.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-breaks-11000-for-first-time-and-hits-record-close/"
+        },
+        {
+          "headline": "Sensex 83,796.94 (+0.52%), Nifty 50 25,698.90 (+0.20%) at Friday close",
+          "summary": "Indian shares rose on Friday as investors looked past the RBI's 50 basis point rate rise to 6% and its higher growth forecast. Indian markets are closed for the weekend.",
+          "whyItMatters": "Monday's open will test whether Wall Street's AI sell-off spills into Indian tech stocks.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+        },
+        {
+          "headline": "Bitcoin falls below $50,000 on quantum-encryption fears",
+          "summary": "Bitcoin dropped more than 10% on Friday to about $48,000, its lowest in nearly three years, after a US government warning on encryption risks from AI and quantum computing and a reported Anthropic warning about weaknesses in some cryptography.",
+          "whyItMatters": "It is down more than 38% in a month, and the slide is feeding wider risk-off sentiment.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-evening",
       "type": "briefing",
@@ -781,189 +1015,6 @@
           "category": "markets",
           "badge": "developing",
           "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-02",
-      "generatedAt": "2026-12-02T18:47:17Z",
-      "title": "Evening Briefing · 2 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/LbxaSVLwys9cAEnQRCdWkr",
-      "headlines": [
-        "Iran says two more tankers hit mines near Hormuz; Brent tops 96 dollars (claim unverified)",
-        "FTSE 100 closes at a record high, up 1.29% to 10,924.10",
-        "Delimitation amendment reaches the Rajya Sabha; vote expected Thursday",
-        "Burnham and Badenoch clash over school reforms at PMQs",
-        "Sensex sheds 852 points as IT and oil weigh; rupee at 93.12"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 3
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 2
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 2
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 2
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 3
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 2
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Iran claims two more tanker mine strikes near Hormuz; Brent breaks 96 dollars",
-          "summary": "Iran's Revolutionary Guards navy said two more tankers struck mines late on Tuesday and caught fire, one near Khasab in Oman. The ships were not named and the strikes have not been independently confirmed; the UK's maritime agency separately reported an LNG tanker hit by an unidentified projectile. Brent crossed 96 dollars a barrel before easing, still up more than 1 percent.",
-          "whyItMatters": "The claimed toll has risen since this morning and oil is now about 96 dollars, which is feeding into UK energy shares, Indian stocks and the rupee.",
-          "category": "world",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains"
-        },
-        {
-          "headline": "US envoys brief senators on Ukraine; Russian strikes hit Kharkiv",
-          "summary": "Steve Witkoff and Jared Kushner gave senators an almost two-hour closed briefing, their first to Congress on the talks. Kushner said the US hopes to share peace concepts with Russia soon, while Democrats complained about the delay and stalled air-defence deliveries. A Russian strike on a Kharkiv bus station killed at least six people.",
-          "whyItMatters": "Washington and European partners are drafting proposals for Moscow, with another round of talks hoped for before the year ends, but the fighting has not let up.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism"
-        },
-        {
-          "headline": "UAE leaves the US-led Quad mediating Sudan's war",
-          "summary": "Reuters reported that the United Arab Emirates has withdrawn from the four-country group trying to broker an end to the war in Sudan.",
-          "whyItMatters": "The UAE is one of the most influential outside players in the conflict, so its exit weakens the main diplomatic track.",
-          "category": "world",
-          "sourceUrl": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
-        },
-        {
-          "headline": "PMQs: Burnham and Badenoch's angriest clash yet, over school reform",
-          "summary": "Kemi Badenoch spent all six questions attacking the schools package Education Secretary Lucy Powell set out on Monday, arguing it would undo reforms she said had made English schools world-leading. Andy Burnham said he was fully behind Powell and dismissed the attack as a personal rant.",
-          "whyItMatters": "Education is shaping up as a central dividing line between the parties, and Burnham has tied himself personally to the reforms.",
-          "category": "uk",
-          "sourceUrl": "https://www.newstatesman.com/politics/westminster/2026/12/pmqs-school-reforms-spark-burnham-and-badenochs-biggest-bust-up-yet"
-        },
-        {
-          "headline": "Berkeley profit warning knocks housebuilders",
-          "summary": "Berkeley shares fell about 10 percent after it cut its annual pre-tax profit target to around 265 million pounds. Barratt Redrow lost about 2 percent.",
-          "whyItMatters": "It is a fresh sign of pressure on UK housebuilders and the housing market, and it kept the sector out of today's record rally.",
-          "category": "uk",
-          "sourceUrl": "https://www.marketscreener.com/news/commodity-stocks-push-ftse-100-to-two-week-high-berkeley-slumps-ce7851dcdd8df427"
-        },
-        {
-          "headline": "Delimitation bills in the Rajya Sabha; vote expected Thursday",
-          "summary": "Three delimitation bills, led by the 132nd Amendment, were tabled in the upper house, with 16 hours set aside for debate, and Prime Minister Modi spoke for about an hour. Business Standard expects the vote on Thursday 3 December. A two-thirds majority needs 163 votes; the paper puts the NDA at 146, with BJD, BRS, YSRCP and DMK holding 20 seats between them.",
-          "whyItMatters": "The bill would enlarge the Lok Sabha and redraw seats, and if it passes at least 14 of 28 state legislatures must ratify it. Voting data show 16 opposition MPs cross-voted, stayed away or abstained in Tuesday's Lok Sabha vote.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/politics/sixteen-opposition-mps-cross-voted-absented-or-abstained-voting-data-126120201372_1.html"
-        },
-        {
-          "headline": "CJI Surya Kant: rights do not depend on an electoral majority",
-          "summary": "Speaking at the LM Singhvi Memorial Lecture in Delhi, the Chief Justice said fundamental rights are protected precisely so that they do not hinge on the majority's wishes. He also described judicial review as a check on power rather than a replacement for government.",
-          "whyItMatters": "The remarks come during a week of major constitutional change in Parliament. He did not refer to any specific bill.",
-          "category": "india",
-          "sourceUrl": "https://theprint.in/india/fundamental-rights-do-not-depend-on-preferences-of-electoral-majority-cji-surya-kant/3116020/"
-        },
-        {
-          "headline": "No new Immigration Rules or fee changes today",
-          "summary": "GOV.UK still lists HC 584 of 3 September 2026 as the latest Statement of Changes, and the Immigration Rules updates page was last changed on 30 November (Appendix Student). Earned settlement, with a 10-year default route to ILR, remains a proposal from the Home Office's 2 November response, with rules expected to start being laid from December.",
-          "whyItMatters": "Indian Skilled Workers heading for ILR are still on the current rules for now. A new Statement of Changes would set the transitional terms.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-        },
-        {
-          "headline": "December dates already in the rules (HC 584)",
-          "summary": "From 1 December, two legacy salary concessions for pre-April 2024 Skilled Workers no longer apply to new applications. From 9 December, the EU Settlement Scheme stops accepting BRPs as identity evidence. For Temporary Shortage List roles and expiring Immigration Salary List entries, the Certificate of Sponsorship must be issued before 31 December 2026, and Graduate visas on applications from 1 January 2027 will run for 18 months.",
-          "whyItMatters": "Sponsors and workers in shortage roles have about four weeks to get a CoS assigned. Check the GOV.UK Skilled Worker and salary list appendices before acting.",
-          "category": "immigration",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.legal500.com/intelligence/united-kingdom/immigration/december-2026-uk-immigration-rule-changes-for-employers"
-        },
-        {
-          "headline": "Marsh hundred wins the last T20I, but England take the series 3-2",
-          "summary": "Mitchell Marsh hit 105 off 58 balls, his second century in a row, as Australia made 164 in Canberra despite losing their last eight wickets for 21. England were bowled out for 131, with Joel Davies taking 3-12 and Spencer Johnson 3-17. Marsh was named player of the series.",
-          "whyItMatters": "England finish the tour with a series win under stand-in captain Tom Banton, though their batting fell away in the final match.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.tribuneindia.com/news/aus-vs-eng/marshs-century-powers-australia-to-33-run-win-in-5th-t20i-england-take-series-3-2"
-        },
-        {
-          "headline": "Premier League: eight games tonight",
-          "summary": "Kick-offs at 19:30 GMT: Liverpool v Sunderland, Chelsea v Crystal Palace, Manchester City v Leeds and Hull v Nottingham Forest. At 20:15: Brentford v Arsenal, Newcastle v Manchester United, Aston Villa v Everton and Bournemouth v Brighton. Tottenham host Fulham on Thursday at 20:00.",
-          "whyItMatters": "A full midweek round can shift the top of the table. Results come after this edition.",
-          "category": "sport",
-          "sourceUrl": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
-        },
-        {
-          "headline": "India next: Sri Lanka at home from 13 December",
-          "summary": "India play three ODIs (Visakhapatnam 13 Dec, Bengaluru 16 Dec, Ahmedabad 19 Dec), then three T20Is (Rajkot 22 Dec, Cuttack 24 Dec, Pune 27 Dec). Squads have not yet been named.",
-          "whyItMatters": "This is India's last white-ball block before a home Border-Gavaskar Test series against Australia in 2027.",
-          "category": "sport",
-          "sourceUrl": "https://www.etvbharat.com/en/sports/india-next-series-2026-check-indian-cricket-team-full-schedule-for-rest-of-season-enn26120201178"
-        },
-        {
-          "headline": "NASA Wallops sets a sounding rocket window for 3 to 18 December",
-          "summary": "NASA's Wallops Flight Facility in Virginia will support a suborbital launch some time in that window. It may be visible locally, but NASA will not give live status updates.",
-          "whyItMatters": "Sounding rockets are a cheap, quick way to test instruments and study the upper atmosphere.",
-          "category": "space",
-          "sourceUrl": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/"
-        },
-        {
-          "headline": "Launches this week: two Falcon 9s on Friday",
-          "summary": "Launch trackers list CHORUS from Cape Canaveral on 4 December at 12:55 UTC and the NROL-132 mission from Vandenberg at 20:02 UTC the same day, followed by OneWeb 21 on 6 December. There was no new ISRO announcement today; PSLV's return to flight is still aimed at early 2027.",
-          "whyItMatters": "Times come from a third-party tracker and can slip, so check again on the day.",
-          "category": "space",
-          "sourceUrl": "https://spacenexus.us/launches/spacex/2026-12"
-        },
-        {
-          "headline": "FTSE 100 closes at a record 10,924.10 (+1.29%)",
-          "summary": "Close, Wednesday 2 Dec, 16:35 GMT: up 138.71 points, beating February's closing high. Shell, BP and Antofagasta rose on higher oil and metals prices, Aberdeen gained 4.3 percent on a buyback and Diageo 3.7 percent, while Berkeley fell about 10 percent.",
-          "whyItMatters": "London's heavy weighting in energy and mining shares is paying off as investors move out of AI and tech stocks.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.lse.co.uk/news/london-market-close-ftse-100-achieves-record-close-but-new-york-mixed-cmenpyr5prxwddy.html"
-        },
-        {
-          "headline": "Sensex 83,630.69 (-1.01%), Nifty 25,670.00 (-0.86%)",
-          "summary": "Close, Wednesday 2 Dec, 15:30 IST: a second day of losses. Nifty IT fell 2.2 percent, with TCS down 3.9 percent, FMCG lost 1.5 percent and IndiGo fell 3.4 percent on fuel costs. The rupee weakened 62 paise to 93.12 per dollar.",
-          "whyItMatters": "Expensive oil, a weak rupee and Friday's RBI decision are keeping Indian investors defensive.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-        },
-        {
-          "headline": "Wall Street splits: Dow up, Nasdaq slips as chips fall (LIVE)",
-          "summary": "LIVE, still trading, as of 13:20 ET (18:20 GMT): Dow Jones 51,364.85 (+0.84%), S&P 500 7,422.95 (+0.25%), Nasdaq Composite 24,755.84 (-0.18%). Nvidia fell on reports of Justice Department subpoenas in chip-smuggling probes, in which it is reported to be a witness, while healthcare led gains. ADP data showed 76,000 private jobs added in November.",
-          "whyItMatters": "Markets put the chance of a quarter-point Fed rate hike on 9 December at about 90 percent. These figures will change before the 21:00 GMT close.",
-          "category": "markets",
-          "badge": "update",
-          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
         }
       ]
     }
