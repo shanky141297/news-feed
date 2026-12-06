@@ -1,7 +1,217 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T06:52:50Z",
+  "lastUpdated": "2026-12-04T18:47:00Z",
   "entries": [
+    {
+      "id": "2026-12-04-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T18:47:00Z",
+      "title": "Evening Briefing · 4 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/9t5cdAhXr3GA41fgJvpMpt",
+      "headlines": [
+        "FTSE 100 breaks 11,000 for the first time and sets a record close of 10,976.26",
+        "Wall Street tech rout: Nasdaq down about 2% in live trade after an OpenAI revenue report",
+        "US payrolls unexpectedly fell by 6,000 in November; unemployment slipped to 4.0%",
+        "London and Paris say Russia's Burnham-Macron call transcript is invented",
+        "India name Sri Lanka squads: Gill to lead the ODIs, Shreyas Iyer the T20Is, Samson left out"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 3
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "UK and France reject Russia's call transcript as a fabrication",
+          "summary": "After Moscow summoned both ambassadors over what it says was a Burnham-Macron call, No 10 and the Elysee issued a joint statement at about 16:00 GMT denying the call existed and accusing the Kremlin of stalling peace talks and making nuclear threats.",
+          "whyItMatters": "This moves the row from denials by aides to a formal joint position, and both capitals are pressing Russia to commit to the next round of talks with Ukraine, the US and Europe.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        },
+        {
+          "headline": "Ukraine: 11 more killed; Kyiv strikes back at a Russian oil port",
+          "summary": "Local officials say Russian attacks killed at least 11 people and injured 77 in the past day. Ukraine's General Staff said it hit oil and fuel facilities at Temryuk port, while European security chiefs met US envoys in Washington.",
+          "whyItMatters": "The UN called this week's attacks on Kyiv some of the most intense since 2022, as diplomacy over a ceasefire shows little visible progress.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.malaymail.com/news/world/2026/12/04/russian-attacks-on-kyiv-intensify-as-diplomatic-tensions-over-ukraine-mount/245829"
+        },
+        {
+          "headline": "Fire at Russia's Sarov nuclear weapons centre kills five",
+          "summary": "Five staff died in a fire at the Federal Nuclear Center in Sarov on Thursday, according to Reuters and the BBC. Officials say radiation levels are normal and that it was not a drone attack.",
+          "whyItMatters": "Sarov is the heart of Russia's nuclear weapons programme, so any incident there draws close international scrutiny.",
+          "category": "world",
+          "sourceUrl": "https://www.justsecurity.org/166927/early-edition-december-4-2026/"
+        },
+        {
+          "headline": "Houthi strike on a Saudi base reportedly kills Syria's navy commander",
+          "summary": "AP reported that a Houthi attack on a military base in Saudi Arabia on Thursday killed Syria's navy commander and three other Syrian officers. The Houthis claimed heavy Saudi losses at two camps; that claim is unverified.",
+          "whyItMatters": "It comes a day after the coalition shot down a cruise missile over Riyadh, which points to the Yemen war spreading into Saudi territory.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.justsecurity.org/166927/early-edition-december-4-2026/"
+        },
+        {
+          "headline": "Rosebank decision in a month or two, says Burnham",
+          "summary": "This morning the Prime Minister said a decision was coming soon. He has now put a rough timescale on it, according to The Scotsman, and reports say he left open whether Labour's next manifesto will keep the ban on new North Sea licences.",
+          "whyItMatters": "The delay keeps the oilfield's investors and Scottish jobs in limbo while the Energy Independence Bill goes through Parliament.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.scotsman.com/news/politics/rosebank-decision-will-be-made-in-a-month-or-two-says-burnham-9436049"
+        },
+        {
+          "headline": "Three charged over attempted entry to Sheffield Forgemasters",
+          "summary": "Three UK citizens have been charged under the National Security Act over an attempt on 6 June to get into the Sheffield site, which makes artillery barrels for Ukraine and submarine parts. They are due at Westminster Magistrates' Court on 14 December.",
+          "whyItMatters": "Forgemasters is a state-owned defence supplier, and the case is a test of the new national security law against threats to the defence supply chain.",
+          "category": "uk",
+          "sourceUrl": "https://www.justsecurity.org/166927/early-edition-december-4-2026/"
+        },
+        {
+          "headline": "RBI: inflation is above its 6% ceiling, so it raised rates by a bigger step",
+          "summary": "Governor Sanjay Malhotra said headline inflation has breached the 6% upper limit and core inflation is rising. The repo rate is now 6.00%, the floor rate 5.75% and the MSF 6.25%, and the stance stays at calibrated tightening.",
+          "whyItMatters": "Home and business loans tied to the repo rate will get dearer. Markets read the bigger move as a chance that fewer further hikes are needed.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.etvbharat.com/en/business/stock-market-on-december-4-2026-bse-sensex-nifty-rbi-repo-rate-fii-buying-enn26120401032"
+        },
+        {
+          "headline": "Protests in Hyderabad over BRS backing for the delimitation bills",
+          "summary": "Congress and NSUI workers protested at the BRS headquarters in Banjara Hills and at an MP's home over the party's support for the delimitation and women's reservation package. BRS condemned the protests.",
+          "whyItMatters": "The package still needs ratification by half the state legislatures, and the backlash shows how hard that fight could be in the south.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-india-news-live-updates-weather-aqi-today-delhi-delimitation-bill-pm-modi-up-elections-punjab-poll-dec-4"
+        },
+        {
+          "headline": "Bilkis Bano asks the Supreme Court to hear her in convicts' appeals",
+          "summary": "She wants to join appeals by two men convicted over the 2002 Gujarat riots and challenge the bail they got on 28 October without her being heard. The court takes up her applications on 7 December.",
+          "whyItMatters": "Her case is a long-running test of victims' rights in remission and bail decisions.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-india-news-live-updates-weather-aqi-today-delhi-delimitation-bill-pm-modi-up-elections-punjab-poll-dec-4"
+        },
+        {
+          "headline": "No new Immigration Rules or fees on 3-4 December",
+          "summary": "No new Statement of Changes, fee change or Home Office rules announcement was found. HC 584 of 3 September is still the latest statement.",
+          "whyItMatters": "Current Skilled Worker thresholds and ILR rules still apply as they stand today.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://hjt-training.co.uk/uk-immigration-news/4-december-2026/"
+        },
+        {
+          "headline": "Earned settlement: first rules still expected this month",
+          "summary": "The 10-year default route to ILR, with 3, 5 and 20-year paths, is government policy but not yet law. The Home Secretary said changes would start with the December rules and roll out through 2027. Pre-April 2024 Skilled Workers would be able to extend on current terms until 2035.",
+          "whyItMatters": "Indian Skilled Workers planning ILR should watch for the December Statement of Changes and its transitional rules.",
+          "category": "immigration",
+          "badge": "proposal",
+          "sourceUrl": "https://www.lewissilkin.com/insights/2026/11/03/home-office-sets-out-revised-earned-settlement-framework-102o7co"
+        },
+        {
+          "headline": "Dates already in the rules, and higher refusals for Indian students",
+          "summary": "From 9 December the EU Settlement Scheme stops accepting BRPs as ID. Graduate visa applications made by 31 December get two years, then 18 months from 1 January. Home Office figures show India's study visa refusal rate rose from 2.6% to 5.7%.",
+          "whyItMatters": "Graduates who want the full two years need to apply before the year ends. Sponsors using the Temporary Shortage List also face a 31 December deadline for certificates.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.legal500.com/intelligence/united-kingdom/immigration/december-2026-uk-immigration-rule-changes-for-employers"
+        },
+        {
+          "headline": "India's Sri Lanka squads: Gill and Iyer captains, Samson out",
+          "summary": "Shubman Gill leads the ODI side with KL Rahul as his deputy, after Shreyas Iyer lost the vice-captaincy. Iyer captains the T20Is with Tilak Varma as vice-captain. Bumrah is back for the ODIs but rested from the T20Is, Jadeja returns, and Prabhsimran Singh replaces Sanju Samson.",
+          "whyItMatters": "The series starts in Visakhapatnam on 13 December, and the picks point to a new leadership group in white-ball cricket.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.indiatvnews.com/sports/cricket/sanju-samson-dropped-as-india-announce-odi-t20i-squad-for-sri-lanka-series-shreyas-loses-odi-vice-captaincy-2026-12-04-1061083"
+        },
+        {
+          "headline": "Pretorius and Stubbs hit hundreds as South Africa make 357",
+          "summary": "In the second ODI in Gqeberha, Lhuan-dre Pretorius (124) and Tristan Stubbs (136) added 237 for the fifth wicket after South Africa were 57 for 4. Mustafizur took 4 for 94. Bangladesh were chasing 358 this evening.",
+          "whyItMatters": "South Africa lead the series 1-0, so a win would seal it.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://www.espn.in/cricket/series/24484/scorecard/1525665/south-africa-vs-bangladesh-2nd-odi-24484"
+        },
+        {
+          "headline": "Arteta wants Arsenal's anger over draws turned into a derby win",
+          "summary": "Arsenal have drawn four in a row in all competitions, and City are now four points behind with Liverpool one further back. Arsenal go to Tottenham on Sunday at 16:30 GMT, chasing a club-record fifth straight away win there.",
+          "whyItMatters": "City (at Brentford) and Liverpool (at Chelsea) play on Saturday, so the leaders could start Sunday with a smaller lead.",
+          "category": "sport",
+          "sourceUrl": "https://www.flashscore.co.uk/news/football-premier-league-get-those-things-out-the-system-arsenal-aim-to-turn-draw-anger-into-derby-win/tAUrCY1L/"
+        },
+        {
+          "headline": "Falcon 9 puts MDA's CHORUS radar satellites in orbit",
+          "summary": "SpaceX launched at 12:55 GMT from Cape Canaveral with two CHORUS radar imaging satellites, one C-band and one X-band, plus three rideshare payloads. All were reported deployed.",
+          "whyItMatters": "CHORUS is Canada's successor to RADARSAT-2, providing all-weather Earth imaging for maritime and security use.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html"
+        },
+        {
+          "headline": "ISRO: no new launch news; PSLV return still aimed at January",
+          "summary": "No new ISRO mission announcement today. A report earlier this week said the agency plans to fly the PSLV again in early January after two failures.",
+          "whyItMatters": "A successful return would restore India's main workhorse rocket for commercial and science launches.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
+        },
+        {
+          "headline": "FTSE 100 record close at 10,976.26 (+0.46%)",
+          "summary": "Close, Friday 4 December, 16:35 GMT: up 49.74 points after an intraday record of 11,021.58, its first time above 11,000. Relx (+4.6%) and Experian (+3.5%) led as investors swapped US tech for defensive shares. The index gained 2.6% this week, and the FTSE 250 rose 0.4% to 24,476.71.",
+          "whyItMatters": "London's low exposure to AI stocks is now working as a hedge. Sterling was near 1.30 dollars and Brent fell to about 91 dollars.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aol.co.uk/articles/ftse-100-tops-11-000-172139000.html"
+        },
+        {
+          "headline": "Sensex 83,796.94 (+0.52%), Nifty 50 25,698.90 (+0.20%) at close",
+          "summary": "Close, Friday 4 December, 15:30 IST: a three-session losing run ended as bank indices led after the RBI's 50 bp hike, with IT and FMCG also bought. Cement, consumer durables and Tata Steel lagged, and mid and small caps finished roughly flat.",
+          "whyItMatters": "Banks gain from wider lending margins, but US yields above 5% and foreign selling are still headwinds.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+        },
+        {
+          "headline": "Wall Street live: Nasdaq -2.09%, S&P 500 -1.20%, Dow -0.26%",
+          "summary": "Still trading, as of 12:35 ET (17:35 GMT): Nasdaq Composite 24,255.95, S&P 500 7,317.38, Dow 51,025.17. A WSJ report put OpenAI's revenue run rate at about 50 billion dollars, some 20% below target, and Nvidia fell about 8% amid a reported delay to its quarterly filing. November payrolls fell 6,000.",
+          "whyItMatters": "Doubts about AI payback are hitting the stocks that drove this year's gains. The 10-year yield eased to about 5.0%, and a Fed hike next week is still priced in.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-morning",
       "type": "briefing",
