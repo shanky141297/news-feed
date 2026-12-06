@@ -1,7 +1,174 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-03T06:56:22Z",
+  "lastUpdated": "2026-12-03T18:51:49Z",
   "entries": [
+    {
+      "id": "2026-12-03-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-03T18:51:49Z",
+      "title": "Evening Briefing · 3 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/4VBkbtYYHHkNyyuKCTiFa4",
+      "headlines": [
+        "Rajya Sabha passes the delimitation and women's reservation package 177-65, lifting the Lok Sabha cap to 850 seats",
+        "Russian drone hits a Kyiv shopping centre, killing at least four; Germany summons Russia's ambassador",
+        "Bitcoin falls to a two-year low near 51,000 dollars after an NSA encryption warning",
+        "Iran says a tanker hit a mine leaving the Strait of Hormuz and claims a US drone was downed",
+        "FTSE 100 edges to a second straight record close at 10,926.52"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Russian strike on Kyiv shopping centre kills at least four",
+          "summary": "A Russian drone hit a shopping centre beside a metro station in Kyiv's Obolon district on Thursday morning, killing at least four people, according to Mayor Vitali Klitschko. It follows Wednesday's attacks across Ukraine that killed at least 24, and Germany has summoned Russia's ambassador after its Kyiv embassy was damaged.",
+          "whyItMatters": "Daytime strikes on the capital and on embassy buildings raise diplomatic pressure on Moscow even as US-led talks on ending the war continue.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
+        },
+        {
+          "headline": "Iran says a tanker hit a sea mine leaving Hormuz",
+          "summary": "Iran's Revolutionary Guards navy says an unnamed oil tanker exploded and caught fire after striking a mine while leaving the strait by what Iran calls an unauthorised southern route. Iranian state media also say the army shot down a US reconnaissance drone west of the strait.",
+          "whyItMatters": "Any threat to Hormuz shipping feeds into oil prices and UK fuel costs, though Brent eased towards 90 dollars today.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html"
+        },
+        {
+          "headline": "NSA encryption warning sends bitcoin to a two-year low",
+          "summary": "The US National Security Agency said AI companies had reported discoveries that could seriously threaten cryptographic systems and urged moves to quantum-safe standards; OpenAI, Anthropic and Google backed the call, while CISA said there is no immediate, widespread threat. Bitcoin fell about 14 percent to near 51,000 dollars before recovering above 54,000.",
+          "whyItMatters": "Encryption underpins banking, payments and crypto, so upgrade costs and security spending could rise quickly.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+        },
+        {
+          "headline": "Energy Independence Bill debated as Tories force a Rosebank vote",
+          "summary": "Energy Secretary Miatta Fahnbulleh opened the Commons second reading of the bill, which would end new North Sea oil and gas licensing in England and let ministers scrap gas standing charges. The Conservatives tabled a reasoned amendment to force a vote on the Rosebank oilfield, whose decision is now not expected before January. The result of tonight's vote was not available at publication.",
+          "whyItMatters": "The bill sets the long-term direction for UK energy bills and North Sea jobs, and Rosebank exposes a split inside Labour, with nearly 100 of its MPs opposed.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://news.stv.tv/world/five-key-takeaways-from-todays-energy-debate"
+        },
+        {
+          "headline": "Rajya Sabha clears the delimitation package, 177-65",
+          "summary": "After about 16 hours of debate, the Upper House passed the Constitution (132nd Amendment) Bill 177-65, along with the Delimitation (Second) Bill and a Union Territories law. The package raises the Lok Sabha's maximum strength by 50 percent to 850, keeps each state's relative share, and reserves a third of Lok Sabha and assembly seats for women.",
+          "whyItMatters": "At least half the state legislatures must now ratify it before presidential assent, so implementation is still some way off.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.outlookindia.com/national/delimitation-bill-passed-rajya-sabha-177-65-lok-sabha-850-seats-womens-reservation-amit-shah"
+        },
+        {
+          "headline": "Opposition alleges pressure on MPs; government calls it historic",
+          "summary": "Mallikarjun Kharge said the bills were pushed through without consensus, and Kapil Sibal and P. Chidambaram warned of gerrymandering. Amit Shah rejected horse-trading claims and PM Modi called it a day to be remembered. Reports of cross-voting by some opposition MPs are unconfirmed.",
+          "whyItMatters": "The fight now moves to state assemblies, where southern and opposition-run states will test the promise that no state loses relative weight.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://thesouthfirst.com/beyond-south/rajya-sabha-clears-delimitation-bill-not-even-a-single-change-made-says-amit-shah/"
+        },
+        {
+          "headline": "No new Immigration Rules or fee changes today; earned settlement is still a proposal",
+          "summary": "No new Statement of Changes, fee change or major Home Office rules announcement was found for 2-3 December. The 10-year earned settlement route for ILR remains a proposal, with rules expected to start being laid from the December changes and phased in through 2027.",
+          "whyItMatters": "Dates already in the rules: from 9 December the EU Settlement Scheme stops accepting BRPs as ID, and 31 December is the last day to apply for a two-year Graduate visa.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/guidance/immigration-rules"
+        },
+        {
+          "headline": "Sri Lanka name squads for India tour; India's still awaited",
+          "summary": "Sri Lanka announced 15-man ODI and T20I squads, both led by Kusal Mendis, with Wanindu Hasaranga in the ODIs only. India's selectors have not yet named their squads, and reports that Mayank Yadav will miss the T20Is are unconfirmed. The ODIs start on 13 December in Visakhapatnam.",
+          "whyItMatters": "India's picks will show their white-ball plans, with six matches packed into two weeks.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://thesportstak.com/cricket/story/sri-lanka-announce-odi-t20i-squads-for-series-against-india-with-fresh-faces-from-asia-cup-rising-stars-abste-3565977-2026-12-03"
+        },
+        {
+          "headline": "Spurs v Fulham tonight, then a heavyweight Saturday",
+          "summary": "Tottenham host Fulham at 20:00 GMT to close the midweek Premier League round. On Saturday at 15:00, leaders Arsenal visit Tottenham, Chelsea host Liverpool and Brentford host Manchester City.",
+          "whyItMatters": "With Arsenal's lead narrowed after Wednesday's draw, Saturday could tighten the title race further.",
+          "category": "sport",
+          "badge": "status",
+          "sourceUrl": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+        },
+        {
+          "headline": "ISRO aims for PSLV return to flight in January",
+          "summary": "ISRO plans to fly the PSLV again in early January after failures in May 2025 and January 2026, according to a Bloomberg report carried by Business Today. The date is not final.",
+          "whyItMatters": "PSLV is India's workhorse rocket, and a clean return is key to its commercial launch business.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
+        },
+        {
+          "headline": "Europa Clipper's Earth flyby at about 20:14 GMT",
+          "summary": "NASA's Jupiter-bound probe passes about 3,200 km above the Atlantic tonight for its final gravity assist, with all nine instruments taking calibration data.",
+          "whyItMatters": "The boost sets up arrival at Jupiter in April 2030 to study whether Europa's ocean could support life.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://science.nasa.gov/mission/europa-clipper/"
+        },
+        {
+          "headline": "FTSE 100 closes at a record 10,926.52 (+0.02%)",
+          "summary": "Thursday 3 December close, 16:35 GMT, up 2.42 points for a second record close in a row. Miners rose with gold and silver and on JPMorgan upgrades, and defence stocks gained, while banks, insurers, BP and Shell fell.",
+          "whyItMatters": "Investors keep rotating from US tech into London's defensive and resource-heavy stocks.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-hits-second-consecutive-record-close-at-10926/"
+        },
+        {
+          "headline": "Sensex 83,367.37 (-0.31%), Nifty 50 25,648.50 (-0.08%) at close",
+          "summary": "Thursday close, 15:30 IST. Both gave up early gains as PSU banks fell 1.8 percent and IT and metals slipped, while pharma rose.",
+          "whyItMatters": "Traders are cautious before Friday's RBI decision, where a 25bp rate rise is widely expected.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"
+        },
+        {
+          "headline": "Wall Street mixed in live trading: Dow -0.31%, S&P 500 -0.10%, Nasdaq +0.09%",
+          "summary": "Still trading as of about 13:36 ET (18:36 GMT): Dow 51,100.20, S&P 500 7,393.67, Nasdaq Composite 24,710.12. Cybersecurity stocks jumped after the NSA warning and chipmakers rallied, while Salesforce fell about 7 percent and crypto-linked shares slid.",
+          "whyItMatters": "With 10-year yields near 5 percent and a Fed rise priced for 9 December, Friday's jobs report is the next big test.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-morning",
       "type": "briefing",
