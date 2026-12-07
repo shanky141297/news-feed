@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-05T18:51:07Z",
+  "entries": [
+    {
+      "id": "2026-12-05-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T18:51:07Z",
+      "title": "Evening Briefing · 5 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/4YzDXQRyA5JSGd34cXE1Nv",
+      "headlines": [
+        "Russia kills at least 12 across Ukraine and targets the Kaniv dam on the Dnipro",
+        "Iran says the US F-16 lost near Hormuz was shot down by another US jet",
+        "Hull and East Yorkshire mayor Luke Campbell quits Reform UK",
+        "Chelsea beat ten-man Liverpool 3-0; Manchester United win after fans block the team bus",
+        "AAP wins 45 of 52 wards in Punjab's court-supervised civic polls"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "At least 12 killed in Russian strikes; Kaniv dam on the Dnipro hit",
+          "summary": "Russia fired 123 long-range drones, 25 cruise missiles and an unspecified number of ballistic missiles overnight and on Saturday, killing at least 12 people, including four in Zaporizhzhia. Ukraine's prime minister said the Kaniv hydroelectric dam was a main target; its road crossing over the Dnipro has been closed. EU foreign policy chief Kaja Kallas said the attacks on homes, shops and infrastructure could amount to war crimes.",
+          "whyItMatters": "Kyiv has now been hit five days running, and Zelensky says Ukraine lacks interceptors for ballistic missiles. Strikes on dams raise the risk of wider humanitarian damage.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://theprint.in/world/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/3118711/"
+        },
+        {
+          "headline": "Europe and Ukraine press Moscow to name a date for peace talks",
+          "summary": "After a video call with Trump envoys Steve Witkoff and Jared Kushner, national security advisers from the UK, France, Germany, Italy and Poland, with Ukraine, the EU and NATO, said they were ready to negotiate and urged Russia to engage without delay. Kushner welcomed progress but did not repeat the call on Moscow, and Rubio reportedly told allies Putin was not serious about ending the war.",
+          "whyItMatters": "It shows Europe trying to keep Washington aligned on talks while Russia keeps up its bombing campaign.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.kyivpost.com/post/92126"
+        },
+        {
+          "headline": "Iran claims friendly fire downed the US F-16 near Hormuz",
+          "summary": "Update on this morning's story: Iran's Khatam al-Anbiya headquarters said a missile from another US F-16 hit the jet, after Iranian media had earlier credited Iran's own air defences. US officials have told reporters a surface-to-air missile may be to blame, but CENTCOM says the cause is under investigation. The pilot was picked up by an uncrewed US boat and is in good condition.",
+          "whyItMatters": "Neither account is verified. If the US concludes Iran shot it down, the risk of US retaliation rises, with the US blockade of Iranian ports in place since July.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://gulfnews.com/world/mena/iran-war-us-f-16-pilot-rescued-near-strait-of-hormuz-what-we-know-so-far-1.500771964"
+        },
+        {
+          "headline": "Mayor Luke Campbell leaves Reform UK and sits as an independent",
+          "summary": "The Mayor of Hull and East Yorkshire announced on Friday evening that he has quit Reform UK, citing press intrusion into his family, constant attacks from politicians, and the party link getting in the way of the job. He faces a police investigation into allegations he denies. Reform said it respects his decision; the Liberal Democrats want him to stand down.",
+          "whyItMatters": "Campbell was one of Reform's two mayors elected in 2025, so it loses one of its few positions of executive power.",
+          "category": "uk",
+          "badge": "breaking",
+          "sourceUrl": "https://www.itv.com/news/calendar/2026-12-05/luke-campbell-quits-reform-uk"
+        },
+        {
+          "headline": "Burnham's government hits its first wobble, says the BBC",
+          "summary": "The BBC's Laura Kuenssberg reports a week of strain for Prime Minister Andy Burnham: the Rosebank oil field decision now looks set to slip into next year, and plans for BBC funding leaked out messily and may be rethought. His 10-year plan, about 40,000 words long, is due in roughly a fortnight.",
+          "whyItMatters": "Labour has had a poll bounce under Burnham; the 10-year plan is the next big test of whether he can turn that into delivery.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.yahoo.com/news/politics/articles/burnham-bounce-week-governments-first-133032470.html"
+        },
+        {
+          "headline": "AAP sweeps Punjab civic polls, winning 45 of 52 wards",
+          "summary": "Results declared on Saturday for Patiala Municipal Corporation and the Bagha Purana and Dharamkot councils gave AAP 45 wards, Congress 4, BJP 3 and the Akali Dal none. Voting took place on 28 November under Supreme Court supervision.",
+          "whyItMatters": "Chief Minister Bhagwant Mann and Arvind Kejriwal are treating it as a vote of confidence before the next Punjab Assembly election.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.indiatvnews.com/news/india/aap-wins-45-of-52-seats-in-punjab-civic-polls-gets-big-boost-ahead-of-assembly-elections-2026-12-05-1061134"
+        },
+        {
+          "headline": "Delimitation fallout: Mamata warns she could quit the INDIA bloc",
+          "summary": "Mamata Banerjee said her party could leave the opposition alliance if partners take back MPs who cross-voted for the Delimitation Bill, the constitutional amendment that adds seats to implement 33% reservation for women. At least 13 states, including Uttar Pradesh, Bihar and Rajasthan, are set to ratify it; 14 of 28 are needed.",
+          "whyItMatters": "Update on this morning: ratification is close to the halfway mark it needs, while the vote is opening cracks inside the opposition.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
+        },
+        {
+          "headline": "Parliament's Winter Session set for 21 to 30 December",
+          "summary": "Congress's KC Venugopal criticised the short session, objected to a sitting on 24 December and asked for wider consultation on the FCRA Bill. PM Modi is attending the police chiefs' conference in Tirupati until Sunday.",
+          "whyItMatters": "A short session leaves little time to debate contested bills, including changes to foreign funding rules for NGOs.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
+        },
+        {
+          "headline": "No new Immigration Rules or fees today; earned settlement rules still expected this month",
+          "summary": "No new Statement of Changes has appeared on GOV.UK; the latest remains HC 584 of 3 September 2026. The earned settlement changes, including a 10-year standard route to ILR, are still a proposal, with the first rules expected to be laid in December and to take effect in January 2027.",
+          "whyItMatters": "For Indian Skilled Worker visa holders, the transitional rules in that coming Statement of Changes will decide who keeps a five-year path to settlement.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Chelsea 3-0 Liverpool: Alonso beats his old club",
+          "summary": "Moises Caicedo headed Chelsea in front from a corner in the 17th minute, and substitutes Emegha and Estevao scored late on. Liverpool played part of the game with ten men after Bradley Barcola was sent off for a second yellow card.",
+          "whyItMatters": "It is Andoni Iraola's first away league defeat as Liverpool manager and leaves Chelsea one point off the top four.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.beinsports.com/en-nz/football/premier-league/articles/chelsea-3-0-liverpool-alonso-gets-the-better-of-former-club-in-thumping-win-2026-12-05"
+        },
+        {
+          "headline": "Man Utd beat Coventry 3-1 after fans block the team bus",
+          "summary": "About 100 protesters angry with the club's owners and results stopped United's bus leaving Carrington, delaying kick-off at Old Trafford by more than 90 minutes. United then won 3-1, their first league win since August and Mauricio Pochettino's first in charge.",
+          "whyItMatters": "United started the day 19th in the table, so the points matter, but the protest shows how deep fan anger at the ownership runs.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.cbssports.com/soccer/news/manchester-united-fans-block-team-bus-training-ground-match-coventry-delayed/"
+        },
+        {
+          "headline": "Still to come: Brentford v Man City tonight, north London derby on Sunday",
+          "summary": "Brentford host Manchester City at 20:00 GMT. On Sunday, Newcastle v Sunderland kicks off at 14:00 and Tottenham v leaders Arsenal at 16:30.",
+          "whyItMatters": "Arsenal lead the table and a derby win would protect their advantage after Liverpool's defeat.",
+          "category": "sport",
+          "sourceUrl": "https://www.skysports.com/premier-league-scores-fixtures"
+        },
+        {
+          "headline": "World Chess Championship: rest day, Game 10 on Sunday",
+          "summary": "Gukesh trails Javokhir Sindarov 3.5-5.5 after nine of 14 games. Game 10 starts at 14:00 GMT (19:30 IST) on Sunday; the first to 7.5 points wins.",
+          "whyItMatters": "Sindarov needs two more points from the last five games; Gukesh has to win games, not just hold.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://chessiro.com/gukesh-vs-sindarov"
+        },
+        {
+          "headline": "Quiet day in space: no new ISRO or NASA milestones",
+          "summary": "No major launch or mission news today. SpaceX's Starship Flight 16 is still listed for no earlier than 16 December, and ISRO's PSLV return remains aimed at early 2027 after two failures.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15"
+        },
+        {
+          "headline": "Wall Street ended the week with an AI sell-off: Nasdaq -2.37%",
+          "summary": "Friday close: S&P 500 7,297.07 (-108.91, -1.47%), Dow 50,760.79 (-396.08, -0.77%), Nasdaq Composite 24,186.78 (-586.22, -2.37%). Nvidia was the heaviest drag after a report it would delay its quarterly filing, and November's surprise fall in payrolls added to the gloom, though it pulled bond yields lower.",
+          "whyItMatters": "The losses wiped out the week's gains, with the Fed's 8-9 December meeting next and a rate rise still priced in.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+        },
+        {
+          "headline": "FTSE 100 record close at 10,976.26 (+0.46%)",
+          "summary": "London's index passed 11,000 for the first time on Friday and closed at a third straight record as money moved into defensive stocks.",
+          "whyItMatters": "Its small exposure to AI stocks is making it a relative haven while US tech sells off.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html"
+        },
+        {
+          "headline": "Sensex 83,796.94 (+0.52%), Nifty 50 25,698.90 (+0.20%)",
+          "summary": "Indian shares broke a losing streak on Friday as banks rallied despite the RBI's 50 basis point rate rise to 6%.",
+          "whyItMatters": "Monday's open will show whether Friday's Wall Street tech rout spills into Indian IT stocks.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T06:52:25Z",
+      "title": "Morning Briefing · 5 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/KyYRWRqgBftCkxmZDKXnbw",
+      "headlines": [
+        "AI sell-off hits Wall Street as Nvidia delays its quarterly filing",
+        "Bitcoin drops below $50,000 for the first time since early 2024",
+        "US F-16 lost near the Strait of Hormuz; pilot rescued",
+        "Earned settlement: first rules to be laid this month, in force from January",
+        "OECD lifts UK growth forecast but sees inflation near 4.5% early next year"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 6
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 3
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "US F-16 goes down near the Strait of Hormuz; pilot rescued",
+          "summary": "An American F-16 crashed near the Strait of Hormuz on Friday. US Central Command confirmed the pilot was recovered and President Trump said he was in good shape; no cause has been given. CENTCOM separately said US aircraft destroyed a second Iranian uncrewed boat it suspected of trying to lay mines in the strait.",
+          "whyItMatters": "Roughly a fifth of the world's oil passes through the strait, so any escalation there feeds straight into energy prices, with Brent already near $90.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "Saudi-led coalition says it intercepted another Houthi missile aimed at Riyadh",
+          "summary": "The coalition said it shot down a ballistic missile fired from Yemen at the Saudi capital overnight. Witnesses reported a loud blast after an early-warning alert. The interception claim comes from the coalition and has not been independently verified.",
+          "whyItMatters": "It is the latest in a run of Houthi attacks on Saudi Arabia this week, a sign the Yemen front is reopening alongside tensions in the Gulf.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "EU adds Russia sanctions; France summons Russian envoy over disputed call record",
+          "summary": "The EU said it is adopting new sanctions on Russia over attacks on Ukrainian civilians. France summoned Russia's charge d'affaires over what Paris and London call a fabricated account of a Macron-Burnham call; the Kremlin insists the record is genuine and says Kyiv wants to drag talks out until 2029.",
+          "whyItMatters": "The row is widening just as peace talks stall, and it puts the UK directly in Moscow's line of fire.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "John Bolton sentenced to six months in prison",
+          "summary": "The former US national security adviser was jailed for six months and fined more than $2 million after pleading guilty to unlawfully keeping national defence information. The judge said probation would not be enough.",
+          "whyItMatters": "A prison term for a former senior official in a classified-documents case is rare, and Bolton is a prominent critic of President Trump.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "US Supreme Court clears the way for the Fort Hood gunman's execution",
+          "summary": "The court refused Nidal Hasan's final request for a stay, with no dissents. Hasan killed 13 people at Fort Hood in 2009; President Trump said the firing-squad execution would go ahead imminently.",
+          "whyItMatters": "It would be the first US military execution since 1961, using a method rights groups have condemned.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "China-linked hackers suspected in US government intrusions, NYT reports",
+          "summary": "The New York Times, citing US officials, reported that hackers most likely linked to China broke into US government systems, including networks used by the CIA and FBI, with help from an AI tool. There is no official attribution yet.",
+          "whyItMatters": "If confirmed, it would mark a serious step up in AI-assisted espionage against core US agencies.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "headline": "OECD lifts UK growth forecast but warns inflation will climb towards 4.5%",
+          "summary": "In its Economic Outlook on Friday the OECD raised UK growth to 1.6% for 2026 (from 1.1%) and 1.2% for 2027. It expects inflation to peak around 4.5% early next year and the Bank of England to raise Bank Rate to 4.25% during 2027. World growth for 2026 was raised to 3.2%.",
+          "whyItMatters": "A higher inflation path points to rising borrowing and mortgage costs next year, which matters for anyone fixing a mortgage or budgeting for 2027.",
+          "category": "uk",
+          "sourceUrl": "https://www.taylortailored.co.uk/news-current-affairs/oecd-raises-uk-growth-forecast-inflation-warning-2027"
+        },
+        {
+          "headline": "Man denies murdering Ann Widdecombe and plotting against Nigel Farage",
+          "summary": "Joshua Kerry, 28, appeared at the Old Bailey by video link and pleaded not guilty to the murder of the former minister in July and to preparing terrorist acts aimed at Reform UK leader Nigel Farage and other public figures. His trial is set for June.",
+          "whyItMatters": "It is one of the gravest cases of political violence in Britain in years and keeps the safety of public figures under scrutiny.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://kfgo.com/2026/12/04/uk-man-pleads-not-guilty-to-murder-of-ex-minister-widdecombe-plot-against-farage"
+        },
+        {
+          "headline": "Odisha spurious liquor deaths rise to 37",
+          "summary": "The toll from toxic liquor in the Simulia area of Balasore (Baleshwar) district has reached 37, with more than 50 people in hospital. The state Crime Branch has taken over the inquiry, the accused liquor trader died in jail custody, and the opposition wants the excise minister to resign.",
+          "whyItMatters": "It is one of the deadliest hooch tragedies in the state in years and puts pressure on the government over illicit liquor networks.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://enewsinsight.com/tni-morning-news-headlines-december-5-2026/"
+        },
+        {
+          "headline": "States line up to ratify the delimitation amendment",
+          "summary": "After Parliament passed the Constitution (132nd Amendment) Bill, at least 11 states, including Odisha, are arranging special or brought-forward Assembly sittings to ratify it.",
+          "whyItMatters": "Ratification by at least half the states is the next legal step before the expansion of seats and the women's quota can move ahead.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://enewsinsight.com/tni-morning-news-headlines-december-5-2026/"
+        },
+        {
+          "headline": "Supreme Court Constitution Bench to examine how Election Commissioners are appointed",
+          "summary": "A five-judge bench will take up the legal questions over the law governing the selection of Election Commissioners.",
+          "whyItMatters": "The selection panel, which replaced the Chief Justice with a Union minister, has been contested since 2023 and goes to the heart of the Election Commission's independence.",
+          "category": "india",
+          "sourceUrl": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-5-2026-national-international-education-sports-069659.html"
+        },
+        {
+          "headline": "Earned settlement: first rules to be laid in December, effective January 2027",
+          "summary": "In a response to the Commons Home Affairs Committee published on 4 December, the Government said the first stage of the reforms will be laid as Immigration Rules this month and take effect in January 2027, with more changes in 2027 and 2028. Care workers who entered before May 2025 keep a five-year route, and it rejected exempting people who arrived before 2021; a Lords committee has asked the Home Secretary for draft rules and impact assessments within two weeks.",
+          "whyItMatters": "Under the proposal the standard qualifying period for ILR doubles from 5 to 10 years, which would affect many Indian Skilled Worker visa holders; the transitional rules in the coming Statement of Changes will decide who is caught.",
+          "category": "immigration",
+          "badge": "proposal",
+          "sourceUrl": "https://www.ein.org.uk/news/lords-committee-seeks-greater-clarity-scale-and-impact-earned-settlement-changes"
+        },
+        {
+          "headline": "No new Statement of Changes or fee changes in the past 48 hours",
+          "summary": "Immigration law trackers report nothing new laid between 3 and 5 December. The GOV.UK collection could not be loaded directly during this run, so check it before acting.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "South Africa crush Bangladesh by 123 runs to seal the ODI series",
+          "summary": "Hundreds from Pretorius and Stubbs carried South Africa to 357 in windy Gqeberha, and Bangladesh never got close. South Africa lead 2-0 with one match left.",
+          "whyItMatters": "It locks up the series and frees South Africa to try fringe players in the final game.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-report"
+        },
+        {
+          "headline": "Chelsea v Liverpool at Stamford Bridge, 12:30 today",
+          "summary": "Liverpool arrive third on 25 points after a stoppage-time win at Sunderland; Chelsea are ninth on 19 after 13 games. Previews expect Isak to lead Liverpool's attack with Ekitike unavailable.",
+          "whyItMatters": "A Liverpool win keeps them in the chasing pack at the top; Chelsea need points to stay in touch with the European places.",
+          "category": "sport",
+          "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/chelsea-vs-liverpool-prediction-05-12-2026/"
+        },
+        {
+          "headline": "World Chess Championship: Sindarov two points clear of Gukesh",
+          "summary": "Game nine was drawn, leaving Uzbekistan's Javokhir Sindarov two points ahead of India's defending champion D Gukesh.",
+          "whyItMatters": "Gukesh is running short of games to win back the deficit and keep his title.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-5-2026-national-international-education-sports-069659.html"
+        },
+        {
+          "headline": "Starship Flight 16 could fly as soon as 16 December",
+          "summary": "Tracking lists put SpaceX's next Starship flight no earlier than 16 December, which would be a record 33-day turnaround after Flight 15 on 13 November. The booster and ship have yet to complete static fires, and the FAA has set a ground-testing flight restriction at Starbase until 1 January.",
+          "whyItMatters": "Flight 15 made the first catch of an upper stage; a quick follow-up would show how fast SpaceX can make the system reusable.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15"
+        },
+        {
+          "headline": "Amazon books 120 New Glenn launches for its Leo satellite network",
+          "summary": "Amazon has signed for 120 Blue Origin New Glenn launches from 2029, 70 of them on a larger variant, and announced about $2 billion of new satellite factory and R&D investment in Washington state.",
+          "whyItMatters": "It is a large vote of confidence in Blue Origin as a rival to SpaceX and in Amazon's challenge to Starlink.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"
+        },
+        {
+          "headline": "ISRO: no change, PSLV return still aimed at early 2027",
+          "summary": "No new ISRO launch news overnight. The PSLV is due back in early 2027 after two consecutive failures, and a smaller rocket launch is planned this month.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.newsbytesapp.com/news/science/isro-to-resume-pslv-flights-next-year-after-2-failures/story"
+        },
+        {
+          "headline": "Wall Street close: Nasdaq -2.37%, S&P 500 -1.47%, Dow -0.77%",
+          "summary": "Nvidia fell about 8% after a report it would delay its quarterly 10-Q filing, Oracle lost more than 9%, and a WSJ report that OpenAI's revenue growth has stalled hit AI stocks. November payrolls fell by 6,000 against forecasts of about 90,000 added, though unemployment slipped to 4.0%.",
+          "whyItMatters": "Markets still price a quarter-point Fed rate rise next week, so investors face higher rates just as the AI trade wobbles.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+        },
+        {
+          "headline": "FTSE 100 record close at 10,976.26 (+0.46%) after first move above 11,000",
+          "summary": "London's blue-chip index passed 11,000 during Friday for the first time and closed at a third straight record, as investors moved into defensive stocks and away from US tech.",
+          "whyItMatters": "The FTSE's light exposure to AI stocks is making it a relative safe haven while Wall Street sells off.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-breaks-11000-for-first-time-and-hits-record-close/"
+        },
+        {
+          "headline": "Sensex 83,796.94 (+0.52%), Nifty 50 25,698.90 (+0.20%) at Friday close",
+          "summary": "Indian shares rose on Friday as investors looked past the RBI's 50 basis point rate rise to 6% and its higher growth forecast. Indian markets are closed for the weekend.",
+          "whyItMatters": "Monday's open will test whether Wall Street's AI sell-off spills into Indian tech stocks.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+        },
+        {
+          "headline": "Bitcoin falls below $50,000 on quantum-encryption fears",
+          "summary": "Bitcoin dropped more than 10% on Friday to about $48,000, its lowest in nearly three years, after a US government warning on encryption risks from AI and quantum computing and a reported Anthropic warning about weaknesses in some cryptography.",
+          "whyItMatters": "It is down more than 38% in a month, and the slide is feeding wider risk-off sentiment.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+        }
+      ]
+    }
+  ]
+}
