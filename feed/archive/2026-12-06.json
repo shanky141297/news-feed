@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-06T06:53:03Z",
+  "entries": [
+    {
+      "id": "2026-12-06-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T06:53:03Z",
+      "title": "Morning Briefing · 6 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/YDriDvbQ8pjZEcyo1qPhcZ",
+      "headlines": [
+        "MI6 chief says more than 600,000 Russian troops have been killed in Ukraine",
+        "Eight hostages, including foreign nationals, killed in attack on Pakistan's Reko Diq mine camp",
+        "Saudi-Houthi escalation: Houthis threaten Aramco's Riyadh HQ and call Saudi airspace unsafe",
+        "Arsenal can go six points clear in today's north London derby after City drew 1-1 at Brentford",
+        "UK pledges 45,000 manufacturing apprenticeships a year for under-25s from 2030"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 5
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 4
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 3
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 5
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 3
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "MI6 chief: more than 600,000 Russian troops killed in Ukraine",
+          "summary": "Speaking at the Doha Forum on Saturday, MI6 head Blaise Metreweli put total Russian casualties above 1.6 million, with roughly 50,000 killed or wounded each month. The death estimate is about 100,000 higher than Britain's September figure, and she said Russia gained only about 0.3% of Ukraine's territory this year. She also dismissed a Russian media story about a leaked Burnham-Macron call as fake.",
+          "whyItMatters": "It is the UK's starkest public account of the war's cost to Russia, made while the Kremlin calls multilateral peace talks possibly pointless.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/"
+        },
+        {
+          "headline": "Pakistan: eight hostages killed in Reko Diq mine camp attack",
+          "summary": "Seven gunmen stormed the Reko Diq copper and gold mining camp in Balochistan's Chagai district. Eight hostages died (one Australian, two South Africans and five Pakistanis), along with one soldier and all seven attackers; more than 1,000 workers were evacuated. The Balochistan Liberation Front claimed it; a provincial official blamed India and Afghanistan, which India denies. Hostage numbers differ between Pakistan and Australia.",
+          "whyItMatters": "Reko Diq is one of the world's biggest copper-gold projects and Pakistan's flagship foreign investment.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages"
+        },
+        {
+          "headline": "Saudi-Houthi escalation: threats to Aramco HQ and Gulf airspace",
+          "summary": "The Houthis threatened to strike Saudi Aramco's Riyadh headquarters and Al Faisaliah Tower, declared Saudi airspace unsafe outside Mecca and Medina, and told investors to leave. The Saudi-led coalition says it destroyed launchers in Sanaa and Dhamar, hit a Sanaa fuel depot and shot down a drone heading for Riyadh early on Sunday. Houthi claims of civilian deaths are unverified.",
+          "whyItMatters": "Open threats to Gulf aviation and oil infrastructure add to the Strait of Hormuz standoff and could hit flights and oil prices.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html"
+        },
+        {
+          "headline": "China: 26 killed in Fujian highway tunnel fire",
+          "summary": "A lorry caught fire in the 2.4km Jikeng tunnel near Ningde late on Friday; all 26 dead were on a bus carrying about 40 people, and 10 more were hurt. Police have detained five people, including both drivers, and a tyre fire is suspected.",
+          "whyItMatters": "It is one of China's deadliest road-tunnel disasters in years.",
+          "category": "world",
+          "sourceUrl": "https://3news.com/news/world/china-highway-tunnel-fire-kills-26"
+        },
+        {
+          "headline": "Gambia counts votes; Barrow leads early partial results",
+          "summary": "With only 4 of 53 constituencies declared, mostly in Banjul, President Adama Barrow had 38.1% against 26.6% for Ousainou Darboe and 24.5% for Talib Bensouda. Barrow is seeking a third term, and the electoral commission expects full results today.",
+          "whyItMatters": "Barrow's Banjul share is well down on 2021, pointing to a closer race.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.riotimesonline.com/gambia-awaits-results-after-peaceful-vote-barrow-third-term/"
+        },
+        {
+          "headline": "45,000 youth apprenticeships a year pledged for manufacturing",
+          "summary": "New Industrial Strategy jobs plans for advanced manufacturing and the creative industries commit government and industry to 45,000 engineering and manufacturing apprenticeships a year for under-25s from 2030, plus at least 50,000 work-experience placements a year. More than 30 creative employers, including the BBC and Amazon, signed a skills charter.",
+          "whyItMatters": "It is the centrepiece of the government's youth jobs push ahead of Burnham's 10-year plan.",
+          "category": "uk",
+          "sourceUrl": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        },
+        {
+          "headline": "BBC funding row: Director-General warns of genuine jeopardy",
+          "summary": "Matt Brittin wrote in the Sunday Times that the BBC's funding model is not fit for purpose, after reports that the licence fee could be extended to streaming-only households. Kemi Badenoch called the idea a Netflix poll tax and Downing Street says no decision has been made; a charter White Paper is expected before Christmas.",
+          "whyItMatters": "The licence fee choice is an early test of Burnham's appetite for unpopular decisions.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.rte.ie/news/world/2026/1206/1601843-bbc-licence/"
+        },
+        {
+          "headline": "Big week ahead: GDP on Friday, then a crowded 17 December",
+          "summary": "ONS publishes October GDP on Friday 11 December. Thursday 17 December brings the Bank of England's rate decision (Bank Rate is 4%), Burnham's roughly 40,000-word 10-year plan and the start of the Commons Christmas recess. The plan's reported contents are not officially confirmed.",
+          "whyItMatters": "The plan is the defining document of Burnham's premiership and lands on the same day as a rate call.",
+          "category": "uk",
+          "sourceUrl": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026"
+        },
+        {
+          "headline": "RBI raises repo rate by 50 basis points to 6%",
+          "summary": "The Monetary Policy Committee lifted the repo rate from 5.50% to 6.00% on Friday, after a 25 bp rise in October; it is the first 50 bp move since 2022. It kept a calibrated tightening stance, warned that inflation is above its 6% ceiling and broadening, and raised its FY27 growth forecast to 7.5%.",
+          "whyItMatters": "Home and business loans get dearer, and NRIs sending money home face a rupee near 93 to the dollar.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534"
+        },
+        {
+          "headline": "SpiceJet grounds all scheduled flights until 10 December",
+          "summary": "Short of cash, SpiceJet cancelled scheduled services from 5 to 10 December and is flying charters only, aiming to restart on 11 December. It is seeking Rs 5,500 crore from investors and blames West Asia tensions for doubling fuel costs; a UK court has also sided with lessors claiming over $114m in unpaid rent.",
+          "whyItMatters": "Thousands of peak-season travellers are stranded and another Indian airline failure is a real risk.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.theweek.in/news/biz-tech/2026/12/04/spicejet-suspends-scheduled-flights.amp.html"
+        },
+        {
+          "headline": "UPPSC exam goes ahead today amid reservation row",
+          "summary": "About 8.79 lakh candidates sit Uttar Pradesh's PCS-2026 prelims today after the Allahabad High Court refused to postpone it. Aspirants wanted reservation rules clarified first, after the court quashed three earlier UPPSC results over how reserved seats were applied.",
+          "whyItMatters": "Jobs and reservation are becoming a flashpoint ahead of UP's 2027 Assembly election.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://news24online.com/india/allahabad-high-court-rejects-plea-to-postpone-uppsc-pcs-2026-prelims-exam-to-be-held-on-december-6/959636/"
+        },
+        {
+          "headline": "Delimitation becomes a UP poll battle; AAP moves against its own MP",
+          "summary": "The BJP plans to campaign in UP on the delimitation amendment, with PM Modi saying it stopped the state being divided, while Akhilesh Yadav says delimitation is the real aim. AAP has asked Speaker Om Birla to disqualify MP Malvinder Singh Kang for voting for the Bill against a whip.",
+          "whyItMatters": "The fight is moving from Parliament into state campaigns and party discipline.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://theprint.in/india/battle-lines-redrawn-delimitation-becomes-major-poll-plank-as-up-assembly-elections-draw-near/3118764/"
+        },
+        {
+          "headline": "No new Immigration Rules or fee changes since Friday",
+          "summary": "GOV.UK's Statements of Changes collection still shows HC 584 (3 September 2026) as the latest; nothing on fees, Skilled Worker salary thresholds, ILR, citizenship or the Graduate route has been laid since. The fees table could not be checked directly this morning, but no source reports a change.",
+          "whyItMatters": "Current rules still govern applications in progress.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Earned settlement: policy decided, rules not yet laid",
+          "summary": "The government's November response confirms a 10-year default route to ILR, cut to 5 years for those earning at least 50,271 pounds in 3 of the last 5 years or in eligible public service jobs, and 3 years at 125,141 pounds. Rules are due to start being laid from December and take effect during 2027; no exact start date is published. Correction: earlier briefings said January 2027, which we could not confirm.",
+          "whyItMatters": "Unless transitional protection is included, settlement applications are usually decided under the rules in force on the decision date, so timing matters for Skilled Workers on a 5-year path.",
+          "category": "immigration",
+          "badge": "developing",
+          "sourceUrl": "https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation"
+        },
+        {
+          "headline": "Dates to diary: Graduate route and English requirement",
+          "summary": "Graduate route applications made by 31 December 2026 still get 2 years; from 1 January 2027 grants drop to 18 months (PhDs stay at 3 years). From 26 March 2027 most settlement applications need B2 English instead of B1. There are no India Young Professionals Scheme ballots until 2027 and no dates yet.",
+          "whyItMatters": "Indian graduates and those nearing ILR should plan applications around these cut-offs.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/guidance/india-young-professionals-scheme-visa-ballot-system"
+        },
+        {
+          "headline": "Brentford 1-1 Man City: late Thiago leveller",
+          "summary": "Erling Haaland's penalty just before half-time, his 17th goal of the season, was cancelled out late when Igor Thiago tapped into an empty net after a mix-up between Ruben Dias and Marc Guehi. City have won one of their last seven league games and sit second, three points behind Arsenal, who have a game in hand.",
+          "whyItMatters": "Arsenal can go six points clear by winning at Spurs today.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://citizen.digital/article/man-city-slip-up-again-at-brentford-n395144"
+        },
+        {
+          "headline": "Saturday round-up: Villa fight back from 3-0 down",
+          "summary": "Aston Villa drew 3-3 with Crystal Palace after trailing 3-0 at half-time, Ibrahim Mbaye equalising in stoppage time. Hull won 2-0 at Bournemouth to end their 12-game unbeaten run, and Dominic Calvert-Lewin's late header gave Leeds a 2-1 win over Ipswich that lifts them to fifth.",
+          "whyItMatters": "Villa's unbeaten run reaches 10 and Leeds are pushing into the European places.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.rte.ie/sport/soccer/2026/1205/1601796-pl-wrap-mbaye-seals-astonishing-villa-comeback/"
+        },
+        {
+          "headline": "Today: Spurs v Arsenal at 16:30, Tyne-Wear derby at 14:00",
+          "summary": "Tottenham host leaders Arsenal at 16:30 GMT (22:00 IST); Arsenal are without Saka and Zubimendi but expect Declan Rice back. Newcastle v Sunderland and Everton v Fulham kick off at 14:00 GMT.",
+          "whyItMatters": "Arsenal have drawn their last three league games, so the derby is a test of their title nerve.",
+          "category": "sport",
+          "sourceUrl": "https://www.sportsmole.co.uk/football/spurs/north-london-derby/preview/spurs-vs-arsenal-prediction-team-news-lineups_610554.html"
+        },
+        {
+          "headline": "World Chess Championship: Gukesh has white in Game 10 today",
+          "summary": "Javokhir Sindarov leads defending champion D Gukesh 5.5-3.5 after a 41-move draw in Game 9. Game 10 starts at 14:00 GMT (19:30 IST) with Gukesh on white, and five games remain before the match ends on 12 December.",
+          "whyItMatters": "Gukesh needs wins soon, and his white games are his best chances.",
+          "category": "sport",
+          "sourceUrl": "https://www.fide.com/?p=52312"
+        },
+        {
+          "headline": "Cricket: India women begin South Africa tour on Wednesday",
+          "summary": "Smriti Mandhana's India women play a one-off Test in Gqeberha from 9 December, then three ODIs and three T20Is. India's men host Sri Lanka in three ODIs from 13 December in Visakhapatnam, then three T20Is; squads are still to be named.",
+          "whyItMatters": "A quiet weekend for India, but squad news for the Sri Lanka series is due.",
+          "category": "sport",
+          "sourceUrl": "https://www.crictracker.com/cricket-news/india-womens-squad-announced-for-all-format-tour-of-south-africa/"
+        },
+        {
+          "headline": "Gaganyaan G1: ISRO says not delayed, but 2027 looks likely",
+          "summary": "ISRO chief V Narayanan had said the uncrewed G1 flight with the robot Vyommitra was set for December, then later said only that it is not delayed and will fly at the earliest opportunity. A senior official told India Today it is unlikely before February 2027, and no Sriharikota launch is listed for December.",
+          "whyItMatters": "G1 must succeed before India can fly its first astronauts.",
+          "category": "space",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://openthemagazine.com/india/gaganyaan-mission-isro-chief-says-launch-preparations-are-in-final-phase-amid-delay-reports"
+        },
+        {
+          "headline": "Ariane 6 to launch Metop-SG B1 weather satellite on 17 December",
+          "summary": "Ariane 6 flight VA272 is due to lift off from Kourou at 00:36 GMT on 18 December (21:36 local on the 17th) carrying Metop-SG B1, the second satellite of Europe's next-generation polar weather system.",
+          "whyItMatters": "The Met Office relies on EUMETSAT data, so this should sharpen UK forecasts, including severe weather warnings.",
+          "category": "space",
+          "sourceUrl": "https://cnes.fr/en/node/2993"
+        },
+        {
+          "headline": "SpaceX launches Canada's Chorus radar satellites",
+          "summary": "A Falcon 9 lifted off from Cape Canaveral on Friday carrying MDA Space's two Chorus radar satellites, one C-band and one X-band built with Iceye, plus three rideshare payloads; all deployed. Commercial service is due in 2027.",
+          "whyItMatters": "Chorus extends Canada's RADARSAT legacy into commercial radar imaging for shipping, defence and ice monitoring.",
+          "category": "space",
+          "sourceUrl": "https://satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission"
+        },
+        {
+          "headline": "Wall Street: AI sell-off drags Nasdaq down 2.37%",
+          "summary": "Friday 4 December close: S&P 500 7,297.07 (-1.47%), Dow 50,760.79 (-0.77%), Nasdaq Composite 24,186.78 (-2.37%). Nvidia fell 7.8% over scrutiny of chips reaching China, and Broadcom, AMD and CoreWeave slid after a report that OpenAI is missing revenue targets. The Dow held up better as weak jobs data (-6,000) pulled Treasury yields lower.",
+          "whyItMatters": "The sell-off erased the S&P 500's weekly gain ahead of Wednesday's Fed decision, where a 25 bp hike is widely expected.",
+          "category": "markets",
+          "sourceUrl": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+        },
+        {
+          "headline": "FTSE 100 record close at 10,976.26 (+0.46%)",
+          "summary": "Friday 4 December close: the FTSE 100 rose 49.74 points to a record, after trading above 11,000 for the first time intraday (high 11,021.58). Money rotated from tech into defensive and value shares, and RELX gained 4.6% on a buyback; the index is up about 2.6% on the week.",
+          "whyItMatters": "London is outperforming as investors rotate away from US AI stocks.",
+          "category": "markets",
+          "sourceUrl": "https://www.hl.co.uk/shares/stock-market-news/market-reports/london-close-ftse-enjoys-another-record-close"
+        },
+        {
+          "headline": "Sensex 83,796.94 (+0.52%), Nifty 50 25,698.90 (+0.20%)",
+          "summary": "Friday 4 December close: banks and IT led a rebound that ended a three-day losing streak, as markets read the RBI's 50 bp hike and higher growth forecast as confidence. Rate-sensitive cement, auto and durables stocks lagged; the rupee closed at 93.00 per dollar.",
+          "whyItMatters": "Indian shares absorbed a big rate rise calmly, but rate-sensitive sectors face a tougher run.",
+          "category": "markets",
+          "sourceUrl": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+        },
+        {
+          "headline": "Bitcoin slides to about $44,000, lowest since early 2024",
+          "summary": "Bitcoin traded near $44,000 early on Sunday after touching about $40,800 on Saturday, down more than 40% in a month. Fears that AI could break the encryption crypto relies on have driven the selling.",
+          "whyItMatters": "The slide deepens losses for retail holders and could weigh on risk appetite when markets reopen.",
+          "category": "markets",
+          "badge": "update",
+          "sourceUrl": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451"
+        }
+      ]
+    }
+  ]
+}
