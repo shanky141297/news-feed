@@ -1,7 +1,209 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T06:46:46Z",
+  "lastUpdated": "2026-12-08T18:47:57Z",
   "entries": [
+    {
+      "id": "2026-12-08-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T18:47:57Z",
+      "title": "Evening Briefing · 8 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/5XdbicC1Mrvg5Rs9VbvRoQ",
+      "headlines": [
+        "Qatar blames Iran for attack on its LNG tanker near Hormuz",
+        "Pentagon draft would halt Ukraine aid if the US government shuts down",
+        "MPs vote at 7pm on a 3bn pound first phase of Parliament repairs",
+        "UK under-16 social media ban will start on 26 May 2027",
+        "FTSE 100 slips from a record high as Wednesday's Fed decision nears"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 5
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 4
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Qatar blames Iran for hit on LNG tanker; Iran claims mine strikes",
+          "summary": "Qatar condemned what it called an Iranian attack on the LNG carrier Umm Slal, struck by an unidentified projectile near Khasab, Oman, on Monday night; the crew are safe. Iran's Revolutionary Guards say three tankers caught fire after hitting mines, while its navy cites one. None of the mine claims has been independently confirmed.",
+          "whyItMatters": "Qatar formally pointing at Iran widens the Gulf states lined up against Tehran, and any LNG disruption feeds into European gas prices.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gulfnews.com/world/americas/middle-east-conflict-us-unveils-new-sanctions-on-iran-houthis-attack-saudi-gas-station-1.500774893"
+        },
+        {
+          "headline": "Houthi drone sets Saudi gas station alight, four hurt",
+          "summary": "After Monday night's missile was shot down over Riyadh, a Houthi drone hit a fuel station in Khamis Mushait in south-west Saudi Arabia. The energy ministry confirmed a fire and four injured workers.",
+          "whyItMatters": "The Saudi-Houthi front is now producing daily strikes on Saudi soil, adding to Gulf aviation and energy risk.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://gulfnews.com/world/americas/middle-east-conflict-us-unveils-new-sanctions-on-iran-houthis-attack-saudi-gas-station-1.500774893"
+        },
+        {
+          "headline": "US shutdown: House stopgap to 19 March; Ukraine aid used as leverage",
+          "summary": "Funding runs out after midnight on Friday. House Republicans have a bill to fund agencies at current levels until 19 March, but Senate talks stalled. A draft Pentagon memo seen by Reuters says Pete Hegseth is preparing to stop all Ukraine support and pull thousands of troops from Europe if there is a shutdown.",
+          "whyItMatters": "Kyiv's support and Europe's security are now tied to a US budget fight.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://cyprus-mail.com/2026/12/08/us-congress-split-as-shutdown-deadline-nears-ukraine-support-at-risk"
+        },
+        {
+          "headline": "Iran shuts down Wednesday to save fuel; Araghchi goes to Baghdad",
+          "summary": "Iran declared a nationwide public holiday for Wednesday, citing fuel conservation and flu, as officials warn of gas shortfalls. Foreign Minister Abbas Araghchi arrived in Baghdad; Tehran says its offer to reopen Hormuz within two days, on its conditions, still stands.",
+          "whyItMatters": "Energy shortages at home show the blockade biting, which may shape how hard Tehran bargains.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
+        {
+          "headline": "Israel: Eisenkot's confidence vote unlikely before Thursday",
+          "summary": "The Knesset says the session to install Gadi Eisenkot's government must be held by Monday 14 December. Hebrew media report he is holding out for a deal with UTJ, and one of his own MPs may vote against.",
+          "whyItMatters": "Until the vote passes, Benjamin Netanyahu stays caretaker prime minister.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+        },
+        {
+          "headline": "Commons votes at 7pm on 3bn pound first phase of Westminster repairs",
+          "summary": "MPs are deciding, usually on a free vote, whether to start seven years of groundwork and resilience work capped at 3bn pounds before inflation. A Conservative amendment would restrict the money to urgent safety work; peers vote on Thursday.",
+          "whyItMatters": "Upkeep already costs about 1.5m pounds a week, and fire and asbestos risks grow while the decision is delayed.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.bbc.com/news/articles/c3pw4jeellk1o"
+        },
+        {
+          "headline": "Under-16 social media ban will start on 26 May 2027",
+          "summary": "The government set the start date late on Monday. Platforms such as TikTok, Instagram, Snapchat, YouTube and X are expected in scope; messaging, gaming and music apps are exempt. Services can avoid the ban by removing features such as infinite scroll and visible likes.",
+          "whyItMatters": "Fines of up to 10% of global turnover; Ofcom publishes the final list of platforms on 7 May.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.africaninsider.com/world/uk-ban-social-media-16s-may/"
+        },
+        {
+          "headline": "Modi opens the NDA's Punjab push at a joint rally with the Akali Dal",
+          "summary": "At Moga, alongside Sukhbir Singh Badal, the Prime Minister said Punjab needs a double-engine NDA government and accused Congress and AAP of trying to block the women's quota in legislatures.",
+          "whyItMatters": "The BJP and SAD are campaigning together for the 2027 Punjab election, with the women's quota as a main theme.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-live-updates-akhilesh-yadav-ram-mandir-ayodhya-visit-up-election-bjp-sp-punjab-poll-aqi-pm-modi-news-dec-8"
+        },
+        {
+          "headline": "Private firm to build India's stealth fighter prototypes",
+          "summary": "A consortium led by Bharat Forge, with BEML and Data Patterns, has won the roughly Rs 15,000 crore contract for five AMCA fifth-generation fighter prototypes, according to defence officials quoted by ANI. There is no formal ministry statement yet. Bharat Forge shares rose about 7%.",
+          "whyItMatters": "It is the first time a private company will lead fighter-jet building in India; first flight is targeted for around 2029.",
+          "category": "india",
+          "sourceUrl": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07"
+        },
+        {
+          "headline": "Supreme Court sets 19 January for the election commissioners case",
+          "summary": "A Constitution Bench fixed 19 January to hear the challenge to the 2023 law on how the Chief Election Commissioner and election commissioners are appointed.",
+          "whyItMatters": "The ruling will decide who controls appointments to the body that runs India's elections.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-live-updates-akhilesh-yadav-ram-mandir-ayodhya-visit-up-election-bjp-sp-punjab-poll-aqi-pm-modi-news-dec-8"
+        },
+        {
+          "headline": "Cyclone Kaani likely to form on Wednesday",
+          "summary": "The IMD says a deep depression south-east of Sri Lanka is likely to become a cyclonic storm on 9 December, to be named Kaani.",
+          "whyItMatters": "Tamil Nadu and the south-east coast should watch its track.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-live-updates-akhilesh-yadav-ram-mandir-ayodhya-visit-up-election-bjp-sp-punjab-poll-aqi-pm-modi-news-dec-8"
+        },
+        {
+          "headline": "No new immigration rule or fee changes today",
+          "summary": "GOV.UK still lists HC 584 (3 September 2026) as the latest Statement of Changes. The Home Secretary said earned settlement rules would start to be laid from the December immigration rules, so a statement could come any day. From 9 December BRPs can no longer be used for EU Settlement Scheme applications.",
+          "whyItMatters": "Earned settlement remains a proposal until rules are laid; Indian Skilled Workers planning for ILR should watch for transitional protection.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Champions League tonight: City at Barcelona, PSG at Villa",
+          "summary": "Barcelona v Manchester City kicks off at 20:00 GMT, with Barca missing Lamine Yamal and Pedri. Aston Villa host PSG, who are without Desire Doue and Khvicha Kvaratskhelia. Arsenal v Real Madrid is on Wednesday.",
+          "whyItMatters": "Matchday 6 shapes who goes straight into the last 16.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.foxsports.com/stories/soccer/champions-league-barcelona-manchester-city-arsenal-real-madrid-psg-aston-villa"
+        },
+        {
+          "headline": "India women begin their South Africa tour on Wednesday",
+          "summary": "Smriti Mandhana captains India in all formats on a multi-format tour from 9 December. Jemimah Rodrigues is back, and Prema Rawat is reported to have replaced the injured Vaishnavi Sharma in the ODI squad.",
+          "category": "sport",
+          "sourceUrl": "https://www.icc-cricket.com/news/india-name-squads-for-multi-format-tour-of-south-africa"
+        },
+        {
+          "headline": "NASA and Italy update Moon Base plans in Washington",
+          "summary": "NASA Administrator Jared Isaacman and the Italian Space Agency give a Moon Base update at Italy's embassy today, followed by an Artemis III crew panel at about 21:15 GMT.",
+          "whyItMatters": "Italy is one of NASA's main lunar partners.",
+          "category": "space",
+          "sourceUrl": "https://spacepolicyonline.com/events/nasa-and-italy-update-moon-base-plans-dec-8-2026-dc/"
+        },
+        {
+          "headline": "BepiColombo go/no-go for separation at Mercury tomorrow evening",
+          "summary": "ESA decides at 20:17 GMT on Wednesday whether to separate the ESA and JAXA orbiters at Mercury; separation takes about two and a half hours.",
+          "whyItMatters": "It is the last big step before the two orbiters begin their science missions.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/"
+        },
+        {
+          "headline": "FTSE 100 closes at 10,951.74, down 0.23%, after an intraday record",
+          "summary": "London hit an all-time high of 11,025.61 then slipped as retailers fell on weak November spending data (Sainsbury's down 4.6%). Banks and housebuilders eased; Burberry rose 2.1% on an upgrade. Close at 16:35 GMT.",
+          "whyItMatters": "The run of records has paused ahead of the Fed and next week's Bank of England decision.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://britbrief.co.uk/business/markets/ftse-100-dips-as-retailers-weigh-ahead-of-fed-decision.html"
+        },
+        {
+          "headline": "Sensex 84,406.94 (-0.08%), Nifty 25,935.35 (+0.05%) at close",
+          "summary": "Both gave up an early rally as banks weighed and investors waited for the Fed. Titan rose about 3% and Bharat Forge 6.8% on the AMCA news. Close at 15:30 IST.",
+          "whyItMatters": "The Nifty rose for a third day, but foreign money is cautious before the Fed.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://dailypioneer.com/business/stock-market-today-sensex-ends-lower-at-84406-nifty-rises-for-third-day"
+        },
+        {
+          "headline": "Wall Street live: S&P 500 +0.31%, Dow +0.35%, Nasdaq +0.76%, still trading",
+          "summary": "At about 13:10 ET the S&P 500 was at 7,245.19, the Dow at 50,596.93 and the Nasdaq at 24,006.45 as Microsoft, Meta and Amazon led a rebound. Nvidia fell about 1% and Tesla 3.3%. A 25bp Fed rise is about 95% priced for 19:00 GMT Wednesday.",
+          "whyItMatters": "Kevin Warsh's guidance and Thursday's US inflation data will set the tone.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-morning",
       "type": "briefing",
