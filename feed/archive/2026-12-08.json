@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-08T06:46:46Z",
+  "entries": [
+    {
+      "id": "2026-12-08-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T06:46:46Z",
+      "title": "Morning Briefing · 8 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/BwbxBK3YZHhPHcajEouRQ5",
+      "headlines": [
+        "Tankers set alight in the Strait of Hormuz: UKMTO reports projectile strikes, while Iran claims up to four ships hit its mines.",
+        "MPs back PM Andy Burnham's EU reset bill by 397 votes to 116 at its first Commons vote.",
+        "Wall Street falls as Nvidia drops 5.7% and Tesla 10.4%; the Fed is expected to raise rates on Wednesday.",
+        "NASA releases the Roman Space Telescope's first images, including a 300-million-star view of the Milky Way's centre.",
+        "Modi to visit Canada on 11 and 12 December, the first bilateral trip there by an Indian PM since 2015."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 5
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 4
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 3
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Tankers set alight in the Strait of Hormuz",
+          "summary": "UKMTO says an outbound LNG carrier caught fire on Monday evening after an unidentified projectile hit it about 9 nautical miles north-east of Khasab, Oman, and a second tanker was also struck; all crew are reported safe. Iran's army and Revolutionary Guards say up to four oil tankers hit mines while using what Tehran calls an unauthorised route, a claim no one has independently verified.",
+          "whyItMatters": "The attacks deepen the shipping crisis in a strait that has been largely shut for months, though Brent still slipped to about $89.5, near a two-week low.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/"
+        },
+        {
+          "headline": "Houthi missile shot down over Riyadh; IndiGo halts Saudi flights",
+          "summary": "The Saudi-led coalition says its air defences destroyed a Houthi ballistic missile fired towards the Riyadh area on Monday night. Houthi authorities say Saudi strikes killed several people in Yemen, but their figures conflict and are unverified. IndiGo has suspended flights to Riyadh and Dammam until 31 December.",
+          "whyItMatters": "The war is reaching Gulf capitals, and the flight suspension hits travel for the large Indian community in Saudi Arabia.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+        },
+        {
+          "headline": "US plays down strike talk as Iran boycotts UN meeting",
+          "summary": "US officials quoted by Axios denied that Washington and Israel plan a joint strike on Iran this week, and Vice President Vance said the threat near Hormuz does not yet justify major combat. Iran boycotted a UN Security Council meeting on its nuclear programme, which went ahead after 11 members voted for it. Treasury Secretary Bessent predicted Iran will lose all its oil income by the end of December; that is a forecast, not an outcome.",
+          "whyItMatters": "Diplomacy looks stalled: Iran's nuclear chief says the supreme leader has not approved talks with Washington.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+        },
+        {
+          "headline": "Eisenkot faces a knife-edge confidence vote in Israel",
+          "summary": "Gadi Eisenkot says he has formed a government to replace Benjamin Netanyahu, but he still has to win a Knesset confidence vote, which could come this week. Press analysis puts his coalition at 47 of 120 seats, so it would need outside support and abstentions to pass. The ultra-Orthodox UTJ party is still deciding whether to join.",
+          "whyItMatters": "The result would decide who leads Israel and shape its approach to Iran and Gaza.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.eurotopics.net/en/368344/eisenkot-faces-vote-of-confidence-in-knesset"
+        },
+        {
+          "headline": "US shutdown deadline Friday; Trump threatens troop pullback",
+          "summary": "Congress must pass funding by Friday to avoid a government shutdown. Trump said that if Democrats cause a shutdown he would pull US troops from abroad, naming South Korea and Japan, and suspend foreign aid. Democrats are reported to be using the talks to press for winding down the Iran war.",
+          "whyItMatters": "A shutdown would add to market nerves in a week that already has a Fed decision.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008882728"
+        },
+        {
+          "headline": "MPs back Burnham's EU reset bill by 397 to 116",
+          "summary": "The European Partnership Bill passed its second reading on Monday. It writes November's UK-EU deals into law: one on food and farming rules that removes most post-Brexit food and drink checks, and one linking the UK and EU emissions trading systems. A Conservative attempt to block it was defeated 400 to 116.",
+          "whyItMatters": "It is the biggest step yet in the EU reset and lets ministers adopt future EU rules through regulations. The Conservatives and Reform UK say they would reverse it; the bill now goes to two days of line-by-line scrutiny by the whole House.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.newshub.co.uk/politics/2026/12/07/mps-back-burnhams-eu-reset-bill-at-first-commons-vote/"
+        },
+        {
+          "headline": "Commons votes today on the first phase of Palace of Westminster repairs",
+          "summary": "MPs vote today on a motion that backs up to seven years of initial restoration work, capped at £3bn before inflation, while keeping open both a full move-out and a partial option. The Conservatives may seek a 90-day review. The Lords debate it on Thursday.",
+          "whyItMatters": "The full programme is estimated at £8.4bn to £18.7bn before inflation, and Commons clerks warn delay could push completion back to 2050.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-7-december-2026"
+        },
+        {
+          "headline": "Data week ahead of next week's Bank of England decision",
+          "summary": "Retail sales figures from the British Retail Consortium are out today, followed by a house price survey on Thursday and October GDP on Friday. Lloyds data showed UK house prices up 0.2% in November, the first monthly rise since June. Bank Rate is 4% after November's increase, and UBS expects a further rise to 4.25% next week.",
+          "whyItMatters": "Friday's GDP figure is the last big data point before the Bank decides whether to raise borrowing costs again.",
+          "category": "uk",
+          "sourceUrl": "https://www.lbc.co.uk/article/aa33171474d2411caf6435ee8885898f-5Hjdp82_2/"
+        },
+        {
+          "headline": "Modi to visit Canada on 11 and 12 December",
+          "summary": "PM Narendra Modi will hold talks with Canadian PM Mark Carney in Ottawa on 12 December, the first bilateral visit by an Indian PM since 2015, as part of a four-nation tour that includes the G20 summit in Miami and Belgium. Foreign Secretary Vikram Misri told MPs on Monday that trade talks had made very significant progress, but said it was too early to promise an announcement.",
+          "whyItMatters": "The trip would cap a reset after years of strained India-Canada ties, and a trade deal is possible but not confirmed.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://cracktarget.com/current-affairs-8-december-2026/"
+        },
+        {
+          "headline": "Five states reported to ratify the delimitation and women's quota amendment",
+          "summary": "One report says the assemblies of Andhra Pradesh, Assam, Bihar, Madhya Pradesh and Manipur ratified the Constitution (132nd Amendment) Bill on Monday; official confirmation has not yet been seen. At least 14 states must ratify it. Meghalaya debates it on 9 December and Delhi holds a special session on 11 December.",
+          "whyItMatters": "The amendment ties a redrawing of constituencies to 33% reservation for women, so ratification decides when both take effect.",
+          "category": "india",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://cracktarget.com/current-affairs-8-december-2026/"
+        },
+        {
+          "headline": "Winter session of Parliament set for 21 to 30 December",
+          "summary": "The parliamentary affairs ministry has fixed a nine-day winter session from 21 to 30 December, described as the shortest since 1989. Opposition leaders criticised the timing because it covers Christmas.",
+          "whyItMatters": "A short session leaves little time for debate on the delimitation follow-up and other bills.",
+          "category": "india",
+          "sourceUrl": "https://web.matrixnews.in/news/u3jbvqf4m6lba/indias-winter-parliament-session-may-run-from-december-21-to-30"
+        },
+        {
+          "headline": "Supreme Court bench takes up the election commissioner appointments law",
+          "summary": "A five-judge Constitution Bench is due to hear challenges today to the 2023 law on appointing the Chief Election Commissioner and other election commissioners. Former West Bengal chief minister Mamata Banerjee has asked to intervene.",
+          "whyItMatters": "The case tests whether the government has too much say over who runs India's elections.",
+          "category": "india",
+          "sourceUrl": "https://english.dainikjagranmpcg.com/top-stories/december-8-news-khelo-india-conclave-today-agniveer-policy-under/article-49606"
+        },
+        {
+          "headline": "No new immigration rule or fee changes overnight",
+          "summary": "GOV.UK still lists HC 584 of 3 September 2026 as the latest Statement of Changes to the Immigration Rules, and no new fee changes were found.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "From tomorrow, BRPs are no longer accepted for EU Settlement Scheme applications",
+          "summary": "From 9 December, a biometric residence permit, including an expired one, can no longer be used as identity and nationality evidence in an EU Settlement Scheme application. Existing status is not affected. Other dates already in the rules: Temporary Shortage List roles need a certificate of sponsorship issued before 31 December, and the Graduate visa is reported to fall to 18 months from 1 January.",
+          "whyItMatters": "This matters for non-EU family members of EU citizens, including Indian nationals, who are applying under the scheme.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.legal500.com/intelligence/united-kingdom/immigration/december-2026-uk-immigration-rule-changes-for-employers"
+        },
+        {
+          "headline": "Earned settlement rules still awaited",
+          "summary": "The plan announced on 2 November would make 10 years the default wait for settlement (ILR), with 5 years for those earning £50,271 or more and 3 years at £125,141, and would require English at B2 level. The Home Secretary said the rules would begin to be laid from December, but none have been published yet, so the current routes still apply.",
+          "whyItMatters": "This is the biggest pending change for Indian Skilled Worker visa holders planning to settle.",
+          "category": "immigration",
+          "badge": "proposal",
+          "sourceUrl": "https://www.lewissilkin.com/insights/2026/11/03/home-office-sets-out-revised-earned-settlement-framework-102o7co"
+        },
+        {
+          "headline": "Champions League: City go to Barcelona and Villa host PSG tonight",
+          "summary": "Tonight's 20:00 GMT kick-offs include Barcelona v Manchester City, Aston Villa v Paris Saint-Germain and Manchester United v RB Leipzig. On Wednesday, Arsenal host Real Madrid and Liverpool face Porto.",
+          "whyItMatters": "These are the sixth of eight league-phase games, so results now shape who goes straight into the last 16.",
+          "category": "sport",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+        },
+        {
+          "headline": "NASA's Roman Space Telescope reveals its first images",
+          "summary": "NASA released Roman's first images on Monday: a mosaic of the Milky Way's centre with about 300 million stars, plus views of the Carina Nebula, the Large Magellanic Cloud, the Orion Nebula and the galaxy Fornax A. The telescope is due to begin full science work next month.",
+          "whyItMatters": "With a field of view 100 times wider than Hubble's, Roman is expected to find around 100,000 new exoplanets.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "headline": "ISRO aims to fly SSLV's first commercial mission this month",
+          "summary": "ISRO plans to close 2026 with the first operational flight of its Small Satellite Launch Vehicle, according to a late-November report. No launch date or customer has been announced.",
+          "whyItMatters": "A working SSLV would give India a cheaper rocket for small satellites as PSLV recovers from recent failures.",
+          "category": "space",
+          "sourceUrl": "https://www.newsminimalist.com/articles/isro-targets-december-for-sslvs-first-commercial-flight-to-close-2026-3b80bd89"
+        },
+        {
+          "headline": "Wall Street slides as Nvidia and Tesla tumble",
+          "summary": "At Monday's close the S&P 500 fell 1.02% to 7,222.54, the Dow 0.67% to 50,420.61 and the Nasdaq Composite 1.49% to 23,826.04. Nvidia dropped 5.7% after delaying its quarterly filing over weaknesses in its financial controls, and Tesla sank 10.4% after merger talks with SpaceX ended.",
+          "whyItMatters": "Chip stocks fell about 4%, extending an AI-led sell-off just before the Fed meets.",
+          "category": "markets",
+          "sourceUrl": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        },
+        {
+          "headline": "FTSE 100 edges to another record close",
+          "summary": "The FTSE 100 closed on Monday up 0.67 points at 10,976.93, a new closing high, after US tech worries erased earlier gains. Burberry and Rolls-Royce fell, while Autotrader and BT rose. The FTSE 250 lost 0.2%.",
+          "category": "markets",
+          "sourceUrl": "https://www.lbc.co.uk/article/aa33171474d2411caf6435ee8885898f-5Hjdp82_2/"
+        },
+        {
+          "headline": "Sensex and Nifty slightly lower in early trade (live)",
+          "summary": "In early trade on Tuesday, around 09:30 IST, the Sensex was down 84 points (0.10%) at 84,393.94 and the Nifty 50 down 34 points (0.13%) at 25,887. IT shares were the weakest after Nvidia's fall. Foreign investors bought a net ₹683 crore of shares on Monday.",
+          "whyItMatters": "Markets are still trading; Asia was mixed, with Tokyo and Seoul opening lower before steadying.",
+          "category": "markets",
+          "sourceUrl": "https://www.nationpress.com/business/sensex-nifty-flat-as-it-drags-early-trade"
+        },
+        {
+          "headline": "Fed meeting starts today, with a rate rise expected Wednesday",
+          "summary": "The Federal Reserve begins its last two-day meeting of the year today. A quarter-point rise is widely expected on Wednesday, with inflation above 3%. The 10-year US Treasury yield is at 5.00% and Brent crude is near $89.5.",
+          "whyItMatters": "A rise is largely priced in, so markets will focus on what the Fed signals for 2027.",
+          "category": "markets",
+          "sourceUrl": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+        }
+      ]
+    }
+  ]
+}
