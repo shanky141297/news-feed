@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-09T06:52:40Z",
+  "entries": [
+    {
+      "id": "2026-12-09-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T06:52:40Z",
+      "title": "Morning Briefing · 9 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/9WYzf2JuoiAQnEqXJEdrfr",
+      "headlines": [
+        "Fed expected to raise rates tonight: a quarter-point rise to 4.00-4.25% is almost fully priced for the 19:00 GMT decision.",
+        "US shutdown race: the Senate unveils its stopgap and votes begin today, with funding running out at the end of Friday US Eastern time.",
+        "MPs back the 3bn pound first phase of Westminster repairs by 324 votes to 112; the Lords vote on Thursday.",
+        "New US sanctions on Iran as Tehran claims more tanker mine strikes in Hormuz, which no one else has confirmed.",
+        "Barcelona beat Manchester City 2-1 and Aston Villa are held 1-1 by PSG in the Champions League."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "US widens Iran sanctions as Hormuz tanker attacks continue",
+          "summary": "The US Treasury sanctioned dozens more Iran-linked people, firms and ships late on Tuesday, saying its campaign has now hit more than 280 targets in 100 days. Iran's navy says two oil tankers struck mines in the eastern Strait of Hormuz; this is unconfirmed and the Revolutionary Guards have given different figures. Qatar has written to the UN over Monday's strike on its LNG carrier Umm Slal.",
+          "whyItMatters": "Each incident keeps Brent near 91 dollars and keeps shipping through the Gulf, which carries a large share of the world's oil and gas, under threat.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
+        {
+          "headline": "Araghchi in Baghdad: Iran's peace offer remains on the table",
+          "summary": "Iran's foreign minister said in Baghdad it is up to Washington to decide whether it wants a deal. He also said Iran and Iraq are negotiating a bilateral security agreement, and he spoke by phone with Egypt's foreign minister.",
+          "whyItMatters": "Iraq is one of the few channels still open between Tehran and its neighbours, so any movement there is an early sign of whether talks can restart.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://tafs.uz/en/2026/12/09/iranian-foreign-minister-araghchi-arrives-in-baghdad-for-talks"
+        },
+        {
+          "headline": "US shutdown: Senate releases its stopgap; first votes due today",
+          "summary": "House Republicans want to fund the government at current levels until 19 March, plus three full-year spending bills. Senate leaders published their own stopgap late on Tuesday, with health measures attached and tied to a wider package covering defence, the NDAA, FISA and the farm bill. The Senate needs 60 votes, so Democrats must help; some want limits on Pentagon money for the Iran war.",
+          "whyItMatters": "Funding lapses at 00:01 Eastern time on Saturday (05:01 GMT). A draft Pentagon plan has tied a shutdown to cutting Ukraine support.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+        },
+        {
+          "headline": "Commons approves first 3bn pound phase of Palace of Westminster repairs",
+          "summary": "In a free vote on Tuesday night, MPs backed phase one by 324 votes to 112: seven years of groundwork and fire-safety work, capped at 3bn pounds before inflation, while both Houses stay in the building. Peers vote on Thursday, and MPs must choose a long-term restoration option by 2030.",
+          "whyItMatters": "It ends years of delay over a building the Public Accounts Committee says is at serious risk of fire. The full restoration could cost from 15.6bn to 39bn pounds, depending on whether MPs move out.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.arabnews.com/world/uk-mps-back-first-phase-of-costly-parliament-renovation-3015718"
+        },
+        {
+          "headline": "Burnham hosts party leaders for social care talks today",
+          "summary": "The Prime Minister is expected to meet Kemi Badenoch, Sir Ed Davey, Nigel Farage and the Green Party's Ellie Chowns, joined by Baroness Casey, who leads the adult social care commission. The first part of Casey's review is due next week.",
+          "whyItMatters": "Reform UK and the Greens join the talks for the first time. Without cross-party agreement, any long-term funding plan for care is likely to stall again.",
+          "category": "uk",
+          "sourceUrl": "https://www.yahoo.com/news/politics/articles/burnham-hold-cross-party-talks-043840971.html"
+        },
+        {
+          "headline": "Cyclone Kaani expected to strengthen to a severe storm by tonight",
+          "summary": "The IMD says the system south-east of Sri Lanka will become Cyclone Kaani today and is likely to be a severe cyclonic storm by evening, moving slowly west-south-west. Sri Lanka expects gusts of up to 60 km/h and rough seas until 11 December, and India's High Commission in Colombo has issued an advisory for Indian nationals.",
+          "whyItMatters": "Sri Lanka and the far south of India face heavy rain and dangerous seas, and fishermen have been told to stay ashore.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.oneindia.com/india/cyclone-kaani-tracker-cyclonic-storm-likely-to-form-over-bay-of-bengal-on-december-9-imd-issues-up-8282737.html"
+        },
+        {
+          "headline": "India-US trade talks mostly done, says foreign secretary",
+          "summary": "Vikram Misri said on Tuesday that most of the negotiations on a trade deal with the US are complete. Some issues remain, including the outcome of a US Section 301 investigation that will shape the tariffs India faces.",
+          "whyItMatters": "A deal would settle the US tariff rates that weigh on Indian exporters, but signing could still take months.",
+          "category": "india",
+          "sourceUrl": "https://indianopinion.org/today-in-india-9-december-2026"
+        },
+        {
+          "headline": "Akhilesh Yadav's convoy attacked in Ayodhya",
+          "summary": "About a dozen vehicles in the Samajwadi Party chief's convoy were damaged during his visit to Ayodhya on Tuesday, and he called off a planned press conference.",
+          "whyItMatters": "It raises tension in Uttar Pradesh ahead of the 2027 assembly election, where the SP is the BJP's main rival.",
+          "category": "india",
+          "sourceUrl": "https://indianopinion.org/today-in-india-9-december-2026"
+        },
+        {
+          "headline": "No new immigration rules overnight; earned settlement still awaited",
+          "summary": "GOV.UK still lists HC 584 (3 September 2026) as the latest Statement of Changes. The earned settlement plan announced on 2 November, which would make 10 years the standard route to ILR, is still a proposal; the Home Secretary has said the rules will start to be laid from the December changes. From today, BRPs are no longer accepted as ID for EU Settlement Scheme applications.",
+          "whyItMatters": "Skilled Worker visa holders, including many Indian nationals, should watch for a Statement of Changes this month, as its transitional rules will decide who keeps the five-year route.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "31 December deadlines for Graduate visas and shortage-list hires",
+          "summary": "Graduate visa applications made on or before 31 December 2026 still get two years; from 1 January 2027 the standard grant drops to 18 months, while PhD graduates keep three years. Temporary Shortage List roles need a Certificate of Sponsorship issued before 31 December 2026.",
+          "whyItMatters": "Indian students finishing UK degrees, and employers sponsoring shortage roles, have three weeks to act under the current terms.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://wbbi.co.uk/insights/december-2026-uk-immigration-rule-changes-for-employers"
+        },
+        {
+          "headline": "Barcelona 2-1 Manchester City",
+          "summary": "Raphinha scored the winner in Barcelona as City's winless run went on, on the night Rodri faced his old club.",
+          "whyItMatters": "Another defeat puts more pressure on City with two league-phase games left, while Barcelona strengthen their bid for a top-eight place.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+        },
+        {
+          "headline": "Villa held by late PSG header; Bayern stunned by Slavia",
+          "summary": "Willian Pacho came off the bench to head a late equaliser as Aston Villa drew 1-1 with holders PSG. Manchester United drew 1-1 with RB Leipzig, and Slavia Prague won 5-3 in Munich.",
+          "whyItMatters": "Villa were minutes from beating the holders, and Bayern's heavy home defeat is one of the shocks of the league phase.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/577688"
+        },
+        {
+          "headline": "Tonight: Arsenal host Real Madrid at 20:00 GMT",
+          "summary": "Arsenal face Real Madrid at the Emirates in the Champions League league phase, with top-eight places at stake.",
+          "whyItMatters": "It is the biggest English game of the round and a rematch of their 2025 quarter-final.",
+          "category": "sport",
+          "sourceUrl": "https://www.tvguide.co.uk/sport/football/fixtures/arsenal-vs-real-madrid-20261209-17a36f7075"
+        },
+        {
+          "headline": "India women begin their one-off Test in Gqeberha",
+          "summary": "Smriti Mandhana leads India against Laura Wolvaardt's South Africa at St George's Park from 9 to 12 December, with play starting at 08:00 GMT (13:30 IST). Three ODIs and three T20Is follow, running to 30 December.",
+          "whyItMatters": "Women's Tests are rare, and the tour helps both sides prepare for the 2027 Champions Trophy.",
+          "category": "sport",
+          "sourceUrl": "https://www.outlookindia.com/sports/cricket/india-women-tour-of-south-africa-2026-series-guide-squads-schedule-and-live-streaming-all-you-need-to-know-ind-w-vs-sa-w"
+        },
+        {
+          "headline": "NASA and Italy sign a deal for a Moon Base habitat",
+          "summary": "The Italian Space Agency will design and build a habitation module where astronauts can live on the Moon for up to 30 days; NASA will launch it and land it on the surface. In return NASA intends to fly two Italian astronauts on future lunar landing missions.",
+          "whyItMatters": "NASA calls it the first major partner agreement for its Moon Base, putting Europe at the centre of long stays on the lunar surface.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://thursdaytimes.com/2026/12/09/news/international/nasa-italy-moon-base-habitat-agreement/"
+        },
+        {
+          "headline": "BepiColombo's two orbiters due to separate at Mercury tonight",
+          "summary": "ESA plans to release Japan's Mio orbiter from Europe's MPO on the night of 9 to 10 December, with a go/no-go decision expected around 20:17 GMT and separation about two and a half hours later. A status update is due on Thursday morning.",
+          "whyItMatters": "It is the last major step before science begins at Mercury in April 2027; ESA says last month's shortened orbit-capture burn does not affect it.",
+          "category": "space",
+          "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+        },
+        {
+          "headline": "FTSE 100 slips 0.23% to 10,951.74 after touching a record",
+          "summary": "London fell 25.19 points at Tuesday's close (16:35 GMT) as retailers dropped on weak spending data: Sainsbury's lost 4.6%, Tesco 1.8% and Games Workshop 10.6%. Glencore rose 1.6% and Burberry 2.1% after an upgrade.",
+          "whyItMatters": "Soft consumer figures come a week before the Bank of England's last decision of the year.",
+          "category": "markets",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-23-prozent-lower-as-retailers-weigh-on-london/70658204"
+        },
+        {
+          "headline": "Wall Street rebounds: S&P 500 +0.48%, Dow +0.63%, Nasdaq +0.84%",
+          "summary": "At Tuesday's close the S&P 500 was at 7,257.08, the Dow at 50,738.80 and the Nasdaq Composite at 24,026.11. Software and cybersecurity led: IBM rose 6.8%, Cisco 5.8% and Microsoft 4.0%, while AMD and Micron fell. The 10-year Treasury yield held at about 5.0%.",
+          "whyItMatters": "Investors bought ahead of tonight's Fed decision, but yields near 5% leave little room for disappointment.",
+          "category": "markets",
+          "sourceUrl": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+        },
+        {
+          "headline": "Sensex and Nifty open higher despite a weak Asia (live)",
+          "summary": "At 09:40 IST on Wednesday the Sensex was at 84,722 (+312 points, about +0.37%) and the Nifty 50 at 25,984 (+49, about +0.19%), still trading. The Nifty briefly topped 26,000 then slipped back towards flat by mid-morning. Foreign investors sold 10,230 crore rupees of shares on Tuesday.",
+          "whyItMatters": "26,000 is acting as resistance on the Nifty, and heavy foreign selling is limiting any rally before the Fed.",
+          "category": "markets",
+          "badge": "update",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-300-pts-nifty-heads-toward-26000-572051-2026-12-09"
+        },
+        {
+          "headline": "Fed decision at 19:00 GMT: a quarter-point rise is expected",
+          "summary": "Markets put the chance of a 25 basis point rise to 4.00-4.25% at about 95%. Asian shares fell more than 1% in Tokyo, Seoul and Hong Kong ahead of the decision.",
+          "whyItMatters": "A rise, and any hint of more to come, will set the tone for global markets, the dollar and the rupee into year-end.",
+          "category": "markets",
+          "sourceUrl": "https://www.theweek.in/news/biz-tech/2026/12/09/nifty-breaches-26k-fed-decision.html"
+        }
+      ]
+    }
+  ]
+}
