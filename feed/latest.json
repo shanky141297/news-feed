@@ -1,7 +1,176 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T18:50:34Z",
+  "lastUpdated": "2026-12-13T06:52:56Z",
   "entries": [
+    {
+      "id": "2026-12-13-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T06:52:56Z",
+      "title": "Morning Briefing · 13 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/HRGPXXc9QBMWTDYKLd5jmW",
+      "headlines": [
+        "Serbia explosives factory blast near Belgrade kills 11 and injures more than 1,700; three days of mourning begin today",
+        "India and Canada conclude CEPA trade talks in Ottawa with 21 outcomes, including a mobility pact; signing due next year",
+        "Burnham promises to undo austerity ahead of Thursday's ten-year plan: youth club, library and green space for every area by 2036",
+        "Man City 3-3 Chelsea; Arsenal can go six points clear against Bournemouth at 14:00 today",
+        "Central-bank week: UK jobs Tuesday, inflation Wednesday, Bank of England expected to raise to 4.25% on Thursday"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 1
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Explosions at Serbian explosives plant kill 11",
+          "summary": "Blasts tore through the Prva Iskra factory in Baric, about 25km from Belgrade, at around 3:30am local time on Saturday. Serbia's emergency chief puts the toll at 11 dead and the outgoing PM says more than 1,700 were injured. The whole settlement was evacuated and three days of mourning begin today.",
+          "whyItMatters": "It is one of Europe's deadliest industrial accidents in years. No cause has been given, and the acting defence minister has not ruled out sabotage.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+        },
+        {
+          "headline": "Burnham sets out a ten-year plan against austerity",
+          "summary": "Writing in the Sunday Mirror, the Prime Minister previewed a plan due on Thursday. It promises every postcode district a youth club, a library and good green space by 2036, new council powers to tax empty shops more heavily, and targeted money for the poorest areas at the 2027 Spending Review. The Conservatives called it vague.",
+          "whyItMatters": "It is the first big domestic agenda of Burnham's premiership; the funding detail waits for the Spending Review.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://tafs.uz/en/2026/12/13/burnham-announces-ten-year-plan-to-reverse-the-consequences-of-austerity"
+        },
+        {
+          "headline": "BBC funding: who would pay a household levy?",
+          "summary": "The white paper on the BBC's future funding is expected this week. The Sunday Telegraph reports Conservative analysis that more than a million people, possibly including benefit claimants and students, could be exempt from a new household levy.",
+          "whyItMatters": "No option has been confirmed. The exemption figure is a party's analysis, not a government number.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://tafs.uz/en/2026/12/13/british-sunday-newspapers-burnhams-plan-to-end-austerity-and-disputes-over-the-new-bbc-levy"
+        },
+        {
+          "headline": "India and Canada close their trade deal in Ottawa",
+          "summary": "Modi and Carney announced the conclusion of negotiations on a Comprehensive Economic Partnership Agreement, with formal signing expected when Carney visits India next year. Canada will scrap tariffs on almost 98% of tariff lines and India offers preferences on about 84%. The 21 outcomes include a migration and mobility arrangement, visa facilitation, a defence pact, an NSA-level nuclear group and annual summits.",
+          "whyItMatters": "It completes the reset after the 2023 rupture and aims for 70bn Canadian dollars of trade by 2030. Modi moves on to the US and Belgium.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.deccanherald.com/india/india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties-modi-carney-describe-it-as-historic-4252376"
+        },
+        {
+          "headline": "Reliance to pay Rs 16,371 crore to end KG-D6 gas dispute",
+          "summary": "Reliance Industries agreed to pay the government in two equal instalments, this month and in April 2027, settling the decade-old claim that its KG-D6 block drew gas from neighbouring ONGC fields. The deal came through Supreme Court-appointed mediation and Reliance admits no liability.",
+          "whyItMatters": "It removes a long-running legal overhang on India's largest company and brings a sizeable sum to the exchequer.",
+          "category": "india",
+          "sourceUrl": "https://theprint.in/economy/reliance-to-pay-rs-16371-cr-to-settle-decade-long-kg-d6-gas-migration-dispute/3123707/"
+        },
+        {
+          "headline": "Supreme Court: only higher courts can rule out remission",
+          "summary": "A bench of Justices Pardiwala and Chandran upheld a murder conviction and life sentence but struck out the trial court's order that the man stay in jail for the rest of his natural life. Only the Supreme Court and High Courts can impose a life term that excludes remission, the bench held.",
+          "whyItMatters": "Trial courts across India will have to stop adding no-remission conditions to life sentences.",
+          "category": "india",
+          "sourceUrl": "https://www.deccanherald.com/india/trial-courts-cannot-rule-out-remission-while-awarding-life-term-says-supreme-court-4252427"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes since HC 791",
+          "summary": "Nothing newer than the 10 December Statement of Changes (HC 791) turned up in searches of GOV.UK this morning. The GOV.UK page itself could not be opened directly this run, so check it before acting.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "HC 791: what the shortage-list carve-out means",
+          "summary": "UNISON says more than 5,000 NHS staff are protected by HC 791's carve-out: people who joined the Skilled Worker route in Immigration Salary List jobs between 22 July 2025 and 31 December 2026 can keep extending and changing employer after that list closes on 31 December. From 1 January 2027 only 28 below-degree occupations remain on a Temporary Shortage List, with no fee or salary discounts, running to 31 July 2028.",
+          "whyItMatters": "The carve-out covers further leave, not settlement. Settlement for most Skilled Workers moves from 5 to 10 years from 27 January 2027.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "headline": "Man City 3-3 Chelsea at the Etihad",
+          "summary": "Chelsea led through Levi Colwill, Morgan Rogers and Cole Palmer, whose goal stood after a VAR check. City answered through Erling Haaland, Iliman Ndiaye and a Colwill own goal on 84 minutes. City stay second, three points behind Arsenal, who have a game in hand.",
+          "whyItMatters": "City have now drawn five of their last seven, which leaves room for Arsenal to pull away.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.co.uk/football/match/_/gameId/401878742"
+        },
+        {
+          "headline": "Perth Test goes to the wire on day five",
+          "summary": "At stumps on day four Australia were 185/4 in their second innings, 84 ahead of New Zealand (480 v 379). Debutant Jack Clayton's 65 took his match tally to 209, reported as a record for an Australian on Test debut. Day five is in progress.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"
+        },
+        {
+          "headline": "Today's Premier League fixtures",
+          "summary": "All times GMT: Arsenal v Bournemouth, Brighton v Everton and Sunderland v Nottingham Forest at 14:00; Coventry v Aston Villa at 16:30; Crystal Palace v Manchester United at 19:00. Hull v Spurs follows on Monday at 20:00.",
+          "category": "sport",
+          "sourceUrl": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+        },
+        {
+          "headline": "Space Force launch slips to tonight",
+          "summary": "SpaceX's Falcon 9 with the USSF-321 mission is now targeting a window from 4:11pm to 8:11pm Pacific time today from Vandenberg, which is 00:11 to 04:11 GMT on Monday. Monday is the backup day.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.spacex.com/launches/ussf321"
+        },
+        {
+          "headline": "ISRO: next launches pencilled in for early 2027",
+          "summary": "No ISRO launch is scheduled this week. Trackers list an SSLV rideshare (AayulSAT-1A and others) with no date, possibly January, and the uncrewed Gaganyaan-1 flight in the first quarter of 2027. The last launch was GSLV with NVS-03 on 30 October.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.spacelaunchschedule.com/category/indian-space-research-organization/"
+        },
+        {
+          "headline": "Friday closes: London falls, Mumbai rallies",
+          "summary": "Friday 11 Dec closes (markets shut for the weekend): FTSE 100 10,790.92 (-0.79%, 16:30 GMT) as BP and banks fell; Sensex 84,605.19 (+0.91%) and Nifty 50 25,921.80 (+0.79%) at 15:30 IST, lifted by autos and private banks while IT fell on the US H-1B wage rule.",
+          "category": "markets",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+        },
+        {
+          "headline": "Wall Street: chips rebound, a losing week",
+          "summary": "Friday 11 Dec close, 16:00 ET: S&P 500 7,066.17 (+0.28%), Dow 48,993.88 (-0.31%), Nasdaq Composite 23,587.96 (+1.09%). Chips rallied about 4% while energy fell with US crude down about 6%. All three lost ground on the week after the Fed raised rates to 4.00-4.25%.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+        },
+        {
+          "headline": "The week ahead: three rate decisions",
+          "summary": "UK jobs data on Tuesday and November CPI on Wednesday (about 3.7% expected) set up Thursday's Bank of England decision, where a rise to 4.25% is the consensus but economists are split. The ECB is expected to hike on Thursday and the Bank of Japan on Friday.",
+          "category": "markets",
+          "sourceUrl": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-evening",
       "type": "briefing",
@@ -549,189 +718,6 @@
           "category": "markets",
           "badge": "developing",
           "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-morning",
-      "type": "briefing",
-      "edition": "morning",
-      "date": "2026-12-11",
-      "generatedAt": "2026-12-11T06:51:35Z",
-      "title": "Morning Briefing · 11 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/24wFnsAVwsFasPXeSCAsxE",
-      "headlines": [
-        "Wall Street has its worst day in nearly three weeks: the Dow lost 1,587 points (3.1%) and the S&P 500 2.9% on sticky inflation and rate-rise fears; Asia followed lower.",
-        "Gadi Eisenkot sworn in as Israel's prime minister after the Knesset backed his minority government 58 to 50, ending Benjamin Netanyahu's time in office.",
-        "US government funding runs out tonight; the Senate plans to vote on Friday on the House-passed stopgap to 19 March.",
-        "Javokhir Sindarov ends D Gukesh's reign as world chess champion, winning 7.5 to 5.5 after a draw in game 13 in Geneva.",
-        "Modi arrives in Canada for the first bilateral visit by an Indian PM since 2015, with a trade deal on the table with Mark Carney."
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 3
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 2
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 2
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 2
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 4
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Eisenkot takes office, Netanyahu goes into opposition",
-          "summary": "Israel's parliament approved Gadi Eisenkot's government 58 to 50 on Thursday night, and he was sworn in straight after. It is a minority coalition relying on outside support from the Arab-led Ra'am party, with Avigdor Lieberman at defence and Yair Lapid at foreign affairs.",
-          "whyItMatters": "It is the first change of Israeli leader since 2022. Eisenkot has promised an inquiry into the 7 October 2023 attacks within his first week, and his slim support makes the government fragile.",
-          "category": "world",
-          "badge": "breaking",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
-        },
-        {
-          "headline": "Shutdown deadline day in Washington",
-          "summary": "Funding for most of the US government lapses at the end of Friday. The House passed a stopgap on Wednesday by 344 to 74, and Senate Majority Leader John Thune says the Senate will vote on that bill on Friday after Democrats blocked a broader package.",
-          "whyItMatters": "A lapse would be the third shutdown this year. The deadline is midnight Eastern time, which is 05:00 GMT on Saturday.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
-        },
-        {
-          "headline": "Putin sets no end date for the war in Ukraine",
-          "summary": "At his year-end news conference, Vladimir Putin said Russia would take all of Donetsk region but gave no timeline for ending the war. He claimed the battlefield initiative and said Russia would strengthen its forces around Kaliningrad.",
-          "whyItMatters": "The remarks point to no early ceasefire and to rising tension with NATO in the Baltic.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
-        },
-        {
-          "headline": "3.85bn pound, ten-year deal to keep RAF Typhoons flying",
-          "summary": "The Ministry of Defence has signed a support contract with BAE Systems covering maintenance of the Typhoon fleet, including AI-assisted servicing, laser fault-finding and 3D-printed parts. It supports about 1,200 jobs at RAF Coningsby, RAF Lossiemouth, Warton and Samlesbury, plus 200 apprenticeships.",
-          "whyItMatters": "It locks in the backbone of the UK's fighter force for a decade. Defence Secretary Wes Streeting said the deal makes war less likely.",
-          "category": "uk",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk"
-        },
-        {
-          "headline": "Strikes line up for next Thursday",
-          "summary": "The RMT has called Tube strikes from noon on 17 December to noon on 18 December, and from noon on 19 to noon on 20 December, over a proposed four-day week for drivers. The PCS union plans a one-day strike by more than 100,000 civil servants, including HMRC and DWP staff, on 17 December.",
-          "whyItMatters": "Plan London journeys around those dates. The Overground, DLR, Elizabeth line and buses are expected to run.",
-          "category": "uk",
-          "badge": "update",
-          "sourceUrl": "https://www.timeout.com/london/news/december-2026-tube-strikes-how-to-travel-121026"
-        },
-        {
-          "headline": "Modi in Canada: trade deal in focus",
-          "summary": "The Prime Minister visits Toronto on 11 December, including a diaspora event at the Rogers Centre, and Ottawa on 12 December for talks with Mark Carney. Canada says the leaders aim to finalise a comprehensive economic partnership agreement and work towards 70 billion dollars in two-way trade by 2030; a deal announcement during the visit is reported by The Globe and Mail but not officially confirmed.",
-          "whyItMatters": "It completes a reset after the 2023 diplomatic rupture. Modi then goes to the G20 in Miami on 14 to 15 December.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
-        },
-        {
-          "headline": "Cyclone Kaani crosses the Maldives; fishing warnings for the south",
-          "summary": "The India Meteorological Department says the severe cyclonic storm, with winds of 110 to 120 km/h, was crossing the Maldives near Kadhdhoo this morning and should weaken from around noon. Fishers are told to stay off southern Kerala and Lakshadweep today, and off southern Tamil Nadu and the Gulf of Mannar until 14 December.",
-          "whyItMatters": "It is moving away from India's coast, but rough seas will hit fishing communities in the south through the weekend.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/india-news/cyclone-kaani-fishing-restrictions-in-southern-keralam-lakshadweep-coasts-126121100159_1.html"
-        },
-        {
-          "headline": "No new immigration rules overnight; HC 791 dates are the ones to note",
-          "summary": "Nothing new has been published since Thursday's Statement of Changes (HC 791). The Immigration Salary List closes on 31 December 2026, a shorter Temporary Shortage List of 28 occupations with no salary or fee discounts starts on 1 January 2027, and from 27 January 2027 Skilled Worker settlement takes ten years, with a five-year route kept for those earning at least 50,271 pounds and for degree-level public service roles.",
-          "whyItMatters": "For Indian Skilled Workers the five-year route now depends on salary or role, and the one-off five-year application must usually be made within 28 days of reaching five years. The wider earned-settlement framework is still a proposal, expected in 2027.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.lauradevine.com/news/home-office-publishes-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-to-begin-implementation-of-earned-settlement/"
-        },
-        {
-          "headline": "Sindarov is the 19th world chess champion",
-          "summary": "Javokhir Sindarov held D Gukesh to a draw in game 13 in Geneva on Thursday to win the match 7.5 to 5.5 with a game to spare. Gukesh had pulled one back in game 11 before losing game 12.",
-          "whyItMatters": "It ends Gukesh's two-year reign. He said the defeat hurts a lot.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
-        },
-        {
-          "headline": "Europa League: a bad night for the English clubs",
-          "summary": "Bournemouth lost 3-2 at home to Viktoria Plzen, ending their perfect record. Sunderland were beaten 3-0 by AC Milan, and Crystal Palace drew 2-2 away at Jagiellonia, with Jorgen Strand Larsen and Eddie Nketiah scoring.",
-          "whyItMatters": "Bournemouth must wait to secure a last-16 place, and Sunderland drop to 22nd in the league phase.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.vanguardngr.com/2026/12/bournemouth-made-to-wait-for-europa-league-last-16-place-milan-cruise/"
-        },
-        {
-          "headline": "Stray boat scrubs SpaceX spy-satellite launch",
-          "summary": "SpaceX stopped Thursday's Falcon 9 launch of NROL-53 for the National Reconnaissance Office in the last minute of the countdown because a boat entered the keep-out zone off Vandenberg. The retry is today, in a window opening at 14:00 GMT, with Saturday as backup.",
-          "whyItMatters": "The classified payload is headed for a rarely used retrograde orbit.",
-          "category": "space",
-          "badge": "update",
-          "sourceUrl": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
-        },
-        {
-          "headline": "ISRO's Gaganyaan test flight and PSLV return slip to early 2027",
-          "summary": "ISRO chairman V Narayanan said he cannot commit to launch dates for the uncrewed Gaganyaan-1 flight or the PSLV's return after two failures, and both are now aimed at January to March 2027. Gaganyaan-1 had been targeted for December.",
-          "whyItMatters": "The uncrewed test is a step before India's first crewed spaceflight, so the human mission timeline is likely to move too.",
-          "category": "space",
-          "badge": "update",
-          "sourceUrl": "https://www.indiandefensenews.in/2026/12/isro-racing-to-meet-tight-timelines-for.html"
-        },
-        {
-          "headline": "Wall Street: sell-off of nearly 3% across the board",
-          "summary": "At Thursday's close the S&P 500 was 7,046.57 (-2.9%), the Dow 49,148.59 (-3.1%) and the Nasdaq Composite 23,334.34 (-3.0%), with nearly 95% of S&P 500 stocks lower. Inflation held at 3.7% the day after the Fed's hike, with two more rises signalled for next year, and Nvidia fell 5.5% over chips that reached China after Jensen Huang's classified House Intelligence session; Broadcom rose 2% on strong results.",
-          "whyItMatters": "The S&P 500 is now about 10% below its record, close to a correction.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
-        },
-        {
-          "headline": "India: Sensex and Nifty recover most of a gap-down (live)",
-          "summary": "At 12:00 IST the Sensex was 83,752.44 (-0.10%) and the Nifty 50 25,690.45 (-0.11%), still trading, after opening sharply lower on the US rout. IT, metal and consumer durables shares were weakest, with Infosys, Titan and Hindalco the top Nifty losers, while pharma and healthcare rose.",
-          "whyItMatters": "Steady domestic buying is cushioning Indian shares against a global sell-off.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-        },
-        {
-          "headline": "FTSE 100 set to fall again at the open",
-          "summary": "London's index closed Thursday at 10,877.32 (-0.92%), with banks, energy and miners the weakest. Futures pointed to a fall of about 0.9% at Friday's open.",
-          "whyItMatters": "A second weak day would take the FTSE about 2% off Wednesday's record.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.marketscreener.com/news/uk-stocks-factors-to-watch-on-december-11-ce7850d8dc8bf220"
-        },
-        {
-          "headline": "Asia sinks; oil slips",
-          "summary": "On Friday Tokyo's Nikkei fell 3% to 58,020.32, South Korea's Kospi 4.3% and Taiwan's Taiex 5.1%, with chip stocks hit hardest. Brent crude fell 2.1% to 88.33 dollars a barrel.",
-          "whyItMatters": "The chip-heavy markets are bearing the brunt of worries about AI spending.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
         }
       ]
     }
