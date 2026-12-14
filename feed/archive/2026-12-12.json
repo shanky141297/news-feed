@@ -1,7 +1,168 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T06:51:58Z",
+  "lastUpdated": "2026-12-12T18:50:34Z",
   "entries": [
+    {
+      "id": "2026-12-12-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T18:50:34Z",
+      "title": "Evening Briefing · 12 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/MmpUVBpUAA28vpLpWrAVgr",
+      "headlines": [
+        "Trump signs the stopgap: no US shutdown, with most agencies funded to 19 March 2027",
+        "Modi and Carney meet in Ottawa tonight (about 20:00 GMT), with a trade-deal announcement expected",
+        "Record 3,404-person Ukraine-Russia prisoner swap pencilled in for 15-16 December; a 24-26 December truce is still under discussion",
+        "BBC funding row piles pressure on Burnham as Harman warns of a big problem; Nandy to set out plans next week",
+        "India hold on at 103/6 chasing 178 to draw the women's Test with South Africa"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 2
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 2
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Trump signs the funding bill, shutdown averted",
+          "summary": "Following the Senate's 82 to 14 vote on Friday night, Trump signed the stopgap on Saturday before heading to the Army-Navy game. It keeps most federal agencies running until 19 March 2027.",
+          "whyItMatters": "The immediate risk to US data releases and markets is gone, but the same budget fight returns in the new year.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://abc3340.com/news/nation-world/there-will-be-no-shutdown-trump-signs-funding-bill-to-avert-government-shutdown-politics-deadline-politicians-republicans-democrats-senate-house-president-donald-trump"
+        },
+        {
+          "headline": "Ukraine truces: prisoner swap pencilled in for 15-16 December",
+          "summary": "The Kremlin says the 3,404-person prisoner exchange (1,702 each) is tentatively set for 15-16 December; Zelensky calls it the largest of the war. The New Year and Orthodox Christmas pauses are agreed, but Moscow's account leaves out the 24-26 December dates that Washington says are still under consideration.",
+          "whyItMatters": "Earlier short truces largely broke down, so the swap is the nearest concrete test.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+        },
+        {
+          "headline": "BBC funding row grows before next week's decision",
+          "summary": "Culture Secretary Lisa Nandy is expected to announce the BBC's future funding next week. Reported options include extending the licence fee to streaming subscribers, which could cut it from 180 to about 150 pounds, or a household levy. Harriet Harman warned the row could become a really big problem for No 10, and some Labour MPs want a delay.",
+          "whyItMatters": "It is Burnham's first big communications test as PM, in a week that also brings his 10-year plan and a likely rate rise. None of the options is confirmed.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://londonlovesbusiness.com/really-big-problem-harman-warns-burnham-as-bbc-licence-fee-row-threatens-no-10/"
+        },
+        {
+          "headline": "Zarah Sultana leaves Your Party",
+          "summary": "The Coventry South MP, who co-founded Your Party with Jeremy Corbyn, quit on Friday, saying she faced smears and hostile briefings. The split follows a legal dispute over a company set up to hold members' fees; the party rejects her account.",
+          "whyItMatters": "Losing one of its two best-known MPs weakens the left-wing party's challenge to Labour.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.easterneye.biz/zarah-sultana-leaves-your-party-internal-disputes/"
+        },
+        {
+          "headline": "Modi-Carney talks in Ottawa; trade-deal signing expected",
+          "summary": "Modi meets Mark Carney in Ottawa at 3pm local time (20:00 GMT), with joint media remarks at 4:30pm (21:30 GMT) and a state dinner. AP reports the leaders were expected to announce the end of trade talks at a signing ceremony. India's High Commission said on Friday that separate agreements cover student and professional mobility, customs, trusted traders and food safety.",
+          "whyItMatters": "A deal would complete the reset after the 2023 rupture, with a goal of 70bn Canadian dollars in trade by 2030. Modi then goes to the G20 in Miami on 14-15 December.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.hjnews.com/news/national/carney-modi-eye-trade-deal-as-canada-shifts-from-trudeau-s-preachy-diplomacy-ex-aide/article_3b02ecc6-6ddc-533d-9eba-e49f99080440.html"
+        },
+        {
+          "headline": "Ganga treaty lapses with talks deadlocked",
+          "summary": "The 1996 India-Bangladesh agreement on sharing the river's dry-season flow at Farakka expired today with no replacement, The Hindu reports.",
+          "whyItMatters": "Without a treaty, water sharing in the lean months has no agreed formula, a live issue for relations with Dhaka.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes today",
+          "summary": "GOV.UK's Statements of Changes page was last updated on 10 December; HC 791 is still the latest, with nothing new on 11 or 12 December.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "HC 791: Skilled Worker dates and a carve-out for shortage-list roles",
+          "summary": "The Immigration Salary List closes and a revised Temporary Shortage List starts on 1 January 2027. From 27 January 2027 the standard Skilled Worker route to settlement rises from 5 to 10 years; five years remains possible for those meeting the salary or transitional rules, but only if they apply within 28 days of reaching five years (or before current leave expires, if granted before 27 January). People who joined the route in shortage-list jobs between 22 July 2025 and 31 December 2026 can keep extending and changing employer.",
+          "whyItMatters": "Many Indian nationals hold Skilled Worker visas, including in care and nursing support roles; check the explanatory memorandum for the exact scope.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "headline": "India and South Africa draw the women's Test",
+          "summary": "Set 178 in 28 overs, India slipped to 85/5 against Nonkululeko Mlaba before Harmanpreet Kaur and Sneh Rana saw out the overs at 103/6. Scores: South Africa 276 and 358/6 declared; India 457 and 103/6.",
+          "whyItMatters": "Harmanpreet's first Test century built India's lead, but South Africa's record opening stand saved the one-off Test.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105"
+        },
+        {
+          "headline": "Premier League: Brentford go fourth, City v Chelsea under way",
+          "summary": "Brentford won 2-0 at Fulham to climb to fourth, Newcastle won 3-0 at Ipswich, who drop into the bottom three, and Liverpool drew 0-0 with Leeds. Manchester City v Chelsea kicked off at 17:30 GMT and was still in progress at the time of writing.",
+          "whyItMatters": "Liverpool's slip and Brentford's rise tighten the race for the top four before Christmas.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-fulham-brentford-newcastle-ipswich/"
+        },
+        {
+          "headline": "Space Force mission set to fly from Vandenberg tonight",
+          "summary": "SpaceX's Falcon 9 is scheduled to launch USSF-321 for the US Space Force, with a four-hour window opening at 4:20pm Pacific time (00:20 GMT Sunday). The booster is on its 19th flight.",
+          "whyItMatters": "It follows Friday's NROL-53 flight in a busy December of US national-security launches.",
+          "category": "space",
+          "sourceUrl": "https://spacecalendar.com/"
+        },
+        {
+          "headline": "The week ahead in space: Geminids, ESA ministers, Ariane 6",
+          "summary": "The Geminid meteor shower peaks on the night of Sunday 13 to Monday 14 December. ESA ministers meet in Rome on 15 December, and an Ariane 6 is due to launch the Metop-SG B1 weather satellite on 17 December.",
+          "whyItMatters": "The Geminids are among the year's best showers, visible from the UK if skies stay clear.",
+          "category": "space",
+          "sourceUrl": "https://spacecalendar.com/"
+        },
+        {
+          "headline": "Friday closes: FTSE 100 slips, Sensex and Nifty recover",
+          "summary": "Friday 11 Dec closes (markets shut for the weekend): FTSE 100 10,790.92 (-0.79%, 16:30 GMT) as BP and banks fell; Sensex 84,605.19 (+0.91%) and Nifty 50 25,921.80 (+0.79%) at 15:30 IST, lifted by autos and private banks while IT fell on the US H-1B wage rule.",
+          "category": "markets",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+        },
+        {
+          "headline": "Wall Street Friday close: chips rebound, all three down on the week",
+          "summary": "Friday 11 Dec close, 16:00 ET: S&P 500 7,066.17 (+0.28%), Dow 48,993.88 (-0.31%), Nasdaq Composite 23,587.96 (+1.09%). Chips rose about 4%, led by Broadcom, while energy fell as US crude dropped about 6%. On the week the S&P lost 3.2%, the Dow 3.5% and the Nasdaq 2.5%.",
+          "whyItMatters": "With the shutdown off the table, focus turns to Thursday's Bank of England decision and next week's US data.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-morning",
       "type": "briefing",
