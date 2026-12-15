@@ -1,7 +1,182 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T06:52:56Z",
+  "lastUpdated": "2026-12-13T18:51:41Z",
   "entries": [
+    {
+      "id": "2026-12-13-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T18:51:41Z",
+      "title": "Evening Briefing · 13 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/GWL9a21QHSpQaLT8FsEUTN",
+      "headlines": [
+        "Serbia explosives factory blasts: death toll rises to 13, more than 1,700 hurt, town still evacuated",
+        "G20 leaders gather in Miami for Monday's summit; Modi, Burnham and Xi attend, Putin joins by video",
+        "Burnham says Thursday's ten-year plan is costed, with some pledges funded at the 2027 Spending Review",
+        "Sri Lanka chase 341 to beat India by six wickets in Visakhapatnam despite Kohli 136 and Rohit 116",
+        "Arsenal beat Bournemouth 4-1 to go six points clear; Aston Villa win 6-0 at Coventry"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 3
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 2
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Serbia blast toll rises to 13 as explosions linger",
+          "summary": "Rescuers recovered two more bodies on Sunday after Saturday's chain of explosions at the Prva Iskra explosives factory in Baric, south-west of Belgrade. More than 1,700 people were injured and about 6,000 residents remain evacuated. Search teams will not enter the site until 48 hours after the last blast, and national mourning began today.",
+          "whyItMatters": "The cause is still unknown and officials have said sabotage is among the possibilities being investigated. The toll may rise once the site can be searched.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.yahoo.com/news/world/articles/serbia-factory-explosion-death-toll-165445863.html"
+        },
+        {
+          "headline": "G20 summit opens at Trump's Doral resort on Monday",
+          "summary": "Leaders are arriving in Miami for talks on 14 and 15 December, with a dinner at Mar-a-Lago on Monday night. Xi, Modi, Macron, Merz and Burnham are expected; the Kremlin says Putin will take part by video and Lavrov will attend in person. Zelensky was not invited and South Africa has been excluded.",
+          "whyItMatters": "The agenda is slimmed down to growth, energy and AI, with Ukraine, Iran and tariffs hanging over it. Britain takes over the G20 presidency for 2027.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aol.co.uk/articles/world-leaders-arrive-miami-g20-214848000.html"
+        },
+        {
+          "headline": "Zelensky warns allies against welcoming Russia back",
+          "summary": "Zelensky urged partners not to restore Russia's standing while its strikes cause winter blackouts in Ukraine, and repeated his request for air-defence missiles. Trump said Zelensky must make a deal. The exchange of 1,702 prisoners from each side is due on 15 and 16 December, and holiday truces are set for 31 December to 2 January and 6 to 8 January.",
+          "whyItMatters": "The swap and truces are the first concrete steps in weeks, but the two leaders' public positions are still far apart.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.news4jax.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+        },
+        {
+          "headline": "Burnham insists his ten-year plan is fully costed",
+          "summary": "In an ITV News interview, the Prime Minister said every line of the plan due on Thursday 17 December is costed, with some pledges such as youth clubs, libraries and green space funded at the 2027 Spending Review. He also promised the biggest council-house building drive since the post-war years and said every minister will be asked to find cost-of-living savings.",
+          "whyItMatters": "The Conservatives call the plan vague, so Thursday's funding detail will be the test. Burnham then flies to the G20 to take on the 2027 presidency.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.itv.com/news/2026-12-13/every-line-of-my-10-year-plan-to-fix-britain-will-be-fully-funded-says-burnham"
+        },
+        {
+          "headline": "Modi lands in Miami; Trump says they will meet",
+          "summary": "Modi arrives in Miami for the G20 after concluding trade talks in Canada. Trump said he will hold a bilateral meeting with Modi on the sidelines and that the trade deal is going fine. India has not formally confirmed the meeting, and Rubio said no deal announcement is scheduled at the summit.",
+          "whyItMatters": "The interim trade framework agreed in February stalled after the US Supreme Court struck down the reciprocal tariffs. A meeting could show whether it is close to done.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.deccanherald.com/world/us/will-meet-pm-modi-in-miami-trump-4252207"
+        },
+        {
+          "headline": "Sri Lanka's president to be Republic Day chief guest",
+          "summary": "PTI reports that Sri Lankan President Anura Kumara Dissanayake will be chief guest at India's 78th Republic Day parade on 26 January 2027.",
+          "whyItMatters": "The invitation is one of India's most symbolic diplomatic gestures and points to closer ties with Colombo.",
+          "category": "india",
+          "sourceUrl": "https://theprint.in/world/foreign-news-schedule-for-dec-13-sunday/3125177/"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes since HC 791",
+          "summary": "GOV.UK's Statements of Changes page was last updated on 10 December and HC 791 is still the latest; the Home Office has published no visa, settlement, citizenship or fee news since. Confirmed dates are unchanged: the Immigration Salary List closes on 31 December, a Temporary Shortage List starts on 1 January 2027, and the move from 5 to 10 years to settlement for most Skilled Workers starts on 27 January 2027.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Sri Lanka beat India by six wickets in the 1st ODI",
+          "summary": "India made 340 all out after Virat Kohli (136) and Rohit Sharma (116) added 230 for the second wicket. Sri Lanka reached 345/4 with 47 balls to spare, with Kusal Mendis making 123 and Rathnayake 119, their highest successful ODI chase against India.",
+          "whyItMatters": "Sri Lanka lead the three-match series 1-0. The second ODI is in Bengaluru on 16 December and the third in Ahmedabad on 19 December.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
+        },
+        {
+          "headline": "Arsenal 4-1 Bournemouth: six clear at the top",
+          "summary": "Kai Havertz's ninth-minute penalty was cancelled out by a James Hill header, but two from Martin Odegaard (one a penalty) and one from Bruno Guimaraes settled it. It was Arsenal's first win in any competition since 7 November.",
+          "whyItMatters": "Arsenal are six points ahead of Manchester City and are guaranteed to be top on Christmas Day.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ksat.com/sports/2026/12/13/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points/"
+        },
+        {
+          "headline": "Villa hit Coventry for six; Brighton go third",
+          "summary": "Aston Villa won 6-0 at Coventry with a Nicolas Jackson hat-trick, extending their unbeaten league run to 11. Brighton beat Everton 2-1 and Sunderland drew 2-2 with Nottingham Forest. Crystal Palace v Manchester United kicks off at 19:00 GMT.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.co.uk/football/report/_/gameId/401879208"
+        },
+        {
+          "headline": "Carey and Cummins block out a draw in Perth",
+          "summary": "Alex Carey (60 not out off 202 balls) and Pat Cummins (16 not out off 151) batted through the last session to save the first Test against New Zealand. Will O'Rourke took 5/44 for New Zealand.",
+          "whyItMatters": "The series is level at 0-0 with the second Test at Adelaide Oval from 17 December.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002"
+        },
+        {
+          "headline": "Geminid meteor shower peaks tonight",
+          "summary": "The Geminids are at their best on the night of 13 to 14 December, with the thin crescent Moon setting early. No equipment is needed: find a dark spot away from city lights.",
+          "category": "space",
+          "sourceUrl": "https://www.euronews.com/2026/12/13/geminid-meteor-shower-to-light-up-europes-december-2026-skies-with-easy-evening-views"
+        },
+        {
+          "headline": "Space Force mission still listed for tonight",
+          "summary": "SpaceX's Falcon 9 with the classified USSF-321 mission is listed for a window from 00:11 to 04:11 GMT on Monday from Vandenberg, California.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://www.spacex.com/launches/ussf321"
+        },
+        {
+          "headline": "ISRO aims to fly PSLV again in January",
+          "summary": "Business Today, citing Bloomberg, reports that ISRO is aiming to fly the PSLV in January 2027 after failures in May 2025 and January 2026, with the date not yet set. A third-stage ground test has been completed.",
+          "whyItMatters": "A successful flight would restore India's workhorse rocket, which also has five industry-built vehicles waiting to fly.",
+          "category": "space",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
+        },
+        {
+          "headline": "Friday closes: London down, Mumbai up",
+          "summary": "Friday 11 December closes, markets shut for the weekend: FTSE 100 10,790.92 (-0.79%, 16:30 GMT) as oil fell, banks and insurers dropped and UK GDP was flat. Sensex 84,605.19 (+0.91%) and Nifty 50 25,921.80 (+0.79%) at 15:30 IST, led by autos and private banks.",
+          "whyItMatters": "UK stocks face a big week of data before Thursday's Bank of England decision.",
+          "category": "markets",
+          "sourceUrl": "https://www.lse.co.uk/news/ftse-100-snaps-two-week-rally-as-energy-bank-stocks-fall-rdegt2z3ovat4ec.html"
+        },
+        {
+          "headline": "Wall Street ends a losing week mixed",
+          "summary": "Friday 11 December close, 16:00 ET: S&P 500 7,066.17 (+0.28%), Dow 48,993.88 (-0.31%), Nasdaq Composite 23,587.96 (+1.09%) as chipmakers rebounded. For the week the S&P lost 3.2%, the Dow 3.5% and the Nasdaq 2.5%. No live US trading today; futures reopen at 23:00 GMT.",
+          "whyItMatters": "The Fed's rate rise and worries about AI spending weighed on the week.",
+          "category": "markets",
+          "sourceUrl": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-morning",
       "type": "briefing",

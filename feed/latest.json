@@ -1,7 +1,200 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T07:05:30Z",
+  "lastUpdated": "2026-12-15T18:53:18Z",
   "entries": [
+    {
+      "id": "2026-12-15-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-15T18:53:18Z",
+      "title": "Evening Briefing · 15 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/BToqpdHsKs4E9uojB8MNEb",
+      "headlines": [
+        "Russia and Ukraine each free 500 prisoners as their biggest swap begins",
+        "FCA scraps the £9.1bn car finance compensation scheme",
+        "FTSE 100 falls 1.42% as banks slide; Wall Street is lower too",
+        "Four bodies located in the West Bengal coal mine",
+        "Iran says its forces are ordered to hit US warships near its vessels"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 3
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Russia and Ukraine each free 500 prisoners",
+          "summary": "The first stage of the exchange took place today at the Novaya Guta crossing in Belarus, with 500 people freed on each side. A second stage is planned for Wednesday. Trump has put the full total at 3,404, or 1,702 from each side, though neither country has confirmed the exact terms.",
+          "whyItMatters": "This morning the swap was only expected. If it is completed, it would be the largest of the war, days before the planned 24 to 26 December ceasefire.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap"
+        },
+        {
+          "headline": "Iran says its forces are ordered to strike US warships; Qatari tanker hit",
+          "summary": "Iran's security chief Mohsen Rezaei told state TV on Monday that an order to break the US naval blockade had been given, and that US ships coming too close to Iranian vessels would be struck. Separately, Qatar's Nakilat said on Tuesday that one of its gas tankers was hit by an unidentified object in the Strait of Hormuz on Monday, injuring crew. It is not known who or what hit it.",
+          "whyItMatters": "The tanker hit is confirmed by its owner, unlike Iran's wider claims about mines, which the US rejects. No attack on a US warship had been reported in the coverage checked.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.siasat.com/qatari-tanker-hit-in-hormuz-iran-to-break-us-naval-blockade-3601672/"
+        },
+        {
+          "headline": "G20 reaches its last day with a transport corridor declaration",
+          "summary": "The leaders of the US, Turkey, Azerbaijan, Armenia, Kazakhstan and Uzbekistan signed a declaration in Miami today backing the Trump Route, a planned link between Asia and Europe through the South Caucasus. Trump's closing news conference was scheduled for 21:00 GMT and his dinner with Xi Jinping for 22:30 GMT.",
+          "whyItMatters": "Britain takes over the G20 presidency as the summit closes. No joint statement from all G20 leaders had been found when this briefing was written.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://en.apa.az/official-news/the-trump-route-for-international-peace-and-prosperity-accords-declaration-signed-in-miami-updated-2-video-542435"
+        },
+        {
+          "headline": "China earthquake: search largely complete, at least 62 dead",
+          "summary": "Rescuers have largely finished searching after Monday's earthquake in Huining county, Gansu province. At least 62 people died and more than 120 were injured.",
+          "whyItMatters": "The toll is one higher than in last night's briefing. Attention now turns to survivors in freezing weather.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.ctvnews.ca/climate-and-environment/article/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures/"
+        },
+        {
+          "headline": "FCA scraps the £9.1bn car finance compensation scheme",
+          "summary": "The Financial Conduct Authority will no longer defend the scheme in court after finding more errors in its data. It would have covered about 12.1 million agreements, with an average payout of £830. Lenders return to the usual complaints process: eight weeks to respond, then the Financial Ombudsman Service.",
+          "whyItMatters": "Payouts are no longer automatic under one scheme, but the FCA still expects lenders to pay at least what it would have offered. It plans deals with individual lenders and an update by the end of January.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.cityam.com/no-longer-in-the-public-interest-fca-axes-motor-finance-compensation-scheme-after-admitting-more-errors/"
+        },
+        {
+          "headline": "No 10 opens a leak inquiry over the ambassador's Trump memo",
+          "summary": "Downing Street is investigating how a memo by Sir Christian Turner, the UK ambassador in Washington, became public. It said Trump's friendship with Putin was holding back progress on ending the Ukraine war. The Prime Minister's spokesman said Sir Christian still has Burnham's confidence.",
+          "whyItMatters": "The leak landed while Burnham was with Trump at the G20. Trump still called the Prime Minister a friend.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.lbc.co.uk/article/downing-street-investigates-leak-of-ambassadors-memo-about-trump-and-putin-5HjdpXB_2/"
+        },
+        {
+          "headline": "Bengal mine: four bodies located beyond Level 28",
+          "summary": "West Bengal's chief minister Suvendu Adhikari said on Tuesday evening that rescuers had located four bodies in the Chinakuri colliery. Work stopped for two to four hours after five rescuers lost consciousness, then resumed. An Army team was due tonight and Australian mine-rescue experts on Wednesday morning.",
+          "whyItMatters": "Earlier official counts had two dead and between 51 and 57 trapped, and it is not yet clear how the four fit those figures. The blast happened near Level 32, which had not been reached.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.thestatesman.com/cities/kolkata/four-bodies-found-beyond-level-28-in-chinakuri-mine-confirms-suvendu-1503674880.html"
+        },
+        {
+          "headline": "US sets out what India is offering in the trade deal",
+          "summary": "The US trade office says India will cut or remove tariffs on all US industrial goods and many farm products, and buy $500bn of US goods over five years. Commerce minister Piyush Goyal says the $500bn is not legally binding and that rice, wheat, corn, soybean, poultry and GM crops stay shut out. The Congress party attacked the commitment.",
+          "whyItMatters": "The deal is still not in force: both sides must finish their own procedures before the final agreement is signed.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.deccanherald.com/business/trade-deal-india-to-cut-tariffs-on-all-us-industrial-goods-and-farm-products-4255360"
+        },
+        {
+          "headline": "Supreme Court to hear challenge to an 850-seat Lok Sabha on 6 January",
+          "summary": "The court agreed today to hear a petition against the constitutional amendment and the Delimitation Act that would raise the Lok Sabha to as many as 850 seats and redraw constituencies. The petitioner also says the one-third quota for women should not depend on adding seats.",
+          "whyItMatters": "The outcome could affect how many MPs each state sends to Parliament. One judge stressed that the court's power of review here is very limited.",
+          "category": "india",
+          "sourceUrl": "https://www.deccanherald.com/india/supreme-court-to-hear-plea-against-850-lok-sabha-seats-delimitation-on-january-6-4254713"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes today",
+          "summary": "GOV.UK's list of rule changes, checked as of this morning, still shows HC 791 of 10 December as the latest. Confirmed and unchanged: from 27 January 2027 the standard Skilled Worker wait for settlement goes from 5 to 10 years.",
+          "whyItMatters": "If you qualify for the five-year route through pay of at least £50,271, the Home Office memorandum says it is a one-off chance, normally to be used within 28 days of completing five years.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Carabao Cup: Manchester City v Bradford City kicks off at 20:00",
+          "summary": "Tonight's quarter-final had not started when this briefing was written, so there is no score here. On Wednesday Crystal Palace play Sunderland at 19:30 and Liverpool play Bournemouth at 20:00, and Fleetwood Town host Everton on Thursday.",
+          "category": "sport",
+          "sourceUrl": "https://www.live-footballontv.com/carabao-cup-on-tv.html"
+        },
+        {
+          "headline": "South Africa's coach calls England his side's toughest challenge yet",
+          "summary": "Shukri Conrad said today that England could be the hardest test so far for his world champions. The first Test starts at 08:00 GMT on Thursday at the Wanderers in Johannesburg, with Joe Root captaining England under new coach Stephen Fleming.",
+          "whyItMatters": "South Africa are ranked number one but have not won a home Test series against England since 1999/2000.",
+          "category": "sport",
+          "sourceUrl": "https://www.thedailystar.net/sports/cricket/news/england-better-australia-says-south-africa-coach-conrad-4361711"
+        },
+        {
+          "headline": "Europe votes €260m towards its own crewed spacecraft",
+          "summary": "ESA member states meeting in Rome today unanimously moved €260m within existing budgets. Of that, €100m goes to early work on a European crew vehicle launched by Ariane 6, €100m to robotic Moon missions and €60m to work linked to NASA's Artemis programme.",
+          "whyItMatters": "Europe currently relies on others to fly its astronauts. This is early work only: the full programme could cost about €10bn and has not been approved, with bigger funding decisions due in November 2028.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html"
+        },
+        {
+          "headline": "Rocket Lab launches an unannounced satellite",
+          "summary": "An Electron rocket put one Earth-imaging satellite into a 470 km orbit on Monday for a customer it would not name. The company confirmed the flight only once the satellite was in orbit. It was Electron's 23rd launch of 2026.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://starlust.org/rocket-lab-pulls-off-surprise-launch-of-earth-imaging-satellite-on-its-23rd-electron-mission-of-2026"
+        },
+        {
+          "headline": "ISRO: no new launch date found today",
+          "summary": "No new ISRO mission announcement turned up today. A launch tracker last updated in early December puts the uncrewed Gaganyaan test flight no earlier than February 2027.",
+          "category": "space",
+          "badge": "status",
+          "sourceUrl": "https://spacecraftindia.com/isro-launch-schedule-2026/"
+        },
+        {
+          "headline": "FTSE 100 drops 1.42% as banks and oil shares fall",
+          "summary": "Tuesday close, 16:30 GMT: FTSE 100 10,604.86, down 152.85 points (-1.42%). Banks fell after the FCA dropped its car finance scheme, with Barclays down 3.7% and Standard Chartered 3.2%. Oil companies fell with the crude price, and weak UK jobs data hurt the pound.",
+          "whyItMatters": "It is the fourth fall in a row since a record close last Wednesday, two days before the Bank of England's rate decision.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-1-42-prozent-lower-as-banks-and-oil-weigh/70675694"
+        },
+        {
+          "headline": "Sensex and Nifty slip as banks outweigh the US trade news",
+          "summary": "Tuesday close, 15:30 IST (10:00 GMT): Sensex 84,459.91 (-0.17%) and Nifty 50 25,900.60 (-0.12%). Private banks, Infosys and Power Grid fell, while car makers, Sun Pharma and Larsen & Toubro rose.",
+          "whyItMatters": "Both opened higher on the US trade statement but could not hold the gains, with inflation above the RBI's limit.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
+        },
+        {
+          "headline": "Wall Street loses early gains after hot inflation data (LIVE)",
+          "summary": "Still trading, as of about 13:15 ET (18:15 GMT): S&P 500 6,943.82 (-0.58%), Dow 47,922.73 (-1.19%), Nasdaq Composite 23,305.38 (-0.01%). Wholesale prices fell 0.1% in November, but the core measure rose 0.4%, twice what was forecast. Nvidia hit a 2026 low, while Oracle rose about 11% on strong results and steadied the Nasdaq.",
+          "whyItMatters": "Traders now see a US rate rise in January as more likely.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-morning",
       "type": "briefing",
@@ -605,181 +798,6 @@
           "whyItMatters": "The Bank of England and ECB decide on Thursday and the Bank of Japan on Friday, with UK jobs and inflation data on Tuesday and Wednesday.",
           "category": "markets",
           "sourceUrl": "https://www.lse.co.uk/news/ftse-100-snaps-two-week-rally-as-energy-bank-stocks-fall-rdegt2z3ovat4ec.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-13",
-      "generatedAt": "2026-12-13T18:51:41Z",
-      "title": "Evening Briefing · 13 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/GWL9a21QHSpQaLT8FsEUTN",
-      "headlines": [
-        "Serbia explosives factory blasts: death toll rises to 13, more than 1,700 hurt, town still evacuated",
-        "G20 leaders gather in Miami for Monday's summit; Modi, Burnham and Xi attend, Putin joins by video",
-        "Burnham says Thursday's ten-year plan is costed, with some pledges funded at the 2027 Spending Review",
-        "Sri Lanka chase 341 to beat India by six wickets in Visakhapatnam despite Kohli 136 and Rohit 116",
-        "Arsenal beat Bournemouth 4-1 to go six points clear; Aston Villa win 6-0 at Coventry"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 3
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 1
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 2
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 4
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 3
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 2
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Serbia blast toll rises to 13 as explosions linger",
-          "summary": "Rescuers recovered two more bodies on Sunday after Saturday's chain of explosions at the Prva Iskra explosives factory in Baric, south-west of Belgrade. More than 1,700 people were injured and about 6,000 residents remain evacuated. Search teams will not enter the site until 48 hours after the last blast, and national mourning began today.",
-          "whyItMatters": "The cause is still unknown and officials have said sabotage is among the possibilities being investigated. The toll may rise once the site can be searched.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.yahoo.com/news/world/articles/serbia-factory-explosion-death-toll-165445863.html"
-        },
-        {
-          "headline": "G20 summit opens at Trump's Doral resort on Monday",
-          "summary": "Leaders are arriving in Miami for talks on 14 and 15 December, with a dinner at Mar-a-Lago on Monday night. Xi, Modi, Macron, Merz and Burnham are expected; the Kremlin says Putin will take part by video and Lavrov will attend in person. Zelensky was not invited and South Africa has been excluded.",
-          "whyItMatters": "The agenda is slimmed down to growth, energy and AI, with Ukraine, Iran and tariffs hanging over it. Britain takes over the G20 presidency for 2027.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.aol.co.uk/articles/world-leaders-arrive-miami-g20-214848000.html"
-        },
-        {
-          "headline": "Zelensky warns allies against welcoming Russia back",
-          "summary": "Zelensky urged partners not to restore Russia's standing while its strikes cause winter blackouts in Ukraine, and repeated his request for air-defence missiles. Trump said Zelensky must make a deal. The exchange of 1,702 prisoners from each side is due on 15 and 16 December, and holiday truces are set for 31 December to 2 January and 6 to 8 January.",
-          "whyItMatters": "The swap and truces are the first concrete steps in weeks, but the two leaders' public positions are still far apart.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.news4jax.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
-        },
-        {
-          "headline": "Burnham insists his ten-year plan is fully costed",
-          "summary": "In an ITV News interview, the Prime Minister said every line of the plan due on Thursday 17 December is costed, with some pledges such as youth clubs, libraries and green space funded at the 2027 Spending Review. He also promised the biggest council-house building drive since the post-war years and said every minister will be asked to find cost-of-living savings.",
-          "whyItMatters": "The Conservatives call the plan vague, so Thursday's funding detail will be the test. Burnham then flies to the G20 to take on the 2027 presidency.",
-          "category": "uk",
-          "badge": "update",
-          "sourceUrl": "https://www.itv.com/news/2026-12-13/every-line-of-my-10-year-plan-to-fix-britain-will-be-fully-funded-says-burnham"
-        },
-        {
-          "headline": "Modi lands in Miami; Trump says they will meet",
-          "summary": "Modi arrives in Miami for the G20 after concluding trade talks in Canada. Trump said he will hold a bilateral meeting with Modi on the sidelines and that the trade deal is going fine. India has not formally confirmed the meeting, and Rubio said no deal announcement is scheduled at the summit.",
-          "whyItMatters": "The interim trade framework agreed in February stalled after the US Supreme Court struck down the reciprocal tariffs. A meeting could show whether it is close to done.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.deccanherald.com/world/us/will-meet-pm-modi-in-miami-trump-4252207"
-        },
-        {
-          "headline": "Sri Lanka's president to be Republic Day chief guest",
-          "summary": "PTI reports that Sri Lankan President Anura Kumara Dissanayake will be chief guest at India's 78th Republic Day parade on 26 January 2027.",
-          "whyItMatters": "The invitation is one of India's most symbolic diplomatic gestures and points to closer ties with Colombo.",
-          "category": "india",
-          "sourceUrl": "https://theprint.in/world/foreign-news-schedule-for-dec-13-sunday/3125177/"
-        },
-        {
-          "headline": "No new UK immigration rule or fee changes since HC 791",
-          "summary": "GOV.UK's Statements of Changes page was last updated on 10 December and HC 791 is still the latest; the Home Office has published no visa, settlement, citizenship or fee news since. Confirmed dates are unchanged: the Immigration Salary List closes on 31 December, a Temporary Shortage List starts on 1 January 2027, and the move from 5 to 10 years to settlement for most Skilled Workers starts on 27 January 2027.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-        },
-        {
-          "headline": "Sri Lanka beat India by six wickets in the 1st ODI",
-          "summary": "India made 340 all out after Virat Kohli (136) and Rohit Sharma (116) added 230 for the second wicket. Sri Lanka reached 345/4 with 47 balls to spare, with Kusal Mendis making 123 and Rathnayake 119, their highest successful ODI chase against India.",
-          "whyItMatters": "Sri Lanka lead the three-match series 1-0. The second ODI is in Bengaluru on 16 December and the third in Ahmedabad on 19 December.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
-        },
-        {
-          "headline": "Arsenal 4-1 Bournemouth: six clear at the top",
-          "summary": "Kai Havertz's ninth-minute penalty was cancelled out by a James Hill header, but two from Martin Odegaard (one a penalty) and one from Bruno Guimaraes settled it. It was Arsenal's first win in any competition since 7 November.",
-          "whyItMatters": "Arsenal are six points ahead of Manchester City and are guaranteed to be top on Christmas Day.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.ksat.com/sports/2026/12/13/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points/"
-        },
-        {
-          "headline": "Villa hit Coventry for six; Brighton go third",
-          "summary": "Aston Villa won 6-0 at Coventry with a Nicolas Jackson hat-trick, extending their unbeaten league run to 11. Brighton beat Everton 2-1 and Sunderland drew 2-2 with Nottingham Forest. Crystal Palace v Manchester United kicks off at 19:00 GMT.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.espn.co.uk/football/report/_/gameId/401879208"
-        },
-        {
-          "headline": "Carey and Cummins block out a draw in Perth",
-          "summary": "Alex Carey (60 not out off 202 balls) and Pat Cummins (16 not out off 151) batted through the last session to save the first Test against New Zealand. Will O'Rourke took 5/44 for New Zealand.",
-          "whyItMatters": "The series is level at 0-0 with the second Test at Adelaide Oval from 17 December.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002"
-        },
-        {
-          "headline": "Geminid meteor shower peaks tonight",
-          "summary": "The Geminids are at their best on the night of 13 to 14 December, with the thin crescent Moon setting early. No equipment is needed: find a dark spot away from city lights.",
-          "category": "space",
-          "sourceUrl": "https://www.euronews.com/2026/12/13/geminid-meteor-shower-to-light-up-europes-december-2026-skies-with-easy-evening-views"
-        },
-        {
-          "headline": "Space Force mission still listed for tonight",
-          "summary": "SpaceX's Falcon 9 with the classified USSF-321 mission is listed for a window from 00:11 to 04:11 GMT on Monday from Vandenberg, California.",
-          "category": "space",
-          "badge": "status",
-          "sourceUrl": "https://www.spacex.com/launches/ussf321"
-        },
-        {
-          "headline": "ISRO aims to fly PSLV again in January",
-          "summary": "Business Today, citing Bloomberg, reports that ISRO is aiming to fly the PSLV in January 2027 after failures in May 2025 and January 2026, with the date not yet set. A third-stage ground test has been completed.",
-          "whyItMatters": "A successful flight would restore India's workhorse rocket, which also has five industry-built vehicles waiting to fly.",
-          "category": "space",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
-        },
-        {
-          "headline": "Friday closes: London down, Mumbai up",
-          "summary": "Friday 11 December closes, markets shut for the weekend: FTSE 100 10,790.92 (-0.79%, 16:30 GMT) as oil fell, banks and insurers dropped and UK GDP was flat. Sensex 84,605.19 (+0.91%) and Nifty 50 25,921.80 (+0.79%) at 15:30 IST, led by autos and private banks.",
-          "whyItMatters": "UK stocks face a big week of data before Thursday's Bank of England decision.",
-          "category": "markets",
-          "sourceUrl": "https://www.lse.co.uk/news/ftse-100-snaps-two-week-rally-as-energy-bank-stocks-fall-rdegt2z3ovat4ec.html"
-        },
-        {
-          "headline": "Wall Street ends a losing week mixed",
-          "summary": "Friday 11 December close, 16:00 ET: S&P 500 7,066.17 (+0.28%), Dow 48,993.88 (-0.31%), Nasdaq Composite 23,587.96 (+1.09%) as chipmakers rebounded. For the week the S&P lost 3.2%, the Dow 3.5% and the Nasdaq 2.5%. No live US trading today; futures reopen at 23:00 GMT.",
-          "whyItMatters": "The Fed's rate rise and worries about AI spending weighed on the week.",
-          "category": "markets",
-          "sourceUrl": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
         }
       ]
     }
