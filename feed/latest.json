@@ -1,7 +1,194 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T18:53:18Z",
+  "lastUpdated": "2026-12-16T07:03:27Z",
   "entries": [
+    {
+      "id": "2026-12-16-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-16T07:03:27Z",
+      "title": "Morning Briefing · 16 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/X6WQaSbHXvpyP8hXugsH9n",
+      "headlines": [
+        "Every UK household would pay £150 a year for the BBC under a plan due today",
+        "UK inflation holds at 3.6% in November",
+        "Bengal mine death toll rises to 18, with about 40 still trapped",
+        "China says Trump told Xi the US is willing to export more chips",
+        "US shares fall again and the Dow is now down for 2026"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "China says Trump is willing to export more chips",
+          "summary": "Trump hosted Xi Jinping for dinner at his Doral resort in Miami on Tuesday evening, after the G20 ended. China's state news agency Xinhua says Trump told Xi the US is willing to export more chips to China. It named no products, and the White House had not published its own account by about 04:30 GMT.",
+          "whyItMatters": "A looser US export policy would affect chipmakers such as Nvidia and the race to build AI. Until Washington confirms it, this is one side's version.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.ajupress.com/view/20261216132504025"
+        },
+        {
+          "headline": "More tankers attacked as Iran says it is moving to break the US blockade",
+          "summary": "Gulf News, citing the UK's maritime security agency, reports that two tankers were hit in the Strait of Hormuz, including a Qatar-linked gas carrier, and that a drone damaged another near Basra in Iraq. No one has been confirmed as responsible. Iranian security chief Mohsen Rezaei says steps to break the blockade are under way on a set timeline.",
+          "whyItMatters": "The attacks put crews and energy supplies at risk. Reports disagree on whether the gas carrier's crew was hurt: we said last night that there were injuries, but AP reports the crew was accounted for.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+        },
+        {
+          "headline": "Second stage of the Russia-Ukraine prisoner swap is due today",
+          "summary": "Zelensky says he expects the next stage today, after 500 people were freed on each side on Tuesday. AP reports that more exchanges are expected in the coming days. Trump has put the total at 3,404, half from each side.",
+          "whyItMatters": "It would be the largest exchange of the war. Moscow has also announced three 48-hour ceasefires over Christmas and New Year, which Zelensky says Kyiv supports.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837"
+        },
+        {
+          "headline": "Government to propose a £150 BBC fee for every household",
+          "summary": "Andy Burnham says ministers will set out their preferred way to fund the BBC today, and Culture Secretary Lisa Nandy is expected to announce it in Parliament this afternoon. A universal fee of £150 a year would replace the £180 TV licence from 2028. People who may struggle to pay are promised help, but there are no details yet.",
+          "whyItMatters": "Homes that do not watch the BBC would have to pay too. It needs Parliament's approval; Kemi Badenoch calls it a TV poll tax and Nigel Farage says Reform will fight it.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://www.yahoo.com/news/politics/articles/government-propose-mandatory-150-fee-060027404.html"
+        },
+        {
+          "headline": "UK inflation stays at 3.6%",
+          "summary": "Consumer prices rose 3.6% in the year to November, the same rate as in October. Trading Economics lists the forecast as 3.7%. The details behind the figure were still coming out when this briefing was written.",
+          "whyItMatters": "Inflation is still well above the 2% target. The Bank of England decides on rates tomorrow, and before today's figure markets saw about a 75% chance of a rise from 4% to 4.25%.",
+          "category": "uk",
+          "badge": "breaking",
+          "sourceUrl": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
+        },
+        {
+          "headline": "Bengal mine: 18 dead and about 40 still trapped",
+          "summary": "Operator Eastern Coalfields says the toll at the Chinakuri colliery near Asansol has reached 18, after ten more bodies were found on Wednesday morning. Eight of the 18 have been brought out. The Army joined the rescue from midnight, and an Australian specialist team was expected today.",
+          "whyItMatters": "Those missing have been underground since Sunday evening, with gas and debris blocking the way. A union leader accuses the private operator of putting output before safety; no official finding has been reported.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://assamtribune.com/national/bengal-mine-blast-toll-mounts-to-18-nearly-40-trapped-as-rescue-continues-1623982"
+        },
+        {
+          "headline": "India's private sector grows at its fastest pace in seven months",
+          "summary": "HSBC's early survey for December puts its index of manufacturing and services at 58.2, up from 56.6 in November. Any reading above 50 means growth.",
+          "whyItMatters": "It suggests demand is strong, but inflation is also above the Reserve Bank of India's 6% limit. The figure is a first estimate.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes found",
+          "summary": "GOV.UK's list of rule changes still shows HC 791 of 10 December as the latest, in a copy of the page saved on Tuesday morning. Nothing newer turned up in this morning's searches. Confirmed and unchanged: the standard Skilled Worker wait for settlement goes from 5 to 10 years on 27 January 2027.",
+          "whyItMatters": "Law firm Lewis Silkin says settlement applications made before 27 January are decided under the current rules. It adds that adults applying from 26 March 2027 will need English at level B2, up from B1.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Manchester City 5-0 Bradford City",
+          "summary": "City reached the Carabao Cup semi-finals on Tuesday night. Nico O'Reilly, Rico Lewis, Rayan Ait-Nouri and Rayan Cherki scored, and the fifth was a Macaulay Gillesphey own goal. Bradford played most of the match with ten men after Matthew Pennington's early red card.",
+          "whyItMatters": "Two more quarter-finals are tonight: Crystal Palace v Sunderland at 19:30 and Liverpool v Bournemouth at 20:00.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215900641.html"
+        },
+        {
+          "headline": "India need a win in Bengaluru today to keep the series alive",
+          "summary": "The second ODI against Sri Lanka starts at 14:00 IST (08:30 GMT), with the toss at 08:00 GMT. Sri Lanka lead 1-0 after chasing India's 340 with 47 balls to spare. Teams had not been named when this was written.",
+          "whyItMatters": "A defeat would cost India the three-match series. The last game is in Ahmedabad on Saturday.",
+          "category": "sport",
+          "sourceUrl": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-2nd-odi-052942662.html"
+        },
+        {
+          "headline": "England's Test series in South Africa starts tomorrow",
+          "summary": "The first Test begins at the Wanderers in Johannesburg at 08:00 GMT on Thursday. One preview picks out Kagiso Rabada against Joe Root as a key contest, along with off-spinner Simon Harmer against Ben Duckett.",
+          "whyItMatters": "South Africa are world champions and ranked number one. It is Stephen Fleming's first tour as England's coach.",
+          "category": "sport",
+          "sourceUrl": "https://iol.co.za/sport/cricket/proteas/2026-12-16-five-battles-to-watch-proteas-v-england-at-the-wanderers/"
+        },
+        {
+          "headline": "NASA plans an extra rocket stage to get Artemis crews to the Moon",
+          "summary": "NASA said on 12 December that it is working with Northrop Grumman on a solid-fuel kick stage attached to the Orion spacecraft's European service module. It would help push Orion into a low orbit around the Moon.",
+          "whyItMatters": "NASA says this would simplify the trip and lower the risk for its planned 2028 crewed landing. Test firings come first.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+        },
+        {
+          "headline": "Ariane 6 due to launch a European weather satellite tomorrow night",
+          "summary": "The Metop-SG B1 satellite is listed to fly from French Guiana at 21:36 local time on Thursday, which is 00:36 GMT on Friday. Launch times often move.",
+          "whyItMatters": "Metop satellites circle the poles and supply data used in weather forecasts across Europe.",
+          "category": "space",
+          "sourceUrl": "https://spacecalendar.com/"
+        },
+        {
+          "headline": "Wall Street falls again, led by doubts about AI profits",
+          "summary": "Tuesday close, 16:00 ET (21:00 GMT): S&P 500 6,893.46 (-1.30%), Dow 47,713.51 (-1.62%), Nasdaq Composite 23,106.43 (-0.87%). Nvidia fell 3.6%, while Oracle rose 9.9% on its results. New York Fed president John Williams said inflation is much too high and that he expects more rate rises next year.",
+          "whyItMatters": "The Dow and Nasdaq are now lower than at the start of 2026. All 11 sectors of the S&P 500 fell, so the selling went beyond technology.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+        },
+        {
+          "headline": "Sensex and Nifty fall as technology shares drop (LIVE)",
+          "summary": "Still trading on Wednesday. Nifty 50: 25,757.90 (-0.55%) at 12:00 IST (06:30 GMT). Sensex: 83,970.32 (-0.58%) at 11:00 IST (05:30 GMT), the last reliable figure found. The Nifty IT index is down about 2%, with HCL Technologies and Infosys among the fallers.",
+          "whyItMatters": "Weak US markets and worries about AI have spread to Indian technology shares. Bank of Maharashtra fell more than 10% after the state announced a farm relief package that writes off some dues.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+        },
+        {
+          "headline": "Asian markets are mixed (LIVE)",
+          "summary": "Early on Wednesday, at about 04:30 GMT: Japan's Nikkei was down 1.3%, Hong Kong's Hang Seng down 0.9% and Australia's ASX 200 down 1.7%. South Korea's Kospi was up 0.6% at 5,039.",
+          "whyItMatters": "Seoul steadied after Tuesday's sharp drop, helped by a rise in SK Hynix. These markets were still trading at the time.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        },
+        {
+          "headline": "FTSE 100 reopens at 08:00 after four falls in a row",
+          "summary": "Tuesday close, 16:30 GMT: FTSE 100 10,604.86 (-1.42%). Banks fell after the regulator dropped its car finance compensation scheme, and oil companies fell with the crude price.",
+          "whyItMatters": "Traders now have this morning's inflation figure to weigh up before tomorrow's Bank of England decision.",
+          "category": "markets",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-1-42-prozent-lower-as-banks-and-oil-weigh/70675694"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-evening",
       "type": "briefing",
@@ -613,191 +800,6 @@
           "category": "markets",
           "badge": "developing",
           "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-morning",
-      "type": "briefing",
-      "edition": "morning",
-      "date": "2026-12-14",
-      "generatedAt": "2026-12-14T06:52:08Z",
-      "title": "Morning Briefing · 14 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/CRNxqowebgehoS7c2SuDQe",
-      "headlines": [
-        "G20 opens in Miami today; Britain takes over the presidency on Tuesday",
-        "Microsoft Azure outage forces IndiGo to cancel more than 270 Monday flights",
-        "Trump says a trade deal with India is getting very close",
-        "Iran claims five tankers hit mines in Hormuz; the US says that is false",
-        "Man United lose 2-1 at bottom club Crystal Palace and are level on points with them"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 4
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 2
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 2
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 3
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "G20 leaders meet in Miami today",
-          "summary": "The two-day summit opens at Trump National Doral, with Monday sessions on economic growth and cutting red tape, then emerging technology and AI; Tuesday covers energy security. Putin joins by video while Lavrov attends in person; Saudi Arabia's crown prince stays away, and South Africa, Zelensky and the heads of the UN, IMF and World Bank were not invited. Trump is also due to sign a trade deal with Vietnam.",
-          "whyItMatters": "The US has pulled the agenda towards economics, dropping climate and development. The UK takes over the G20 presidency when the summit ends on Tuesday.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
-        },
-        {
-          "headline": "Iran says five tankers hit mines in Hormuz; US says false",
-          "summary": "Iran's Revolutionary Guards navy said five tankers struck sea mines and caught fire in the Strait of Hormuz from early Sunday. US Central Command said no ships were hit and the shipping lanes are clear. Neither account has been independently confirmed.",
-          "whyItMatters": "A large share of the world's seaborne oil passes through Hormuz. Brent crude rose 0.8% to about $85.42 in Asian trade on Monday.",
-          "category": "world",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.business-standard.com/world-news/us-iran-trade-claims-over-five-vessels-hitting-naval-mines-in-hormuz-126121400039_1.html"
-        },
-        {
-          "headline": "Russian strikes hit six Ukrainian regions before the prisoner swap",
-          "summary": "Zelensky said overnight attacks into Sunday damaged infrastructure in Zaporizhzhia, Chernihiv, Mykolaiv, Dnipropetrovsk, Chernivtsi and Ternopil, after a week of about 1,740 drones and more than 80 missiles. The exchange of 1,702 prisoners from each side is still due on 15 and 16 December.",
-          "whyItMatters": "Ukraine faces widespread power cuts, and the strikes test the short holiday truces agreed for 31 December to 2 January and 6 to 8 January.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.inquirer.com/news/nation-world/zelensky-ukraine-russia-europe-international-stage-20261213.html"
-        },
-        {
-          "headline": "Belgium's government falls over the budget",
-          "summary": "Prime Minister Bart De Wever resigned on Saturday after coalition talks on the 2027 budget deadlocked, and the King accepted his resignation.",
-          "whyItMatters": "Belgium hosts the EU and NATO; a caretaker government limits new spending and policy decisions until a coalition is rebuilt.",
-          "category": "world",
-          "sourceUrl": "https://www.devdiscourse.com/article/international/4020638-reuters-world-news-summary"
-        },
-        {
-          "headline": "Burnham takes an AI safety push and a Putin challenge to the G20",
-          "summary": "The Prime Minister arrived in Miami wanting countries to start agreeing rules that keep AI under human control, aiming for a deal to ratify next year, and wants China and the US both involved. If Putin appears by video, he says he will stay in the room and call out the invasion of Ukraine; Putin will not be invited to next year's G20 in Manchester.",
-          "whyItMatters": "Britain hosts the 2027 summit, so the agenda it sets this week will shape the year ahead.",
-          "category": "uk",
-          "badge": "developing",
-          "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3377920/uks-andy-burnham-arrives-g20-miami-ai-aims-challenge-putin"
-        },
-        {
-          "headline": "Last Commons week before Christmas",
-          "summary": "MPs return at 14:30 today to the Cyber Security and Resilience Bill and the Highways (Financing) Bill. PMQs is on Wednesday, and the Commons rises after business on Thursday 17 December, returning on Tuesday 5 January.",
-          "whyItMatters": "Thursday is also the day set for the Prime Minister's ten-year plan, so the week ends with a big policy moment just before recess.",
-          "category": "uk",
-          "sourceUrl": "https://www.parliament.uk/business/news/2026/december-2026/coming-up-in-the-commons-1417-december/"
-        },
-        {
-          "headline": "Microsoft Azure outage forces IndiGo to cancel 270+ flights",
-          "summary": "A global Microsoft Azure storage disruption hit IndiGo's systems from about 02:00 IST, forcing manual boarding passes; more than 270 Monday flights were cancelled, about 12% of its schedule, including 38 at Chennai and 12 at Lucknow. Microsoft's early findings point to a faulty server software component, with no sign of a cyberattack. IndiGo says systems are back and stabilising, and offers refunds or free rebooking.",
-          "whyItMatters": "IndiGo is India's largest airline, so anyone flying with it today should check their flight status before travelling.",
-          "category": "india",
-          "badge": "breaking",
-          "sourceUrl": "https://www.business-standard.com/industry/aviation/indigo-cancels-over-270-flights-amid-microsoft-outage-all-you-need-to-know-126121400202_1.html"
-        },
-        {
-          "headline": "Trump: India trade deal is getting very close",
-          "summary": "Speaking in Miami on Sunday, Trump said the US is getting very close with India on trade, and a senior US official said there is a good chance of announcing substantial completion of a deal. Trump says he will meet Modi on the summit sidelines; no time has been given. Modi goes on to Brussels after his three-day US stop.",
-          "whyItMatters": "The US is India's largest export market, and a deal would follow the trade agreement India closed with Canada on Saturday.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://theprint.in/diplomacy/trump-says-trade-deal-with-india-getting-very-close-as-modi-arrives-in-miami-for-g20-summit/3125792/"
-        },
-        {
-          "headline": "No new UK immigration rule or fee changes since HC 791",
-          "summary": "The Home Office's latest publications show nothing newer than the HC 791 Statement of Changes of 10 December; the GOV.UK statements page itself could not be opened directly this run. Confirmed dates stand: the Immigration Salary List ends and a Temporary Shortage List applies from 1 January 2027, and from 27 January 2027 most Skilled Workers move to a 10-year route to settlement.",
-          "whyItMatters": "The five-year route stays open for those paid at least 50,271 pounds a year and for some public-service roles, and applications made before 27 January are decided under today's rules. Indian Skilled Workers near five years should check where they stand.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-        },
-        {
-          "headline": "Crystal Palace 2-1 Manchester United",
-          "summary": "Jean-Philippe Mateta scored in the 35th and 59th minutes, the second after an Ayden Heaven error, before Bryan Mbeumo pulled one back in the 81st. Both sides have 11 points from 15 games, with United above bottom-placed Palace only on goal difference.",
-          "whyItMatters": "United, under Pochettino since last month, have won just two league games and face leaders Arsenal next.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587"
-        },
-        {
-          "headline": "India v Sri Lanka 2nd ODI in Bengaluru on Wednesday",
-          "summary": "India trail 1-0 after Sri Lanka's record chase in Visakhapatnam. The second ODI is at the Chinnaswamy Stadium on Wednesday 16 December from 14:00 IST (08:30 GMT), and the third in Ahmedabad on Saturday 19 December.",
-          "whyItMatters": "Three T20Is follow from 22 to 27 December, so India have two games to rescue the ODI series first.",
-          "category": "sport",
-          "sourceUrl": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-full-schedule"
-        },
-        {
-          "headline": "SpaceX flies a fourth Space Force tracking mission",
-          "summary": "Launch-tracking reports say a Falcon 9 lifted off from Vandenberg at 02:10 GMT on Monday with the classified USSF-321 mission, and its booster landed at sea on its eighth flight. Spaceflight Now ties it to a Space Force programme of satellites that track airborne targets; the Space Force has not described the payload.",
-          "whyItMatters": "It is the fourth such launch since September as the US builds a space layer for spotting aircraft and missiles.",
-          "category": "space",
-          "badge": "developing",
-          "sourceUrl": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
-        },
-        {
-          "headline": "ISRO meets industry on building 30 spacecraft",
-          "summary": "ISRO holds a pre-bid meeting today for companies interested in assembling, integrating and testing 30 spacecraft, with expressions of interest due by 15 January 2027, according to a space-industry newsletter.",
-          "whyItMatters": "Handing satellite assembly to private firms would free ISRO capacity as it works to return the PSLV to flight.",
-          "category": "space",
-          "sourceUrl": "https://spacejamteam.substack.com/p/three-things-to-look-out-for-this-073"
-        },
-        {
-          "headline": "US lawmakers agree a NASA bill with a 2030 Moon base goal",
-          "summary": "House and Senate leaders reached a bipartisan agreement on the NASA Authorization Act of 2026, which directs NASA to develop the first Moon base elements by the end of 2030. It still needs votes in both chambers.",
-          "whyItMatters": "It would set NASA's priorities into the Artemis III era, with a push to pass it before the year ends.",
-          "category": "space",
-          "badge": "proposal",
-          "sourceUrl": "https://starlust.org/space-weekly-recap-december-5-december-11-2026-key-stories-you-may-have-missed/"
-        },
-        {
-          "headline": "Sensex and Nifty slip after a higher start (LIVE)",
-          "summary": "Live at 12:00 IST (06:30 GMT) on Monday: Sensex 84,391.57 (-0.25%) and Nifty 50 25,882.25 (-0.15%), still trading. Both opened higher with Asia, the Nifty briefly above 26,000, before PSU banks and capital-market stocks such as Angel One and BSE pulled them back; pharma led gainers.",
-          "whyItMatters": "Foreign investors were net sellers on Friday and traders are waiting for India's inflation figures; the rupee opened firmer at 92.27 to the dollar.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-        },
-        {
-          "headline": "Asia rallies as chipmakers rebound",
-          "summary": "Japan's Nikkei rose about 2% and South Korea's Kospi nearly 2% on Monday morning, with SK Hynix up more than 4%, after Friday's chip rebound on Wall Street; Japan's Tankan business survey hit its best level since 1991. S&P 500 futures were up about 0.5%.",
-          "whyItMatters": "Oracle and Micron report on Monday after the US close, a fresh test of AI spending after Nvidia's slide from its October peak.",
-          "category": "markets",
-          "sourceUrl": "https://goachronicle.com/asian-shares-rise-ahead-of-central-bank-decisions-and-us-technology-earnings/"
-        },
-        {
-          "headline": "London and Wall Street: last closes before a rate-decision week",
-          "summary": "Friday 11 December closes, the latest sessions: FTSE 100 10,790.92 (-0.79%, 16:30 GMT) as oil and banks fell; S&P 500 7,066.17 (+0.28%), Dow 48,993.88 (-0.31%) and Nasdaq Composite 23,587.96 (+1.09%) at 16:00 ET. London opens at 08:00 GMT today.",
-          "whyItMatters": "The Bank of England and ECB decide on Thursday and the Bank of Japan on Friday, with UK jobs and inflation data on Tuesday and Wednesday.",
-          "category": "markets",
-          "sourceUrl": "https://www.lse.co.uk/news/ftse-100-snaps-two-week-rally-as-energy-bank-stocks-fall-rdegt2z3ovat4ec.html"
         }
       ]
     }
