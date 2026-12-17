@@ -1,7 +1,217 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T06:52:08Z",
+  "lastUpdated": "2026-12-14T18:53:01Z",
   "entries": [
+    {
+      "id": "2026-12-14-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-14T18:53:01Z",
+      "title": "Evening Briefing · 14 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/2gbSycQV3DAiCSzTAScHKM",
+      "headlines": [
+        "UK says Russia's FSB hacked an energy-sector target in June, and sanctions the unit",
+        "Trump says Putin will extend the holiday ceasefire to cover 24 to 26 December",
+        "57 people still inside a gas-filled West Bengal colliery after Sunday's blast",
+        "G20 opens in Miami; Trump and Modi meet at 20:30 GMT tonight",
+        "FTSE 100 closes 0.31% lower as miners slide; Wall Street turns lower before Oracle results"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 5
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "G20 summit opens in Miami with Putin due on video",
+          "summary": "Leaders gathered at Trump National Doral for the two-day summit, with Trump, Modi and Xi walking together for the group photo. Putin is due to address the summit by video link; Burnham and Ursula von der Leyen both said they would stay in the room and call for a ceasefire. Trump is due to host Xi for dinner at Mar-a-Lago on Tuesday.",
+          "whyItMatters": "This morning the summit was only a preview; now it is under way, and how leaders handle Putin's address is the first big test of Trump's call for a respectful meeting.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president"
+        },
+        {
+          "headline": "Trump: Putin agrees to extend the holiday ceasefire to Christmas",
+          "summary": "Trump said on Monday that Putin agreed, at his and Zelensky's request, to add a pause from 24 to 26 December to the truces already proposed for 31 December to 2 January and 6 to 8 January. The pauses cover artillery, missiles, air and drone strikes. Russia and Ukraine are expected to carry out the war's biggest prisoner exchange later this week, more than 3,400 people in all.",
+          "whyItMatters": "After a week of heavy Russian strikes, a nine-day holiday pause would be the longest break in fighting for some time, though Kremlin confirmation of the new dates is still thin.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+        },
+        {
+          "headline": "EU ministers back a 22nd package of Russia sanctions",
+          "summary": "EU foreign ministers gave political approval in Brussels to new sanctions covering Russian banks, crypto routes through Kyrgyzstan, sport and visas for ex-combatants. Plans to curb Russian tourist visas were watered down. The formal vote is being held in writing with a deadline of 17 December.",
+          "whyItMatters": "Once in force, EU sanctions on Russia will be renewed every three years instead of every six months, making them harder for a single member to block.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/"
+        },
+        {
+          "headline": "Hormuz: UK agency confirms a tanker hit by a projectile off Oman",
+          "summary": "UKMTO said a tanker was struck by an unidentified projectile about 11 nautical miles north-east of Limah at 00:05 GMT on Monday and caught fire, with no casualties reported. Iran's claims that several tankers hit mines remain unconfirmed and were rejected by US Central Command. Iran also says it struck a US drone facility at a Kuwaiti air base, which Kuwait condemned.",
+          "whyItMatters": "This morning there were only competing claims; a strike confirmed by a UK maritime agency is new, and Brent crude held near 85 to 86 dollars a barrel.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.ibtimes.com.au/tanker-fire-projectile-strike-strait-hormuz-tensions-1880452"
+        },
+        {
+          "headline": "Earthquake in China's Gansu province kills at least 61",
+          "summary": "A magnitude 5.8 earthquake struck Huining county in Baiyin city at 05:13 local time on Monday, at a depth of 10 km. State broadcaster CCTV reported at least 61 dead, 121 injured and 44 trapped, with snow slowing rescuers.",
+          "whyItMatters": "Snow and freezing temperatures make the search for the 44 still trapped more urgent.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-world-live-updates-g20-summit-microsoft-azure-outage-indigo-flight-cancellations-bengal-coal-mine-explosion-up-punjab-election-2027-dec-14"
+        },
+        {
+          "headline": "UK blames Russia's FSB for a June cyber-attack on the energy sector",
+          "summary": "No 10 said Russia's FSB Centre 16 almost certainly carried out a cyber-attack on a target in Britain's energy sector in June, the first known attack of its kind by the Russian state on the UK. The government sanctioned the unit, said the impact was limited and never threatened energy supply, and has briefed energy company bosses. The same unit is blamed for a 2025 operation against Poland's power grid.",
+          "whyItMatters": "Naming the unit publicly and sanctioning it marks an escalation, and the target sector has not been disclosed.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+        },
+        {
+          "headline": "Burnham starts his G20 push for a global AI safety deal",
+          "summary": "The Prime Minister met Xi Jinping on Monday and called it crucial that China signs up to a proposed Manchester Compact on AI, to be finalised when the UK hosts the G20 next year. His four principles are keeping AI away from bad actors, human control, instant reporting of breaches and independent testing in labs. He admits winning over the US and China will be a challenge and sets out his plans in a speech on Tuesday.",
+          "whyItMatters": "Trump has dismissed global AI safety agreements before, so US support is the key unknown for Britain's G20 year.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://finwire.io/news/world-news/burnham-begins-push-at-g20-summit-in-miami-for-global-agreement-on-ai-safety"
+        },
+        {
+          "headline": "Jobs and inflation data lead into an expected Bank rate rise",
+          "summary": "Labour market figures come on Tuesday and November inflation on Wednesday, before the Bank of England decides on Thursday. It is widely expected to raise rates for the second time in just over a month, after a 0.25 point rise to 4% in November. Friday's figures showed no growth in October.",
+          "whyItMatters": "A second rise would push mortgage and loan costs higher just as January energy bills are due to climb.",
+          "category": "uk",
+          "sourceUrl": "https://beaumont-capitalmarkets.co.uk/uk-news-today-14-december-2026"
+        },
+        {
+          "headline": "Chinakuri mine blast: 57 still inside as methane blocks rescuers",
+          "summary": "A suspected methane explosion on Sunday evening at the Chinakuri colliery near Asansol, West Bengal, has killed two workers, and a state minister said 57 people are still inside. NDRF teams and an Air Force-airlifted rescue team are at the site, but gas and a damaged main ventilator keep parts of the mine out of reach. Police arrested two officials of the private operator.",
+          "whyItMatters": "A Coal India safety official called survival chances extremely slim, so the toll could rise sharply.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast"
+        },
+        {
+          "headline": "IndiGo systems back after the Azure outage; 268 flights lost",
+          "summary": "Microsoft says its Azure Storage service has been restored and is being monitored. IndiGo cancelled 268 flights on Monday, about 12% of its schedule. The aviation ministry says systems are back, airlines must keep backup systems ready, and passengers will get full refunds.",
+          "whyItMatters": "This morning the cancellations were still climbing; the question now is whether Tuesday's schedule runs normally.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-world-live-updates-g20-summit-microsoft-azure-outage-indigo-flight-cancellations-bengal-coal-mine-explosion-up-punjab-election-2027-dec-14"
+        },
+        {
+          "headline": "Modi meets Tim Cook in Miami; Trump talks set for tonight",
+          "summary": "Modi met Apple's Tim Cook and welcomed Apple's growing manufacturing in India. His bilateral with Trump is set for 15:30 Miami time, which is 20:30 GMT tonight and 02:00 IST Tuesday. The White House has not said whether a trade deal will be signed; Rubio said last week none was scheduled to be announced at the G20.",
+          "whyItMatters": "US officials say a deal is closer than ever, so even an announcement of substantial completion would move Indian markets and exporters.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.india.com/news/world/pm-modi-donald-trump-to-hold-bilateral-talks-on-g20-sidelines-details-inside-8553169/"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes today",
+          "summary": "Nothing newer than the HC 791 Statement of Changes laid on 10 December was found; the GOV.UK statements page could not be opened directly this run, and the UK Visas and Immigration page shows no rule changes after 11 December. Confirmed dates stand: the Immigration Salary List closes and a 28-job Temporary Shortage List applies from 1 January 2027, and from 27 January 2027 the standard Skilled Worker route to settlement goes from 5 to 10 years.",
+          "whyItMatters": "Five years still applies to those earning at least 50,271 pounds from their sponsor and some public-service roles, and there is a one-off chance to apply at five years. Indian Skilled Workers close to five years should check their dates.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://commonsbusiness.parliament.uk/Document/109704/Pdf?subType=Standard"
+        },
+        {
+          "headline": "Harry Kane wins BBC Sports Personality of the Year",
+          "summary": "England's captain won the public vote at Sunday night's show in Salford and also took the new Men's Footballer of the Year award.",
+          "whyItMatters": "Kane went into the vote as the clear favourite after his Ballon d'Or win.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.prolificnorth.co.uk/news/whisper-scores-spoty-hat-trick-as-harry-kane-wins-double-at-revamped-salford-show/"
+        },
+        {
+          "headline": "Tonight: Hull City v Tottenham at 20:00",
+          "summary": "The weekend's Premier League round ends with Hull hosting Spurs at 20:00 GMT, live on Sky Sports. Next weekend brings Liverpool v Spurs on Saturday and Arsenal v Manchester United on Sunday.",
+          "category": "sport",
+          "sourceUrl": "https://www.premierleague.com/en/news/4743152"
+        },
+        {
+          "headline": "Cricket week: India chase an ODI comeback, England start in South Africa",
+          "summary": "India, 1-0 down, play Sri Lanka in the second ODI in Bengaluru on Wednesday from 08:30 GMT. England's three-Test series in South Africa begins on Thursday 17 December, with the later Tests from 26 December and 3 January.",
+          "whyItMatters": "The Tests count towards the World Test Championship, so the series matters for England's place in the table.",
+          "category": "sport",
+          "sourceUrl": "https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_2026%E2%80%9327"
+        },
+        {
+          "headline": "First Starship booster for Florida reaches Kennedy",
+          "summary": "Super Heavy Booster 24 arrived at Kennedy Space Center by barge from Texas on Saturday and has moved into SpaceX's Gigabay, with the upper stage expected in January. SpaceX has not set a date for the first Florida launch, targeted for early 2027. An FAA notice points to Flight 16 from Texas no earlier than 20 December, which SpaceX has not confirmed.",
+          "whyItMatters": "Launching from Florida is a step towards the Starship moon lander that NASA's Artemis plans depend on.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+        },
+        {
+          "headline": "Artemis III rocket to roll out for a fuelling test from 28 December",
+          "summary": "NASA is targeting rollout of the Artemis III core stage and boosters no earlier than Monday 28 December for a crawl and fuelling test, including checks on new connectors after past hydrogen leaks. No new ISRO launch or mission update was announced today.",
+          "whyItMatters": "Artemis III, planned for 2027, is an Earth-orbit docking test ahead of any crewed Moon landing.",
+          "category": "space",
+          "sourceUrl": "https://www.wesh.com/article/kennedy-space-center-artemis-iii-rollout-tank-test/74668337"
+        },
+        {
+          "headline": "FTSE 100 closes 0.31% lower as miners slide",
+          "summary": "Monday close, 16:30 GMT: FTSE 100 10,757.71, down 33.21 points (-0.31%). Falling gold and copper prices hit Fresnillo, Endeavour Mining and Anglo American, all down about 4% or more; Vodafone rose 4.3%, and BP edged up after agreeing to sell its North Sea business to Serica Energy for up to 3.6 billion dollars.",
+          "whyItMatters": "Sterling slipped below 1.29 dollars ahead of Thursday's Bank of England decision.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-31-prozent-lower-as-miners-drag-on-monday/70671975"
+        },
+        {
+          "headline": "Sensex and Nifty end flat after a choppy day",
+          "summary": "Monday close, 15:30 IST (10:00 GMT): Sensex 84,602.55, down 3 points (0.00%); Nifty 50 25,931.50, up about 10 points (+0.04%). Pharma and realty held up, led by Sun Pharma, while IT, FMCG and PSU banks fell; the Nifty PSU Bank index lost 2.59% and Trent, ITC and Infosys were the biggest drags.",
+          "whyItMatters": "Foreign selling and profit-taking capped gains; the Trump-Modi meeting overnight is the next big cue for Tuesday's open.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14"
+        },
+        {
+          "headline": "Wall Street gives up early gains before Oracle results (LIVE)",
+          "summary": "Still trading, as of 11:59 ET (16:59 GMT): S&P 500 7,043.32 (-0.32%), Dow 48,749.98 (-0.50%), Nasdaq Composite 23,565.50 (-0.10%), after opening higher. Worries over the cost of financing AI data centres and signals of more Fed rate rises weighed; Bristol-Myers Squibb fell about 8% after a failed trial, while Oracle rose about 4% before its results after the close.",
+          "whyItMatters": "Oracle's results tonight are a test for the AI trade, and Micron reports on Thursday.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-morning",
       "type": "briefing",
