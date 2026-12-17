@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-15T07:05:30Z",
+  "entries": [
+    {
+      "id": "2026-12-15-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-15T07:05:30Z",
+      "title": "Morning Briefing · 15 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/3BhWvU8y3UAQSjQJ6QNaqe",
+      "headlines": [
+        "India and the US sign a trade statement with a 17% tariff, but it is not in force yet",
+        "UK unemployment unexpectedly rises to 4.7%, two days before the Bank of England decides",
+        "Wall Street drops more than 1% and Seoul falls over 4% as AI spending worries return",
+        "European leaders confront Putin at the G20 after he denies invading Ukraine",
+        "Rescuers still cannot reach 53 workers in the West Bengal coal mine"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 4
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "European leaders confront Putin at the G20",
+          "summary": "Speaking by video on Monday, Putin denied that Russia had invaded Ukraine and attacked Western sanctions. Burnham condemned the invasion as illegal and told him to end the war now; Meloni, Macron, Merz and Canada's Carney also challenged him. Trump did not address the denial and said Zelensky must work on a deal too.",
+          "whyItMatters": "The exchange shows how far apart Europe and Washington remain on ending the war, even with holiday truces agreed. The summit ends today.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+        },
+        {
+          "headline": "Ukraine and Russia prepare their biggest prisoner swap",
+          "summary": "Russian state agency TASS says a Russian delegation is in Gomel, Belarus, for an exchange expected today and tomorrow at the Novaya Guta border crossing. Earlier announcements put the total at 3,404 people.",
+          "whyItMatters": "It would be the largest swap of the war and an early test of trust before the truces planned from 24 December.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://tass.com/world/2235107"
+        },
+        {
+          "headline": "Iran now claims eight tankers hit mines in Hormuz",
+          "summary": "Iran's armed forces say eight tankers struck naval mines in the Strait of Hormuz over the past day. The US disputes the mine claims and says the main shipping lanes are clear. A senior Iranian security official also threatened any location used for US or Israeli attacks.",
+          "whyItMatters": "The strait is a key oil route. Brent crude was little changed at about 84.85 dollars early on Tuesday.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+        },
+        {
+          "headline": "Hackers use a Microsoft web server flaw against US government bodies",
+          "summary": "Security firms say an AI-driven campaign exploited a flaw in Microsoft's Internet Information Services. One firm, Infrawatch, says more than 80 US government servers were accessed in about 13 hours. No culprit has been named and the damage is unclear.",
+          "whyItMatters": "Microsoft disclosed the flaw on 8 December and is urging customers to install the latest security update. The same web server software is used by organisations worldwide.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.clickondetroit.com/business/2026/12/14/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/"
+        },
+        {
+          "headline": "UK unemployment rises to 4.7%",
+          "summary": "The jobless rate was 4.7% in the three months to October, up from 4.6% and above forecasts of no change. Pay growth excluding bonuses slowed to 3.4%, and the number of payrolled employees fell by about 34,000 in October.",
+          "whyItMatters": "A softer jobs market complicates Thursday's Bank of England decision. In a Reuters poll published on 11 December, 34 of 60 economists expected a rise from 4% to 4.25%.",
+          "category": "uk",
+          "badge": "breaking",
+          "sourceUrl": "https://tradingeconomics.com/united-kingdom/unemployment-rate"
+        },
+        {
+          "headline": "Casey report calls adult social care fundamentally flawed",
+          "summary": "Louise Casey's interim report, published today, says England has no coherent adult social care system despite spending 50 billion pounds a year, and that the current set-up cannot be sustained. It makes no detailed recommendations; those are due in the final report in summer 2027.",
+          "whyItMatters": "Burnham's ten-year plan is due on Thursday and is expected to include first steps towards a national care service.",
+          "category": "uk",
+          "sourceUrl": "https://www.aol.co.uk/articles/social-care-england-fundamentally-flawed-000105000.html"
+        },
+        {
+          "headline": "Tube strikes planned from midday Thursday and midday Saturday",
+          "summary": "RMT drivers plan two 24-hour strikes: 12:00 on Thursday 17 December to 11:59 on Friday, and 12:00 on Saturday 19 December to 11:59 on Sunday. TfL expects most lines to run with disruption, advises finishing journeys by 21:00, and says there will be no Night Tube on Saturday.",
+          "whyItMatters": "The Elizabeth line, DLR, Overground, buses and trams are due to run but will be busier. TfL says it is meeting the union to try to avert the action.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://tfl-newsroom.prgloo.com/news/the-transport-network-will-continue-to-operate-despite-planned-rmt-strike-action-this-month"
+        },
+        {
+          "headline": "Burnham makes AI safety an urgent priority for the UK's G20 year",
+          "summary": "The Prime Minister said a dangerous AI incident could be only weeks away and that waiting a year for rules would be too long. He wants principles agreed quickly, then a Manchester Compact ratified at the 2027 summit, with human control, fast incident reporting and independent monitoring.",
+          "whyItMatters": "Britain is taking over the G20 presidency from the US. Burnham accepts that winning Trump's support will be a challenge.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://www.malaymail.com/news/world/2026/12/15/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/247216"
+        },
+        {
+          "headline": "India and the US sign an interim trade statement",
+          "summary": "Piyush Goyal and US trade representative Jamieson Greer signed a joint statement in Miami on Monday saying talks on an interim deal are substantially concluded. Indian officials put the US tariff on eligible goods at 17%, with more than 1,850 product categories exempt from extra duties and generic medicines staying duty-free. India says dairy and sensitive farm goods are protected.",
+          "whyItMatters": "It is not yet in force: legal checks and approvals may take two to three months, and the full tariff schedule is unpublished. The 500 billion dollar figure covers both a 2030 trade target and India's stated intention to buy US goods over five years.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-17-percent-tariff-indian-exports-benefits-modi-trump-dairy-pharma-126121500110_1.html"
+        },
+        {
+          "headline": "Bengal mine: 53 still trapped as teams push through gas",
+          "summary": "Operator ECL said on Tuesday morning that ventilation had been restored to 27 of 32 levels on the way to the blast site at the Chinakuri colliery near Asansol. Five rescuers reportedly fell ill from gas. Two people are confirmed dead, and the count of those trapped has varied between reports.",
+          "whyItMatters": "Five levels must still be cleared before teams can reach the blast area, more than a day and a half after Sunday evening's explosion.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.nationpress.com/all/53-trapped-as-chinakuri-rescuers-battle-toxic-gas"
+        },
+        {
+          "headline": "India's inflation stays above the RBI's limit at 6.17%",
+          "summary": "Retail inflation rose to 6.17% in November from 6.09% in October, the second month running above the Reserve Bank of India's 6% upper limit.",
+          "whyItMatters": "It adds pressure for higher interest rates, which would affect home loans and deposits in India.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.deccanherald.com/business/economy/inflation-rises-to-617-in-november-remains-above-rbis-red-line-4254169"
+        },
+        {
+          "headline": "No new UK immigration rule or fee changes today",
+          "summary": "Nothing newer than the HC 791 Statement of Changes of 10 December was found, though GOV.UK's live statements list could not be opened this run. The Home Office's own explanatory memorandum confirms that from 27 January 2027 the standard Skilled Worker wait for settlement goes from 5 to 10 years, with a five-year route kept for those paid at least 50,271 pounds by their sponsor and some other groups.",
+          "whyItMatters": "One detail to know: five-year access is a one-off. The memorandum expects people to apply within 28 days of completing five years, and says those who miss the window or are refused after 27 January cannot use that route again. Check your own dates with an adviser.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b1a79fe25203e1d16fc4524/E03741972__HC_791__-_EXPLANATORY_MEMORANDUM__Print_Ready_.pdf"
+        },
+        {
+          "headline": "Hull City 2-0 Tottenham",
+          "summary": "An early Antonin Kinsky own goal and an Oli McBurnie penalty in the 21st minute gave Hull the win on Monday night.",
+          "whyItMatters": "Hull move up to sixth in the Premier League, while Spurs stay in mid-table before Saturday's game against Liverpool.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589"
+        },
+        {
+          "headline": "Carabao Cup quarter-finals start tonight",
+          "summary": "Manchester City host Bradford City at 20:00 tonight on Sky Sports. On Wednesday, Crystal Palace play Sunderland at 19:30 and Liverpool play Bournemouth at 20:00, followed by Fleetwood Town v Everton at 20:00 on Thursday.",
+          "whyItMatters": "Bradford and Fleetwood are the lower-league sides left in the last eight.",
+          "category": "sport",
+          "sourceUrl": "https://www.live-footballontv.com/carabao-cup-on-tv.html"
+        },
+        {
+          "headline": "India must win in Bengaluru on Wednesday to stay in the ODI series",
+          "summary": "Sri Lanka lead 1-0 after chasing 340 in Visakhapatnam. The second ODI starts at 14:00 IST (08:30 GMT) on Wednesday, with the middle order under scrutiny after India lost their last eight wickets for 64. England's first Test in South Africa begins on Thursday.",
+          "whyItMatters": "A win would give Sri Lanka their first bilateral ODI series victory in India.",
+          "category": "sport",
+          "sourceUrl": "https://www.deccanherald.com/sports/cricket/india-vs-sri-lanka-bengaluru-odi-preview-kohli-returns-to-happy-hunting-ground-in-hosts-must-win-match-4254715"
+        },
+        {
+          "headline": "SpaceX confirms it is aiming for 20 December with Starship Flight 16",
+          "summary": "SpaceX said on Monday that Flight 16 could launch from Texas as early as Sunday, pending regulatory approval. The 75-minute window opens at 21:00 GMT, with back-up dates on 21 and 22 December and then from 4 January. It plans to deploy 24 Starlink satellites and try to catch both the booster and the ship.",
+          "whyItMatters": "SpaceX says recovering both stages would be a first for an orbital rocket. No new ISRO launch announcement was found overnight.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/"
+        },
+        {
+          "headline": "Wall Street gives up an early rally and closes more than 1% lower",
+          "summary": "Monday close, 16:00 ET (21:00 GMT): S&P 500 6,984.58 (-1.15%), Dow 48,499.55 (-1.01%), Nasdaq Composite 23,308.75 (-1.18%). Banks fell on worries about higher interest rates and cyber-attacks, and technology shares lost their morning gains.",
+          "whyItMatters": "After the close Oracle reported quarterly revenue up 38% to 22.1 billion dollars. Its shares rose only slightly, which did little to calm doubts about AI spending.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "headline": "Sensex and Nifty slip despite the US trade news (LIVE)",
+          "summary": "Still trading, as of 12:00 IST (06:30 GMT) on Tuesday: Sensex 84,353.43 (-0.29%) and Nifty 50 25,876.50 (-0.21%). Both opened higher, the Nifty above 26,000, before traders took profits. Weak global markets and higher inflation also weighed.",
+          "whyItMatters": "The trade deal was widely expected, and its final terms are still to come. The rupee opened stronger, at about 92 to the dollar.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+        },
+        {
+          "headline": "Seoul slides more than 4% as chip shares lead Asia lower",
+          "summary": "South Korea's Kospi was down about 4.4% near 4,900 at around 04:30 GMT on Tuesday, with SK Hynix off about 5%. Early on Tuesday Japan's Nikkei was down 1.1% and Hong Kong's Hang Seng 1.2%.",
+          "whyItMatters": "It follows Monday's falls in US chip shares and shows doubts about AI spending spreading. London and New York trade later today.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/"
+        },
+        {
+          "headline": "FTSE 100 opens at 08:00 after a small fall on Monday",
+          "summary": "Monday close, 16:30 GMT: FTSE 100 10,757.71 (-0.31%). Falling gold and copper prices pulled down miners including Fresnillo and Anglo American, while Vodafone gained.",
+          "whyItMatters": "Today's open is the first reaction to the 07:00 jobs figures and the overnight falls in New York and Asia.",
+          "category": "markets",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-31-prozent-lower-as-miners-drag-on-monday/70671975"
+        }
+      ]
+    }
+  ]
+}
