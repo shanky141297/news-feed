@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-17T06:52:10Z",
+  "entries": [
+    {
+      "id": "2026-12-17-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T06:52:10Z",
+      "title": "Morning Briefing · 17 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/VY3yZK77KixcwJwtks2DHM",
+      "headlines": [
+        "Bank of England decides at noon, with a rise to 4.25% more likely than not",
+        "Burnham sets out his 10-year Plan for Britain today",
+        "India and the EU sign their free trade agreement",
+        "Bengal mine toll may have reached 33 as 15 more bodies are located",
+        "Israeli shell kills four UN peacekeepers from Nepal in the Golan"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Israeli shell kills four UN peacekeepers from Nepal in the Golan",
+          "summary": "An artillery shell hit a UN observer position in southern Syria early on Wednesday, killing four Nepalese peacekeepers and wounding 15. Israel's military calls it accidental, saying a shell fired by a reserve unit veered off target, and has ordered an inquiry. Syria condemned it as a breach of international law.",
+          "whyItMatters": "The UN Security Council is due to vote today on renewing the force's mandate, which runs out on 31 December.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+        },
+        {
+          "headline": "Tanker sunk off Djibouti and four crew are missing",
+          "summary": "The oil and chemical tanker Lilac sank on Wednesday after being struck about 33 nautical miles off Djibouti. A sailing yacht rescued 19 of the 23 people on board. The ship's operator is reported to be Saudi, and a security firm says the Houthis were probably responsible; no one has been officially blamed.",
+          "whyItMatters": "The danger to shipping is spreading beyond the Gulf, where tankers were also hit on Wednesday. Brent crude was at about $88 a barrel early today, up 2.1%.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti"
+        },
+        {
+          "headline": "Trump vetoes a bill to release more Epstein files",
+          "summary": "Trump rejected the bill late on Wednesday, shortly before it would have become law without his signature. He says the work would take Justice Department resources from fighting violent crime and could breach victims' privacy. The House plans an override vote at 10:15 in Washington today (15:15 GMT).",
+          "whyItMatters": "Only four members of Congress opposed the bill. Overriding a veto needs two-thirds of both chambers, and the timing of any Senate vote was not reported.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.applevalleynewsnow.com/news/politics/national-politics/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/article_030119ba-06e2-5f7e-b140-35a209623ed3.html"
+        },
+        {
+          "headline": "Bank of England decides at noon, with a rise to 4.25% more likely than not",
+          "summary": "The decision is due at 12:00 GMT. Estimates of the market-implied chance of a rise from 4% to 4.25% have ranged from about 75% to 90%. Economists are split: in one Reuters poll 34 of 60 expected a rise, while in another 30 of 56 expected no change.",
+          "whyItMatters": "A rise would push up payments on tracker mortgages. Several banks expect a close vote, such as 5-4 or 6-3.",
+          "category": "uk",
+          "sourceUrl": "https://www.nacionale.com/en/articles/will-bank-of-england-cut-interest-rates-thursday-what-time-december-17-2026"
+        },
+        {
+          "headline": "Burnham presents his 10-year Plan for Britain this morning",
+          "summary": "The Prime Minister is due to set out the 40,000-word plan in the Commons, on the last sitting day before Christmas. Councils in England are expected to get faster powers to buy homes that landlords leave in poor condition. He has said it will involve shifting money between departments but has not given figures.",
+          "whyItMatters": "It covers the years to 2036. Details published before the speech are previews, so check what is actually in the document.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://uk.news.yahoo.com/andy-burnham-says-much-awaited-223344553.html"
+        },
+        {
+          "headline": "Plan is reported to include a smartphone ban for primary-age children",
+          "summary": "ITV News reports that primary-school-aged children would be banned from owning smartphones. The report does not say how a ban would be enforced or when it would start. The government had not confirmed it when this briefing was written.",
+          "whyItMatters": "ITV's political correspondent says it would be a world first. Today's speech should show whether it is a firm policy or a proposal for consultation.",
+          "category": "uk",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://uk.news.yahoo.com/andy-burnham-ban-children-owning-223459720.html"
+        },
+        {
+          "headline": "India and the EU sign their free trade agreement",
+          "summary": "Narendra Modi and EU leaders oversaw the signing in Brussels on Wednesday, after nearly two decades of talks. The deal removes tariffs on almost all goods and cuts India's high import taxes on European cars and wine. The EU expects its exports to India to rise 54% by 2037.",
+          "whyItMatters": "The European Parliament still has to approve it, which is expected in the first half of 2027. It came a day after India's interim deal with the US.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.clickondetroit.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+        },
+        {
+          "headline": "Bengal mine: official says 15 more bodies located, taking the toll to 33",
+          "summary": "The Week quotes an Eastern Coalfields official as saying on Thursday that 15 more bodies have been found at Chinakuri but not yet brought out. Other reports this morning still give 18 dead and about 44 trapped. Police have made a third arrest, Rozana Spokesman reports.",
+          "whyItMatters": "Relatives say some names are missing from the company's list, so the number still underground is disputed. Experts say the chance of finding survivors is low.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.theweek.in/news/india/2026/12/17/over-90-workers-confusion-mounts-over-count-of-workers-trapped-inside-chinakuri-coal-mine.html"
+        },
+        {
+          "headline": "No new UK immigration rule changes found this morning",
+          "summary": "GOV.UK still shows HC 791 of 10 December as the latest rule change, in a copy of the page saved at 11:23 GMT on Wednesday; its fees page could not be opened this morning. Confirmed and unchanged: the standard Skilled Worker wait for settlement rises from five to 10 years on 27 January 2027. Most of the other changes start on 4 January.",
+          "whyItMatters": "Skilled Workers paid at least £50,271 can still qualify after five years, but only once. They are expected to apply within 28 days of reaching five years, or before their visa expires if it already runs past that point on 27 January.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "England start their Test series in South Africa at 08:00 GMT",
+          "summary": "The first Test is at the Wanderers in Johannesburg, with Joe Root back as captain. England will name their team at the toss. South Africa have already named theirs: Temba Bavuma leads a side with Kagiso Rabada, Marco Jansen and Anrich Nortje, and 20-year-old Lhuan-dre Pretorius at number five.",
+          "whyItMatters": "It is England's first Test since Stephen Fleming took over as coach. The pitch has some grass and no rain is forecast during the match.",
+          "category": "sport",
+          "sourceUrl": "https://africa.espn.com/cricket/series/24198/preview/1525671/south-africa-vs-england-1st-test-24198"
+        },
+        {
+          "headline": "Liverpool and Crystal Palace reach the Carabao Cup semi-finals",
+          "summary": "Liverpool beat Bournemouth 4-2 at Anfield. Víctor Muñoz scored twice, and James McConnell and Trey Nyoni got the others. Palace beat Sunderland 1-0 with a long-range goal from Quinten Timber just before half-time.",
+          "whyItMatters": "They join Manchester City. Fleetwood Town host Everton tonight at 20:00 on ITV1 and Sky Sports for the last place, and the semi-final draw follows the match.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.thejournal.ie/carabao-cup-quarter-final-results-2-7261678-Dec2026/"
+        },
+        {
+          "headline": "Ariane 6 launches a European weather satellite tonight",
+          "summary": "Arianespace plans to launch Metop-SGB1 from French Guiana at 00:36 GMT on Friday (21:36 on Thursday local time). The satellite should separate about an hour and five minutes after lift-off. We found no notice of a delay.",
+          "whyItMatters": "It will orbit over the poles at about 800 km and supply data for weather forecasts. It is the 11th Ariane 6 flight.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
+        },
+        {
+          "headline": "ISRO has no launch listed before January",
+          "summary": "NextSpaceflight's schedule shows an SSLV rocket as ISRO's next launch, no earlier than January 2027. The first uncrewed Gaganyaan flight is listed for the first three months of 2027.",
+          "whyItMatters": "This matches ISRO's recent statement that Gaganyaan has slipped into early 2027.",
+          "category": "space",
+          "sourceUrl": "https://nextspaceflight.com/launches/?f=agency_50"
+        },
+        {
+          "headline": "Wall Street rises as chip makers rebound",
+          "summary": "Wednesday close, 16:00 ET (21:00 GMT): S&P 500 6,974.08 (+1.17%), Dow 47,916.42 (+0.43%), Nasdaq Composite 23,448.50 (+1.48%). AMD rose 9.2%, Micron 7.9% and Nvidia 3.4%. Chip makers gained after Xi Jinping said Trump was willing to export more computing chips to China.",
+          "whyItMatters": "It was the S&P 500's best day since late November, but the index is still down 1.3% this week. Micron reports results tonight, the next test for AI shares.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+        },
+        {
+          "headline": "Sensex and Nifty recover most of their early losses (LIVE)",
+          "summary": "Still trading, as of 12:00 IST (06:30 GMT) on Thursday: Sensex 83,489.74 (-0.06%) and Nifty 50 25,622.00 (-0.17%). The Sensex fell more than 400 points soon after the open. Metal, bank and drug shares have since helped, while IT, car and consumer goods shares are down.",
+          "whyItMatters": "Higher oil prices are a worry for India, which imports most of its crude. Infosys and IndiGo's owner InterGlobe Aviation are among the biggest fallers.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://insights.dsij.in/dsijarticledetail/sensex-recovers-356-points-from-days-low-nifty-50-holds-above-25600-as-metal-and-pharma-stocks-gain-61047"
+        },
+        {
+          "headline": "Tokyo and Seoul lead gains in Asia (LIVE)",
+          "summary": "Early on Thursday, at about 05:00 GMT: Japan's Nikkei was up 2.7% at 59,622.85 and South Korea's Kospi up 1.4% at 5,109.56. Hong Kong's Hang Seng was down 0.2% and Australia's ASX 200 up 0.1%.",
+          "whyItMatters": "Technology shares followed the US rally, with SoftBank up 9.9%. Figures will have moved since.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.clickorlando.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+        },
+        {
+          "headline": "FTSE 100 reopens at 08:00 after five falls in a row",
+          "summary": "Wednesday close, 16:30 GMT: FTSE 100 10,496.61 (-1.02%). Banks fell as a group, with HSBC down 2.2% after warning that an accounting change would cut its equity by $8.5bn. Weak business survey data also hurt.",
+          "whyItMatters": "The Bank of England decision at noon could move bank shares, housebuilders and the pound.",
+          "category": "markets",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-1-02-prozent-lower-as-banks-and-industry-weigh/70679418"
+        }
+      ]
+    }
+  ]
+}
