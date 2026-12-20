@@ -1,7 +1,248 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-19T18:50:54Z",
+  "lastUpdated": "2026-12-20T06:53:49Z",
   "entries": [
+    {
+      "id": "2026-12-20-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T06:53:49Z",
+      "title": "Morning Briefing · 20 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/EtzsxR3YkoULmCHtoiqzud",
+      "headlines": [
+        "Rubio says the US is no closer to a deal to end the Iran war",
+        "Russia launches 311 drones at Ukraine overnight, and Kharkiv counts 12 injured",
+        "Tel Aviv rally called by Netanyahu turns violent, with 45 arrests",
+        "Nine people die in a furniture warehouse fire in Surat",
+        "Burnham says anonymous attacks on the King must stop immediately"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 6
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 5
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Rubio says the US is no closer to a deal to end the Iran war",
+          "summary": "The US Secretary of State told Fox News the administration is not nearing an agreement. He also said energy flows through the Strait of Hormuz are back to 80% and that only Iranian oil is still blocked. Iran's top military commander, Ali Abdollahi, warned of greater risk to US troops if fighting resumes.",
+          "whyItMatters": "Treat the 80% figure as Rubio's claim. The UK's maritime security agency counted ship passages last week at about 80% below the pre-war level, so the two pictures do not match.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+        },
+        {
+          "headline": "Tel Aviv rally called by Netanyahu turns violent, with 45 arrests",
+          "summary": "Police say 43 officers were hurt on Saturday night as protesters blocked the Ayalon Highway for about six hours and set a police car on fire. The crowd was rallying against Prime Minister Gadi Eisenkot's government, which took office this month. Knesset Speaker Matan Kahana was surrounded for hours in a separate incident in Bnei Dekalim.",
+          "whyItMatters": "The Times of Israel calls it the largest and most violent rally yet against the new government, and Netanyahu promised another next week. Eisenkot is due to meet Trump in the US on Tuesday.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
+        },
+        {
+          "headline": "Russia launches 311 drones at Ukraine overnight, and Kharkiv counts 12 injured",
+          "summary": "Ukraine's air force says it stopped 230 of them, and that up to 60 were still in the air at 07:30 Kyiv time (05:30 GMT). Strikes on Kharkiv damaged more than 50 homes. A local report puts the injured at 12, including five children, while an earlier count from the mayor was eight.",
+          "whyItMatters": "The attacks continue only days before the first of three short holiday truces, at Christmas. The figures are early and come from one side.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://en.lb.ua/news/2026/12/20/55402_russia_attacks_ukraine_311.html"
+        },
+        {
+          "headline": "Romanian F-16 shoots down a drone as Moscow denies attacking ships",
+          "summary": "Romania says the drone had entered its airspace over the Black Sea on Saturday, a day after drones hit three merchant ships near Sulina. President Nicușor Dan blames Russia, and Moscow denies any involvement. The captain of the tanker Oris Sofi was still missing in a report from Saturday afternoon.",
+          "whyItMatters": "Romania is in NATO, so a shoot-down in its airspace raises the stakes. At least 18 ships have been struck off Romania and Bulgaria since October.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+        },
+        {
+          "headline": "France arrests 662 people during cost-of-living protests",
+          "summary": "About 73,000 people demonstrated across France on Saturday, despite bans on rallies in the centres of several big cities. The government sent out 70,000 police and gendarmes. Authorities said there was no major repeat of October's riots.",
+          "whyItMatters": "If you are travelling there for Christmas, note that Marseille has banned all demonstrations until Monday morning. Interior Minister Laurent Nuñez says police will stay on high alert.",
+          "category": "world",
+          "sourceUrl": "https://www.wwbl.com/2026/12/19/france-arrests-hundreds-of-protesters-as-70000-officers-deployed-to-manage-pre-christmas-unrest/"
+        },
+        {
+          "headline": "Lampedusa shipwreck toll rises to 19, with three people missing",
+          "summary": "A migrant boat believed to have left Zuwarah in Libya hit rocks off the Italian island just after midnight on Friday. Rescuers saved 32 people. Reuters reports that nine of the dead were children.",
+          "whyItMatters": "Boats are still crossing in winter. The Italian coast guard picked up another 133 people from four rubber vessels the following night.",
+          "category": "world",
+          "sourceUrl": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island"
+        },
+        {
+          "headline": "Burnham says anonymous attacks on the King must stop immediately",
+          "summary": "Downing Street is trying to find who in government criticised the King after the Palace raised concerns about the plan to replace the House of Lords. One unnamed source had questioned sympathy for an “unelected monarch” defending “unelected peers”. Conservative leader Kemi Badenoch wants a leak inquiry.",
+          "whyItMatters": "The row is on several of today's front pages, only days after the Prime Minister launched his 10-year plan. The Lords change is still only a proposal.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://itv.com/news/2026-12-19/burnham-says-unauthorised-briefings-against-king-must-stop-immediately"
+        },
+        {
+          "headline": "Burnham says Britain may need “millions more” council houses",
+          "summary": "In an ITV interview published this morning, the Prime Minister said he wants to reverse Thatcher-era housing policy. He also wants councils to be able to buy poor-quality private rented homes more quickly. He gave no timetable or cost in the report we read.",
+          "whyItMatters": "He says a million or more people are on waiting lists, and that the housing benefit bill has become unaffordable.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://uk.news.yahoo.com/andy-burnham-says-country-may-062720912.html"
+        },
+        {
+          "headline": "TransPennine Express strike cuts trains across the north today",
+          "summary": "Conductors in the RMT union are on strike. Limited services are running from Manchester to York, Scarborough and Saltburn, and between Leeds and Hull. Liverpool to Cleethorpes is very limited, and there are no replacement buses for trains cancelled by the strike.",
+          "whyItMatters": "Trains that do run will be busier than usual. More strikes are planned for 24, 27 and 31 December.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.yorkmix.com/transpennine-sunday-strike-timetable-released"
+        },
+        {
+          "headline": "Nine people die in a furniture warehouse fire in Surat",
+          "summary": "The fire service was called at 07:58 IST (02:28 GMT) today to a three-storey building in a textile park at Ichhapore. The furniture and foam were stored on the ground floor, and the nine victims had been sleeping on the second floor. Officials say they suffocated.",
+          "whyItMatters": "The cause is not yet known. The deaths raise questions about people sleeping above a store of flammable goods.",
+          "category": "india",
+          "badge": "breaking",
+          "sourceUrl": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat"
+        },
+        {
+          "headline": "Hackers take Rs 92.5 crore from Bank of Maharashtra client accounts",
+          "summary": "Police in Pune say the bank's one-time password system was breached and the money was moved between 14 and 17 December to nearly 1,100 accounts. Those hit include a rural roads agency (about Rs 88 crore) and the Indian cricket board, the BCCI (about Rs 3.5 crore).",
+          "whyItMatters": "The bank told the stock exchanges it expects no material impact. Police say it is too early to know how much has been lost for good.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore"
+        },
+        {
+          "headline": "Parliament's winter session opens tomorrow with seven sittings",
+          "summary": "The government called an all-party meeting for 10:00 IST today. We had not seen its outcome when this was written. The session runs from 21 to 30 December, and today's reports list six bills, one fewer than the seven in Friday evening's briefing.",
+          "whyItMatters": "Congress wants a debate on the revision of voter rolls and says this is the shortest separate winter session ever held.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/all-party-meet-today-ahead-of-winter-session-opposition-flags-short-duration"
+        },
+        {
+          "headline": "Rescuers bring a 35th body out of the Chinakuri mine",
+          "summary": "The mine's operator, Eastern Coalfields, confirmed the figure in a bulletin at 10:00 IST today. The death toll is still 42, and 16 of the miners have yet to be located. Police are looking for company director Alok Agarwal and a labour supplier.",
+          "whyItMatters": "The count had been stuck at 34 since Saturday morning. Flooded tunnels are still slowing the search.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://business-standard.com/amp/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html"
+        },
+        {
+          "headline": "Mangaluru to Mumbai express derails in Ratnagiri, with no injuries",
+          "summary": "One coach of the 16-coach train came off the rails at Ukshi station at about 02:45 IST today. Railway staff detached the affected and rear coaches, and the rest of the train went on to Mumbai.",
+          "whyItMatters": "The cause is being investigated. Check for delays if family or friends are travelling on the Konkan coast today.",
+          "category": "india",
+          "sourceUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347"
+        },
+        {
+          "headline": "No new UK immigration rule changes found this morning",
+          "summary": "HC 791 of 10 December is still the latest rule change on GOV.UK, in copies of its pages saved on Saturday. The latest fees table we found is still the one for 8 October. It lists £819 for a Skilled Worker visa of up to three years applied for outside the UK, and £3,226 for settlement.",
+          "whyItMatters": "The next big date is 27 January, when the standard Skilled Worker wait for settlement rises from five to 10 years. It stays at five for those paid at least £50,271 and some others.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Who is protected when the two shortage lists close on 31 December",
+          "summary": "The Immigration Salary List and the interim Temporary Shortage List both close in 11 days. A new shortage list applies to certificates of sponsorship issued from 1 January 2027. People who joined the Skilled Worker route in salary-list jobs from 22 July 2025 can still extend or change employer in those jobs.",
+          "whyItMatters": "That protection does not cover jobs dropped from the shortage list. Workers sponsored on that basis would need another eligible job, so check with your employer before the new year.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "South Africa need 391 more runs as England push for victory today",
+          "summary": "Day four of the first Test starts at 08:00 GMT in Johannesburg, with South Africa 160-2 chasing 551. Marques Ackerman has 108 and captain Temba Bavuma 16.",
+          "whyItMatters": "England need eight wickets to go 1-0 up in the three-match series. Sky Sports says rain is possible today.",
+          "category": "sport",
+          "sourceUrl": "https://www.skysports.com/cricket/news/13625700/englands-joe-root-scores-superb-century-vs-south-africa-in-first-test-before-marques-ackerman-slams-87-ball-ton"
+        },
+        {
+          "headline": "Gakpo scores twice as Liverpool beat Tottenham 2-1 and go third",
+          "summary": "Cody Gakpo scored in the 37th and 83rd minutes at Anfield on Saturday evening. James Maddison had levelled for Spurs in the 55th. The match was still 1-1 when the evening briefing was written.",
+          "whyItMatters": "By our count Liverpool have 29 points, two behind Manchester City and five behind Arsenal, who have a game in hand on both.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879200"
+        },
+        {
+          "headline": "Arsenal can go six points clear against Manchester United today",
+          "summary": "They meet at the Emirates at 16:30 GMT. Three games start at 14:00: Brighton v Ipswich, Nottingham Forest v Everton, and Sunderland v Crystal Palace. Chelsea host Aston Villa on Monday at 20:00.",
+          "whyItMatters": "United started the weekend 19th in the table with 11 points from 15 games, so they need points to get out of the relegation places.",
+          "category": "sport",
+          "sourceUrl": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/"
+        },
+        {
+          "headline": "High winds stop Ariane 6 again, and the next try is on Monday night",
+          "summary": "Arianespace called off last night's launch of Europe's Metop-SGB1 weather satellite because of strong winds at altitude. The new time is 00:36 GMT on Tuesday 22 December. The company says the rocket and satellite are safe.",
+          "whyItMatters": "This is the second delay in three days, after a technical problem on Thursday. The satellite is meant to improve European weather forecasts.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://newsroom.arianespace.com/vol-va272-lancement-reprogramme/"
+        },
+        {
+          "headline": "Musk gives Starship only “some chance” of flying today",
+          "summary": "The launch window for Flight 16 opens at 21:00 GMT in Texas, but Elon Musk said on Saturday it depends on the weather improving. If not, SpaceX will aim for Monday.",
+          "whyItMatters": "SpaceX wants to catch both the booster and the ship, which has never been done on one flight. We found no new ISRO launch news overnight.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting"
+        },
+        {
+          "headline": "Wall Street: the S&P 500 rose 3.3% last week on a three-day rally",
+          "summary": "Friday close, 16:00 ET (21:00 GMT): S&P 500 7,301.33 (+1.46%), Dow 49,574.63 (+1.23%), Nasdaq Composite 24,888.18 (+1.92%). Buying spread beyond chip makers to every S&P sector, although Micron fell 6.2% and Nike 6.7% after their results.",
+          "whyItMatters": "The S&P 500 is still 6.6% below its record after a sharp fall early in the week. US inflation figures on Wednesday are the next test, and US trading ends early on Christmas Eve.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+        },
+        {
+          "headline": "London: the FTSE 100 gained on Friday but lost 1% over the week",
+          "summary": "Friday close, 16:30 GMT: FTSE 100 10,684.84, up 88.59 points (+0.84%). Shell rose 2.2% and BP 1.6% as Brent crude went back above $90. November retail sales were also better than expected.",
+          "whyItMatters": "Oil is driving the index, so news from the Gulf this weekend could set the tone on Monday.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-84-prozent-higher-as-oil-and-melrose-lift-london/70687214"
+        },
+        {
+          "headline": "India: Nifty and Sensex end a two-week winning run as IT shares sink",
+          "summary": "Friday close, 15:30 IST (10:00 GMT): Nifty 50 25,728.55 (+0.27%) and Sensex 83,654.40 (+0.08%). State-owned banks led Friday's small gain. Over the week the Nifty lost 0.74% and the Sensex 1.1%, as IT shares fell 4.4%.",
+          "whyItMatters": "Analysts see 26,000 as the next hurdle for the Nifty. Crude oil and Wednesday's US inflation figures are the main things to watch.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-dalal-street-get-a-late-santa-claus-rally-crude-oil-niftys-26000-hurdle-in-focus-574546-2026-12-19"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-evening",
       "type": "briefing",
@@ -621,410 +862,6 @@
           "category": "markets",
           "badge": "developing",
           "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150807900.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-morning",
-      "type": "briefing",
-      "edition": "morning",
-      "date": "2026-12-18",
-      "generatedAt": "2026-12-18T06:51:51Z",
-      "title": "Morning Briefing · 18 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/4aT6QXjKki7XPhGuoSyHpE",
-      "headlines": [
-        "Epstein files bill becomes law as Congress overrides Trump's veto",
-        "Palace makes a rare statement on Burnham's plan to replace the Lords",
-        "Wall Street surges: S&P 500 up 3.2% and Nvidia up about 12%",
-        "Bengal mine toll reaches 42 as Modi chairs a review",
-        "Japan raises interest rates to 1.5%, a 31-year high"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 3
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 3
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 3
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 4
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 2
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 5
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Epstein files bill becomes law as Congress overrides Trump's veto",
-          "summary": "The Senate voted 98-1 on Thursday, hours after the House voted 415-5. The law lets victims, state attorneys general and members of Congress sue the Justice Department over records it withholds. A first lawsuit was filed within minutes.",
-          "whyItMatters": "It is the first time Congress has overridden a Trump veto in his second term. Attorney General Todd Blanche plans to challenge parts of the law in court, which could delay any new release.",
-          "category": "world",
-          "badge": "breaking",
-          "sourceUrl": "https://www.yahoo.com/news/politics/articles/explainer-congress-overrode-trump-veto-231045375.html"
-        },
-        {
-          "headline": "Iran says four tankers burned in the Strait of Hormuz",
-          "summary": "The Revolutionary Guards' navy says two tankers exploded while transferring crude between ships. Iran's army says two others hit naval mines. Iran also says it destroyed a US drone over Qeshm Island. We found no independent confirmation of the causes, and no US response.",
-          "whyItMatters": "Iranian officials say the strait will not reopen soon. Brent crude was about $89.57 a barrel this morning, on course for a weekly rise of nearly 6%.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://news.cgtn.com/news/2026-12-18/Iran-says-4-oil-tankers-catch-fire-near-Strait-of-Hormuz-1SY6iYGmz6g/p.html"
-        },
-        {
-          "headline": "EU fines TikTok a record €1.91bn over addictive design",
-          "summary": "The European Commission said on Thursday that TikTok failed to deal with the harm caused by features such as infinite scroll and autoplay, especially to children. It has until the end of May to submit a plan for changing them.",
-          "whyItMatters": "It is the largest fine so far under the EU's Digital Services Act. TikTok disputes the findings and says it will go to the EU courts.",
-          "category": "world",
-          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-        },
-        {
-          "headline": "Palace makes a rare statement on Burnham's plan to replace the Lords",
-          "summary": "Buckingham Palace said it is discussing the practicalities of the plan with the government, and spoke of safeguarding the experience in the current upper house. Burnham told LBC he would take its points seriously, but that he has a manifesto commitment to honour.",
-          "whyItMatters": "The Palace rarely comments on government policy. The Lord Speaker and the Conservatives also oppose the plan for a “Senate of the nations and regions”, and there is no detailed timetable yet.",
-          "category": "uk",
-          "badge": "proposal",
-          "sourceUrl": "https://uk.news.yahoo.com/buckingham-palace-issues-statement-andy-171907559.html"
-        },
-        {
-          "headline": "Anytime rail fares would be capped at 60p a mile",
-          "summary": "The cap is part of the 10-year plan and would start when Great British Railways launches next year. An anytime London to Manchester ticket would fall from £193 to £110, and Brighton to Manchester from £236 to £139.",
-          "whyItMatters": "The savings would go mainly to people who travel at peak times or cannot book ahead.",
-          "category": "uk",
-          "badge": "proposal",
-          "sourceUrl": "https://ca.news.yahoo.com/andy-burnham-latest-pm-warns-051540194.html"
-        },
-        {
-          "headline": "November retail sales figures are due at 07:00",
-          "summary": "Economists expect sales volumes in Great Britain to have fallen 0.3% in the month, after a 0.7% rise in October. The figures were not out when this briefing was researched.",
-          "whyItMatters": "They cover Black Friday and the start of Christmas shopping, and arrive a day after the Bank of England held interest rates at 4%.",
-          "category": "uk",
-          "sourceUrl": "https://www.gov.uk/government/statistics/announcements/retail-sales-great-britain-november-2026"
-        },
-        {
-          "headline": "Bengal mine toll reaches 42 as Modi chairs a review",
-          "summary": "Rescuers located six more bodies at the Chinakuri colliery at about 10:00 IST today. The operator says five of the bodies found on Thursday were brought out overnight and 19 located bodies are still underground. Estimates of those still trapped range from 16 to at least 20.",
-          "whyItMatters": "Experts warn of methane build-up and possible underground fires, which threaten the rescuers too. Narendra Modi held the review at Delhi airport on returning from abroad, and asked for the causes to be examined.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://business-standard.com/amp/india-news/pm-reviews-bengal-chinakuri-mine-rescue-five-bodies-brought-to-surface-126121800199_1.html"
-        },
-        {
-          "headline": "Supreme Court sends Congress's Pawan Khera to trial over Modi remark",
-          "summary": "The court refused today to drop the charges over his 2023 comment about the Prime Minister's name. It told the Lucknow court to finish the trial within eight months. Khera says it was a slip of the tongue and has apologised.",
-          "whyItMatters": "A senior opposition spokesman now faces a criminal trial on a fixed timetable.",
-          "category": "india",
-          "sourceUrl": "https://www.deccanherald.com/india/no-reprieve-for-pawan-khera-supreme-court-orders-trial-over-remarks-on-pm-modi-4259009"
-        },
-        {
-          "headline": "Delhi voters have until 31 December to submit roll forms",
-          "summary": "The Supreme Court extended the deadline on Wednesday and said paper forms must be available at every booth-level office. Claims and objections are to be decided by 15 January, and the final roll is due on 31 January.",
-          "whyItMatters": "Anyone registered in Delhi who was left off the revised roll has less than two weeks to act.",
-          "category": "india",
-          "sourceUrl": "https://business-standard.com/amp/india-news/sc-extends-deadline-for-delhi-sir-enumeration-form-submission-to-dec-31-126121601350_1.html"
-        },
-        {
-          "headline": "No new UK immigration rule or fee changes found this morning",
-          "summary": "HC 791 of 10 December is still the latest rule change on GOV.UK, in a copy of the page saved at 18:58 GMT on Thursday. The fees page still shows the rates in force since 8 April 2026.",
-          "whyItMatters": "Already confirmed: the standard Skilled Worker wait for settlement rises from five to 10 years on 27 January 2027. Some workers keep a one-off five-year route, and are generally expected to apply within 28 days of completing the five years.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-        },
-        {
-          "headline": "India and Sri Lanka play their ODI decider tomorrow",
-          "summary": "The third one-day international starts at 08:30 GMT (14:00 IST) on Saturday in Ahmedabad, with the series level at 1-1. India won the second by 96 runs after Rohit Sharma made 179.",
-          "whyItMatters": "The teams then play three T20s, starting in Rajkot on Tuesday.",
-          "category": "sport",
-          "sourceUrl": "https://www.bcci.tv/matches/1297d057-4e14-4fc6-a1f1-236cd5a81649/india-vs-sri-lanka"
-        },
-        {
-          "headline": "England resume on 342-9 in Johannesburg this morning",
-          "summary": "Ollie Robinson (23) and last man Sonny Baker (1) are the not-out batters on day two of the first Test. Anrich Nortje took six wickets as South Africa fought back after Ben Duckett and Emilio Gay put on 173 for the first wicket.",
-          "whyItMatters": "South Africa need one more wicket, so their reply could start early today.",
-          "category": "sport",
-          "sourceUrl": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-1st-test-213800380.html"
-        },
-        {
-          "headline": "Everton win 4-0 at Fleetwood and draw Manchester City",
-          "summary": "Thierno Barry scored twice, with James Tarkowski and Tyrique George getting the others. Everton host the first leg of their Carabao Cup semi-final. Liverpool play Crystal Palace in the other.",
-          "whyItMatters": "It is Everton's first semi-final in 10 years. The ties are in the weeks starting 11 January and 1 February.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four"
-        },
-        {
-          "headline": "Brighton reach the Conference League last 16 and Hearts make the play-offs",
-          "summary": "Brighton drew 1-1 at Panathinaikos and finished sixth, so they skip the February play-offs. Hearts won 2-0 at Pafos and took the final play-off place on goals scored.",
-          "whyItMatters": "The play-off draw is on 15 January, with the matches on 18 and 25 February.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.skysports.com/football/news/13624900/panathinaikos-1-1-brighton-seagulls-progress-to-conference-league-last-16-after-draw"
-        },
-        {
-          "headline": "Ariane 6 launch result not yet confirmed",
-          "summary": "The rocket was due to lift off from French Guiana at 00:36 GMT with Europe's Metop-SGB1 weather satellite. One site's headline says the satellite was deployed, but we could not open that report or find a statement from Arianespace, ESA or EUMETSAT.",
-          "whyItMatters": "The satellite is meant to join the first of its generation, launched in 2025, and improve European weather forecasts.",
-          "category": "space",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
-        },
-        {
-          "headline": "ISRO completes two parachute tests for Gaganyaan",
-          "summary": "ISRO tested a new main parachute design on Tuesday. On Wednesday the Indian Air Force dropped the crew module's recovery parachute system from an IL-76 aircraft, and called the test a success.",
-          "whyItMatters": "The parachutes slow the crew capsule before it lands. The first uncrewed Gaganyaan flight has slipped to early 2027.",
-          "category": "space",
-          "sourceUrl": "https://thenewsmill.com/2026/12/gaganyaan-crew-module-parachute-system-tested-in-iaf-airdrop/"
-        },
-        {
-          "headline": "Wall Street surges as Nvidia gains about 12%",
-          "summary": "Thursday close, 16:00 ET (21:00 GMT): S&P 500 7,196.60 (+3.19%), Dow 48,973.79 (+2.21%), Nasdaq Composite 24,420.18 (+4.14%). Commerce Secretary Howard Lutnick's Senate testimony on chip exports reassured investors, and new jobless claims fell to 181,000.",
-          "whyItMatters": "It was the S&P 500's second-best day of the year, and all 11 of its sectors rose.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://leprivatebanker.com/2026/12/17/nasdaq-closes-4-1-higher-and-sp-500-3-2-as-all-11-sectors-gain-and-the-vix-plunges-14-to-20-33/"
-        },
-        {
-          "headline": "Micron falls after hours despite record results",
-          "summary": "The memory chip maker reported quarterly revenue of $63.6bn and forecast about $68bn for the next one. Its shares still fell by roughly 5% to 7% in late trading.",
-          "whyItMatters": "Nasdaq futures were down 0.9% this morning, so some of Thursday's gains may be given back.",
-          "category": "markets",
-          "badge": "update",
-          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html"
-        },
-        {
-          "headline": "Sensex and Nifty edge higher in choppy trading (LIVE)",
-          "summary": "Still trading, as of 12:00 IST (06:30 GMT) today: Sensex 83,728.23 (+0.17%) and Nifty 50 25,728.85 (+0.27%). Metal, IT and state-owned bank shares are up, while consumer goods and car shares are down.",
-          "whyItMatters": "The US rally is helping technology shares, but investors are weighing high energy prices. The market closes at 10:00 GMT.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-        },
-        {
-          "headline": "Japan raises interest rates to 1.5%, a 31-year high",
-          "summary": "The Bank of Japan raised its rate by a quarter point today, as expected, with two members voting to hold. The yen was little changed at about 161 to the dollar. In morning trading the Nikkei was up 1.2% at 60,487.55.",
-          "whyItMatters": "Investors want to hear from Governor Kazuo Ueda how far rates could rise in 2027.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.businessday.co.za/markets/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/"
-        },
-        {
-          "headline": "FTSE 100 reopens at 08:00 after ending its losing run",
-          "summary": "Thursday close, 16:30 GMT: FTSE 100 10,596.25 (+0.95%), its first rise in six sessions. The Bank of England's decision to hold rates at 4%, the technology rally and higher commodity prices all helped.",
-          "whyItMatters": "Today brings the first full reaction to the late surge on Wall Street.",
-          "category": "markets",
-          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-95-prozent-higher-after-surprise-boe-hold/70683510"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-17",
-      "generatedAt": "2026-12-17T18:51:18Z",
-      "title": "Evening Briefing · 17 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/BNDAgdZNcVWEhMHhtxu4Yf",
-      "headlines": [
-        "Bank of England holds rates at 4% in a surprise 5-4 vote",
-        "Burnham opens the door to rejoining the EU in his 10-year plan",
-        "US House overrides Trump's veto of the Epstein files bill, 415-5",
-        "At least eight oil tankers hit in a day across the Middle East",
-        "Bengal mine toll rises to 36 as India orders checks on every mine"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 4
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 3
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 3
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 1
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "US House overrides Trump's veto of the Epstein files bill, 415-5",
-          "summary": "The House voted on Thursday morning to overturn the veto, with five Republicans against. The Senate has agreed to hold its own vote no later than Friday, and the newest reports we could open, from about 17:25 GMT, gave no result.",
-          "whyItMatters": "If two-thirds of voting senators agree, it would be the first override of Trump's second term. The law would let Epstein's victims and state attorneys general sue to force out withheld files.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://gvwire.com/2026/12/17/senate-sets-friday-deadline-for-vote-to-override-trumps-epstein-files-veto/"
-        },
-        {
-          "headline": "At least eight oil tankers hit in a day across the Middle East",
-          "summary": "Maritime security sources say at least eight tankers were struck in 24 hours, off Iraq and the UAE, in the Strait of Hormuz and in the Gulf of Aden. Iran's Revolutionary Guards navy said four tankers were on fire in Hormuz. Djibouti now says seven people are missing from the Lilac, up from four this morning.",
-          "whyItMatters": "The sources call it the most in one day since the war began in February. Brent crude was up 3.4% at $88.99 a barrel at about 15:00 GMT. Iran has not answered questions about the other attacks.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.newarab.com/news/iran-hits-least-eight-oil-tankers-single-day"
-        },
-        {
-          "headline": "UN extends its Golan mission after four peacekeepers are killed",
-          "summary": "The Security Council voted unanimously on Thursday to renew the UN force in the Golan Heights for six months. On Wednesday an Israeli shell killed four Nepalese peacekeepers there. Israel says the shell hit the base by mistake and has opened an inquiry.",
-          "whyItMatters": "The mission was due to end on 31 December. Syria's envoy rejected Israel's account, saying its actions in the south are policy and not error.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
-        },
-        {
-          "headline": "EU leaders back Zelensky after Trump's criticism",
-          "summary": "The EU and Ukraine signed an agreement on linking their defence industries and opened new parts of Ukraine's membership talks in Brussels on Thursday. Leaders also discussed about €45bn in extra funding for next year.",
-          "whyItMatters": "Trump said at this week's G20 that he believes Putin wants peace but doubts Zelensky does. The leaders' show of support came two days later.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.click2houston.com/business/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
-        },
-        {
-          "headline": "Bank of England holds rates at 4% in a surprise 5-4 vote",
-          "summary": "Markets had put the chance of a rise to 4.25% at about 75% to 80%. Governor Andrew Bailey was among the five who voted to hold. The Bank now expects inflation to reach about 4% by the middle of next year, a lower peak than it forecast in November.",
-          "whyItMatters": "Tracker mortgage payments will not go up for now. The Bank says a rise is still possible at its next meeting, on 4 February. The European Central Bank did raise its rate today, to 2.75%.",
-          "category": "uk",
-          "badge": "update",
-          "sourceUrl": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
-        },
-        {
-          "headline": "Burnham opens the door to rejoining the EU in his 10-year plan",
-          "summary": "The plan sets out four options for relations with the EU, from today's arrangements to full membership, and names no favourite. The government will consult, then choose before the next general election. The plan would also replace the House of Lords with a smaller elected senate and put £60bn into council homes, including £20bn taken from carbon capture.",
-          "whyItMatters": "Burnham has said rejoining would need a referendum. Kemi Badenoch called the plan a “Christmas wish list” that means higher taxes, while Ed Davey and Nigel Farage said it lacks urgency. Detailed funding is due in a 2027 spending review.",
-          "category": "uk",
-          "badge": "proposal",
-          "sourceUrl": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
-        },
-        {
-          "headline": "Smartphones for under-11s: guidance for parents, not a ban",
-          "summary": "This morning's briefing carried a report that primary-age children would be banned from owning smartphones. The published plan instead promises a consultation on guidance that they should not own one. Burnham said: “It's more guidance.”",
-          "whyItMatters": "Nothing becomes illegal for parents. The separate social media ban for under-16s is still due to be enforced from May.",
-          "category": "uk",
-          "badge": "proposal",
-          "sourceUrl": "https://uk.news.yahoo.com/uk-children-under-11-could-150215641.html"
-        },
-        {
-          "headline": "Bengal mine toll rises to 36 as India orders checks on every mine",
-          "summary": "Rescuers located 18 more bodies at the Chinakuri colliery on Thursday, taking the toll from 18 to 36. Of 57 miners believed trapped, about 21 are still inside. Coal minister G Kishan Reddy said every mine in India will have a safety audit.",
-          "whyItMatters": "Experts say the chances of finding survivors are low because of carbon monoxide. Three people have been arrested, and two officials of the mine's private operator are being sought.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/india-news/chinakuri-mine-death-toll-rises-to-33-experts-flag-low-survival-chances-126121701299_1.html"
-        },
-        {
-          "headline": "Maharashtra voters get until 31 December to return roll forms",
-          "summary": "The Election Commission told the Supreme Court it has extended the state's voter roll revision and could extend it again if needed. Petitioners say about 2.07 crore voters, roughly a quarter of the total, are marked as absent, moved, dead or duplicate.",
-          "whyItMatters": "They say only about 71,000 of those people have applied to be put back. The final roll is due around 1 February.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.business-standard.com/india-news/eci-open-to-extending-maharashtra-sir-deadline-amid-voter-deletion-fears-126121701180_1.html"
-        },
-        {
-          "headline": "Supreme Court to examine six Tamil Nadu MLAs' resignations",
-          "summary": "The court sent notices to the assembly Speaker and six MLAs who were elected for the AIADMK in April and later joined Chief Minister Vijay's TVK. The AIADMK is challenging a High Court ruling that their resignations were valid. Replies are due within three weeks.",
-          "whyItMatters": "The case tests how far a Speaker's acceptance of resignations can be challenged when MLAs change party.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.deccanherald.com/india/supreme-court-issues-notices-to-tamil-nadu-speaker-six-mlas-on-plea-challenging-acceptance-of-their-resignations-4257666"
-        },
-        {
-          "headline": "No new UK immigration rule changes found today",
-          "summary": "GOV.UK still shows HC 791 of 10 December as the latest rule change. We read copies of its pages saved at 07:59 GMT today and 11:23 GMT on Wednesday, so anything published later today would not show. We did not check the fees page this evening.",
-          "whyItMatters": "Confirmed and unchanged: from 27 January 2027 the standard Skilled Worker wait for settlement is 10 years. Five years still applies to people paid at least £50,271, to some public service jobs and to some workers with transitional protection. Most people using the five-year route are expected to apply within 28 days of reaching five years, or before their visa ends if that is later.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
-        },
-        {
-          "headline": "England slide from 244-2 to 342-9 in Johannesburg",
-          "summary": "Ben Duckett made 94, Emilio Gay 84 and Asa Tribe 56 after England chose to bat in the first Test. Anrich Nortje then led South Africa's fightback, finishing the day with 6 for 75. Joe Root made 19 and Harry Brook fell to the very next ball.",
-          "whyItMatters": "England were well placed at tea, but South Africa have pulled the match back towards level. Play resumes at 08:00 GMT on Friday.",
-          "category": "sport",
-          "badge": "update",
-          "sourceUrl": "https://www.espn.co.uk/cricket/series/19430/scorecard/1525671/south-africa-vs-england-1st-test-24198"
-        },
-        {
-          "headline": "Fleetwood host Everton tonight for the last semi-final place",
-          "summary": "The Carabao Cup quarter-final starts at 20:00 GMT on ITV1. Brighton play at Panathinaikos and Hearts at Pafos, also listed for 20:00, in the last round of Conference League group matches. None had started when this briefing was written.",
-          "whyItMatters": "Fleetwood or Everton will join Manchester City, Liverpool and Crystal Palace in the semi-finals.",
-          "category": "sport",
-          "sourceUrl": "https://www.footballwebpages.co.uk/20261217"
-        },
-        {
-          "headline": "Ariane 6 is still due to launch at 00:36 GMT tonight",
-          "summary": "We found no notice of a delay to the Metop-SGB1 weather satellite launch from French Guiana, though the Arianespace page we read was saved at 06:51 GMT. The satellite should separate a little over an hour after lift-off. We found no new ISRO announcement today.",
-          "whyItMatters": "It is the 11th Ariane 6 flight, and the satellite will feed European weather forecasts.",
-          "category": "space",
-          "sourceUrl": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
-        },
-        {
-          "headline": "FTSE 100 rises 0.95% to end a five-day losing run",
-          "summary": "Thursday close, 16:30 GMT: FTSE 100 10,596.25, up 99.64 points (+0.95%). The Bank of England's surprise hold, a global technology rally and higher commodity prices all helped. Barclays rose 3.7%, Antofagasta 3.4% and Glencore 2.4%.",
-          "whyItMatters": "The gain recovers almost all of Wednesday's 108-point fall.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-95-prozent-higher-after-surprise-boe-hold/70683510"
-        },
-        {
-          "headline": "Sensex and Nifty end flat as IT shares fall",
-          "summary": "Thursday close, 15:30 IST (10:00 GMT): Sensex 83,586.55 (+0.06%) and Nifty 50 25,660.25 (-0.03%). IT shares fell about 2%, with TCS and Infosys among the biggest losers. Drug makers rose 1.4%, which offset much of the damage.",
-          "whyItMatters": "Both indices recovered from their lowest levels since 23 November. Dearer oil and worries about high US interest rates held them back.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
-        },
-        {
-          "headline": "Wall Street surges as Nvidia jumps about 10% (LIVE)",
-          "summary": "Still trading, as of 12:31 ET (17:31 GMT): S&P 500 7,166.28 (+2.8%), Dow +1.9%, Nasdaq Composite +3.7%. Commerce Secretary Howard Lutnick's Senate testimony on chip exports reassured investors. New jobless claims also fell to 181,000, fewer than expected.",
-          "whyItMatters": "The rally faces a test tonight, when Micron reports results after the close. The 10-year Treasury yield was up at 4.97% in early trading, which can weigh on shares.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-17"
         }
       ]
     }

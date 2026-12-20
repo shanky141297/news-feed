@@ -1,7 +1,196 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T06:52:10Z",
+  "lastUpdated": "2026-12-17T18:51:18Z",
   "entries": [
+    {
+      "id": "2026-12-17-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T18:51:18Z",
+      "title": "Evening Briefing · 17 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/BNDAgdZNcVWEhMHhtxu4Yf",
+      "headlines": [
+        "Bank of England holds rates at 4% in a surprise 5-4 vote",
+        "Burnham opens the door to rejoining the EU in his 10-year plan",
+        "US House overrides Trump's veto of the Epstein files bill, 415-5",
+        "At least eight oil tankers hit in a day across the Middle East",
+        "Bengal mine toll rises to 36 as India orders checks on every mine"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 3
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "US House overrides Trump's veto of the Epstein files bill, 415-5",
+          "summary": "The House voted on Thursday morning to overturn the veto, with five Republicans against. The Senate has agreed to hold its own vote no later than Friday, and the newest reports we could open, from about 17:25 GMT, gave no result.",
+          "whyItMatters": "If two-thirds of voting senators agree, it would be the first override of Trump's second term. The law would let Epstein's victims and state attorneys general sue to force out withheld files.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gvwire.com/2026/12/17/senate-sets-friday-deadline-for-vote-to-override-trumps-epstein-files-veto/"
+        },
+        {
+          "headline": "At least eight oil tankers hit in a day across the Middle East",
+          "summary": "Maritime security sources say at least eight tankers were struck in 24 hours, off Iraq and the UAE, in the Strait of Hormuz and in the Gulf of Aden. Iran's Revolutionary Guards navy said four tankers were on fire in Hormuz. Djibouti now says seven people are missing from the Lilac, up from four this morning.",
+          "whyItMatters": "The sources call it the most in one day since the war began in February. Brent crude was up 3.4% at $88.99 a barrel at about 15:00 GMT. Iran has not answered questions about the other attacks.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.newarab.com/news/iran-hits-least-eight-oil-tankers-single-day"
+        },
+        {
+          "headline": "UN extends its Golan mission after four peacekeepers are killed",
+          "summary": "The Security Council voted unanimously on Thursday to renew the UN force in the Golan Heights for six months. On Wednesday an Israeli shell killed four Nepalese peacekeepers there. Israel says the shell hit the base by mistake and has opened an inquiry.",
+          "whyItMatters": "The mission was due to end on 31 December. Syria's envoy rejected Israel's account, saying its actions in the south are policy and not error.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+        },
+        {
+          "headline": "EU leaders back Zelensky after Trump's criticism",
+          "summary": "The EU and Ukraine signed an agreement on linking their defence industries and opened new parts of Ukraine's membership talks in Brussels on Thursday. Leaders also discussed about €45bn in extra funding for next year.",
+          "whyItMatters": "Trump said at this week's G20 that he believes Putin wants peace but doubts Zelensky does. The leaders' show of support came two days later.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.click2houston.com/business/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
+        },
+        {
+          "headline": "Bank of England holds rates at 4% in a surprise 5-4 vote",
+          "summary": "Markets had put the chance of a rise to 4.25% at about 75% to 80%. Governor Andrew Bailey was among the five who voted to hold. The Bank now expects inflation to reach about 4% by the middle of next year, a lower peak than it forecast in November.",
+          "whyItMatters": "Tracker mortgage payments will not go up for now. The Bank says a rise is still possible at its next meeting, on 4 February. The European Central Bank did raise its rate today, to 2.75%.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+        },
+        {
+          "headline": "Burnham opens the door to rejoining the EU in his 10-year plan",
+          "summary": "The plan sets out four options for relations with the EU, from today's arrangements to full membership, and names no favourite. The government will consult, then choose before the next general election. The plan would also replace the House of Lords with a smaller elected senate and put £60bn into council homes, including £20bn taken from carbon capture.",
+          "whyItMatters": "Burnham has said rejoining would need a referendum. Kemi Badenoch called the plan a “Christmas wish list” that means higher taxes, while Ed Davey and Nigel Farage said it lacks urgency. Detailed funding is due in a 2027 spending review.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+        },
+        {
+          "headline": "Smartphones for under-11s: guidance for parents, not a ban",
+          "summary": "This morning's briefing carried a report that primary-age children would be banned from owning smartphones. The published plan instead promises a consultation on guidance that they should not own one. Burnham said: “It's more guidance.”",
+          "whyItMatters": "Nothing becomes illegal for parents. The separate social media ban for under-16s is still due to be enforced from May.",
+          "category": "uk",
+          "badge": "proposal",
+          "sourceUrl": "https://uk.news.yahoo.com/uk-children-under-11-could-150215641.html"
+        },
+        {
+          "headline": "Bengal mine toll rises to 36 as India orders checks on every mine",
+          "summary": "Rescuers located 18 more bodies at the Chinakuri colliery on Thursday, taking the toll from 18 to 36. Of 57 miners believed trapped, about 21 are still inside. Coal minister G Kishan Reddy said every mine in India will have a safety audit.",
+          "whyItMatters": "Experts say the chances of finding survivors are low because of carbon monoxide. Three people have been arrested, and two officials of the mine's private operator are being sought.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/india-news/chinakuri-mine-death-toll-rises-to-33-experts-flag-low-survival-chances-126121701299_1.html"
+        },
+        {
+          "headline": "Maharashtra voters get until 31 December to return roll forms",
+          "summary": "The Election Commission told the Supreme Court it has extended the state's voter roll revision and could extend it again if needed. Petitioners say about 2.07 crore voters, roughly a quarter of the total, are marked as absent, moved, dead or duplicate.",
+          "whyItMatters": "They say only about 71,000 of those people have applied to be put back. The final roll is due around 1 February.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/india-news/eci-open-to-extending-maharashtra-sir-deadline-amid-voter-deletion-fears-126121701180_1.html"
+        },
+        {
+          "headline": "Supreme Court to examine six Tamil Nadu MLAs' resignations",
+          "summary": "The court sent notices to the assembly Speaker and six MLAs who were elected for the AIADMK in April and later joined Chief Minister Vijay's TVK. The AIADMK is challenging a High Court ruling that their resignations were valid. Replies are due within three weeks.",
+          "whyItMatters": "The case tests how far a Speaker's acceptance of resignations can be challenged when MLAs change party.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.deccanherald.com/india/supreme-court-issues-notices-to-tamil-nadu-speaker-six-mlas-on-plea-challenging-acceptance-of-their-resignations-4257666"
+        },
+        {
+          "headline": "No new UK immigration rule changes found today",
+          "summary": "GOV.UK still shows HC 791 of 10 December as the latest rule change. We read copies of its pages saved at 07:59 GMT today and 11:23 GMT on Wednesday, so anything published later today would not show. We did not check the fees page this evening.",
+          "whyItMatters": "Confirmed and unchanged: from 27 January 2027 the standard Skilled Worker wait for settlement is 10 years. Five years still applies to people paid at least £50,271, to some public service jobs and to some workers with transitional protection. Most people using the five-year route are expected to apply within 28 days of reaching five years, or before their visa ends if that is later.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "headline": "England slide from 244-2 to 342-9 in Johannesburg",
+          "summary": "Ben Duckett made 94, Emilio Gay 84 and Asa Tribe 56 after England chose to bat in the first Test. Anrich Nortje then led South Africa's fightback, finishing the day with 6 for 75. Joe Root made 19 and Harry Brook fell to the very next ball.",
+          "whyItMatters": "England were well placed at tea, but South Africa have pulled the match back towards level. Play resumes at 08:00 GMT on Friday.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.espn.co.uk/cricket/series/19430/scorecard/1525671/south-africa-vs-england-1st-test-24198"
+        },
+        {
+          "headline": "Fleetwood host Everton tonight for the last semi-final place",
+          "summary": "The Carabao Cup quarter-final starts at 20:00 GMT on ITV1. Brighton play at Panathinaikos and Hearts at Pafos, also listed for 20:00, in the last round of Conference League group matches. None had started when this briefing was written.",
+          "whyItMatters": "Fleetwood or Everton will join Manchester City, Liverpool and Crystal Palace in the semi-finals.",
+          "category": "sport",
+          "sourceUrl": "https://www.footballwebpages.co.uk/20261217"
+        },
+        {
+          "headline": "Ariane 6 is still due to launch at 00:36 GMT tonight",
+          "summary": "We found no notice of a delay to the Metop-SGB1 weather satellite launch from French Guiana, though the Arianespace page we read was saved at 06:51 GMT. The satellite should separate a little over an hour after lift-off. We found no new ISRO announcement today.",
+          "whyItMatters": "It is the 11th Ariane 6 flight, and the satellite will feed European weather forecasts.",
+          "category": "space",
+          "sourceUrl": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
+        },
+        {
+          "headline": "FTSE 100 rises 0.95% to end a five-day losing run",
+          "summary": "Thursday close, 16:30 GMT: FTSE 100 10,596.25, up 99.64 points (+0.95%). The Bank of England's surprise hold, a global technology rally and higher commodity prices all helped. Barclays rose 3.7%, Antofagasta 3.4% and Glencore 2.4%.",
+          "whyItMatters": "The gain recovers almost all of Wednesday's 108-point fall.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-95-prozent-higher-after-surprise-boe-hold/70683510"
+        },
+        {
+          "headline": "Sensex and Nifty end flat as IT shares fall",
+          "summary": "Thursday close, 15:30 IST (10:00 GMT): Sensex 83,586.55 (+0.06%) and Nifty 50 25,660.25 (-0.03%). IT shares fell about 2%, with TCS and Infosys among the biggest losers. Drug makers rose 1.4%, which offset much of the damage.",
+          "whyItMatters": "Both indices recovered from their lowest levels since 23 November. Dearer oil and worries about high US interest rates held them back.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+        },
+        {
+          "headline": "Wall Street surges as Nvidia jumps about 10% (LIVE)",
+          "summary": "Still trading, as of 12:31 ET (17:31 GMT): S&P 500 7,166.28 (+2.8%), Dow +1.9%, Nasdaq Composite +3.7%. Commerce Secretary Howard Lutnick's Senate testimony on chip exports reassured investors. New jobless claims also fell to 181,000, fewer than expected.",
+          "whyItMatters": "The rally faces a test tonight, when Micron reports results after the close. The 10-year Treasury yield was up at 4.97% in early trading, which can weigh on shares.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-morning",
       "type": "briefing",
