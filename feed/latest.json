@@ -1,7 +1,202 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-21T06:52:04Z",
+  "lastUpdated": "2026-12-21T18:50:31Z",
   "entries": [
+    {
+      "id": "2026-12-21-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T18:50:31Z",
+      "title": "Evening Briefing · 21 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/DGxTCdog3Y75XToAG5Foyr",
+      "headlines": [
+        "One worker is killed as the Houthis hit a Saudi port",
+        "Burnham says those who briefed against the King could be sacked",
+        "India's Parliament closes early on its first day after protests",
+        "FTSE 100 closes up 0.6% as Indian shares fall",
+        "Starship is due to try again at 21:00 GMT tonight"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 4
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "One worker is killed and two are injured in the Houthi attack on Jazan port",
+          "summary": "This morning's briefing had no casualties. A Saudi official now says a Filipino worker died when a jetty was hit on Sunday, and that the port is still operating. The Houthis say 146 Saudi airstrikes across Yemen in 24 hours killed at least nine people, which has not been independently verified.",
+          "whyItMatters": "Both sides are now hitting ports and energy sites, which adds to the risk for oil supplies. The Houthis called their attacks retaliation for Saudi strikes on ships at Yemen's Ras Isa terminal.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://eaworldview.com/2026/12/us-war-on-iran-houthis-saudi-port/"
+        },
+        {
+          "headline": "A drone strike near a displacement camp in Sudan kills at least 43 people",
+          "summary": "The strike, reported today, hit a market and a nearby football field in Nyala, in Darfur. Ten children were among the dead and more than 150 people were wounded. The Sudanese rights group Emergency Lawyers blames the army, and Doctors Without Borders has condemned the attack.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/"
+        },
+        {
+          "headline": "Trains start crossing the Crimea bridge again, but long-distance passengers go by ferry",
+          "summary": "Russian-appointed officials say commuter trains resumed today after Sunday's attack. Ukraine says it hit the bridge more than 20 times, which the news agency AP could not verify. In Zaporizhzhia, the regional governor says Russian attacks killed six people and wounded 17 in 24 hours.",
+          "whyItMatters": "The attacks continue three days before a truce agreed for 24 to 26 December. The Kremlin expects three-way peace talks to resume after New Year's Day.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says"
+        },
+        {
+          "headline": "Macron arrives in Lebanon to spend Christmas with French peacekeepers",
+          "summary": "The visit was unconfirmed this morning. He flew to the French battalion's base at Deir Kifa in the south, where he is due to stay the night. On Tuesday he is to meet local mayors and Lebanon's president, Joseph Aoun.",
+          "whyItMatters": "The UN force's mandate ends on 31 December, and its troops are due to leave during 2027. About 700 of them are French.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/"
+        },
+        {
+          "headline": "Burnham says those who briefed against the King could be sacked",
+          "summary": "The Prime Minister said in east London today that he had assured the Palace the comments did not represent his government. An investigation is under way to find who was responsible. He called the Palace's concerns about his plan legitimate, and said he wanted to keep the House of Lords' strengths in any replacement.",
+          "whyItMatters": "The King's role has become part of the argument over replacing the Lords with an elected senate. That is still only a proposal.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://uk.news.yahoo.com/uks-burnham-says-reassured-palace-130745122.html"
+        },
+        {
+          "headline": "Shops report an unexpected fall in sales in the run-up to Christmas",
+          "summary": "The CBI's monthly retail balance fell to -16 in December from +9 in November, when economists had expected +8. Retailers expect January to be weaker still, at -35.",
+          "whyItMatters": "The balance is the share of shops reporting higher sales than a year ago minus the share reporting lower ones. It is an early sign of weak consumer spending.",
+          "category": "uk",
+          "sourceUrl": "https://www.rttnews.com/3724682/uk-retail-sales-fall-unexpectedly-cbi.aspx"
+        },
+        {
+          "headline": "Operating theatre staff in Greater Manchester begin a 48-hour strike",
+          "summary": "Unison members at the Northern Care Alliance NHS trust are striking today and tomorrow over pay for extra shifts. The trust says about 5,000 patients will have had operations cancelled or disrupted by the end of December's strikes.",
+          "whyItMatters": "Another strike is planned for 29 to 31 December. The trust says further disruption could put 145 cancer patients at risk.",
+          "category": "uk",
+          "sourceUrl": "https://www.yahoo.com/news/world/articles/hospital-staff-strike-extra-shifts-175534142.html"
+        },
+        {
+          "headline": "The Met Office rules out a white Christmas and expects an unusually mild day",
+          "summary": "Forecaster Tom Morgan said on Sunday that he was confident there would be no white Christmas. The UK's Christmas Day record of 15.6C, set in Devon in 1920, could be broken.",
+          "category": "uk",
+          "sourceUrl": "https://uk.news.yahoo.com/met-office-confident-issues-christmas-151844480.html"
+        },
+        {
+          "headline": "Parliament closes early on its first day after protests over tribal rights and voter lists",
+          "summary": "Both Houses were adjourned for the day after repeated breaks, the Lok Sabha at 15:31 IST (10:01 GMT). Congress members walked out of the Rajya Sabha when its chairman refused a debate on tribal rights. Finance Minister Nirmala Sitharaman still introduced three GST amendment bills in the Lok Sabha.",
+          "whyItMatters": "The session has only seven sittings, ending on 30 December. A bill to extend special legal provisions for Delhi until the end of 2030 was also presented, because the current law expires on 31 December.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.tribuneindia.com/live-blog/delhi/parliament-winter-session-live-sir-tribal-rights-price-rise-top-oppositions-agenda/"
+        },
+        {
+          "headline": "Bengal mine: surface drilling has not started, and a seventh person is arrested",
+          "summary": "This morning's briefing said drilling had begun, but The Week reported this evening that teams are still waiting for clearance. Pumping out the floodwater was due to begin tonight. Families of missing miners clashed with police today.",
+          "whyItMatters": "The Week counts 42 dead: 36 bodies recovered and six in flooded sections. It also reported today that 50 bodies had been located, the figure the operator gave Reuters on Saturday, so the toll is still unclear.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.theweek.in/news/india/2026/12/21/chinakuri-mine-explosions-rescue-update.html"
+        },
+        {
+          "headline": "Forty Indian sailors are safe after attacks on two tankers",
+          "summary": "Shipping Minister Sarbananda Sonowal said a drone hit the tanker SHT2, with 21 Indian crew, near Khor Al Zubair in Iraq on Sunday. The gas carrier Ruha Gas, with 19, was hit on Saturday at Ras Isa in the Red Sea.",
+          "whyItMatters": "Indians make up a large share of the world's merchant sailors, so attacks on shipping often put them at risk.",
+          "category": "india",
+          "sourceUrl": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+        },
+        {
+          "headline": "No new UK immigration rule changes today",
+          "summary": "HC 791 of 10 December is still the newest entry on GOV.UK's list of rule changes, in a copy of the page saved at 11:20 GMT today. We did not recheck fees.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Chelsea v Aston Villa kicks off at 20:00 GMT",
+          "summary": "Official line-ups were not out when we checked. João Pedro is expected to be in Chelsea's squad after about two months out, but previews do not expect him to start. Reece James is injured for Chelsea, and Leon Goretzka is out for Villa.",
+          "category": "sport",
+          "sourceUrl": "https://athlonsports.com/soccer/chelsea-vs-aston-villa-lineups-confirmed-team-news"
+        },
+        {
+          "headline": "Ipswich sack Gary O'Neil after the 4-0 defeat at Brighton",
+          "summary": "Vitor Pereira and Carlos Corberán have been linked with the job, but no replacement has been announced. Separately, Tottenham have reportedly agreed to sell Richarlison to Trabzonspor for €10m plus up to €2m, if he accepts the move.",
+          "category": "sport",
+          "sourceUrl": "https://dave.sport/news/premier-league-news-today-21-december-2026/"
+        },
+        {
+          "headline": "India v Sri Lanka: the first T20 starts at 13:30 GMT tomorrow in Rajkot",
+          "summary": "Shreyas Iyer captains India, and Vaibhav Sooryavanshi is in the squad. Sanju Samson has been left out. Kusal Mendis leads Sri Lanka.",
+          "whyItMatters": "India have won 22 of the 34 T20 internationals between the teams, but they lost their last two in the format.",
+          "category": "sport",
+          "sourceUrl": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming"
+        },
+        {
+          "headline": "Starship is due to try again at 21:00 GMT, with Tuesday as the last backup this year",
+          "summary": "The window lasts 75 minutes, and SpaceX was aiming for about 21:10 GMT. It says the weather is much better than on Sunday, when a fuel leak at the pad stopped the launch. We found no newer report on whether tonight's attempt is still on.",
+          "whyItMatters": "If it misses tonight and Tuesday, the next attempt is on 4 January. SpaceX hopes to catch the booster soon after launch and the ship about 22 hours later.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
+        },
+        {
+          "headline": "UK: defence and oil shares lift the FTSE 100",
+          "summary": "Close, 16:30 GMT: FTSE 100 10,753.45, up 68.61 points (+0.64%). BAE Systems rose 5.3%, BP 2.1% and Shell 1.6%. Imperial Brands fell 4.7% after rejecting a fourth takeover bid.",
+          "whyItMatters": "Attacks on tankers and Saudi energy sites helped oil companies. Brent crude was $89.85 a barrel late in the London afternoon, slightly below Friday's $90.36.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://britbrief.co.uk/business/markets/ftse-100-ends-higher-on-defence-and-oil-stock-gains.html"
+        },
+        {
+          "headline": "India: state-owned banks, drug makers and Adani pull shares down",
+          "summary": "Close, 15:30 IST (10:00 GMT): Nifty 50 25,562.55, down 166 points (-0.65%), and Sensex 83,277.82, down 376.58 points (-0.45%). The state-owned bank index fell more than 4% and Adani Enterprises about 5%.",
+          "whyItMatters": "Brent near $90 is a worry because India imports most of its oil. State-owned banks also fell on reports that a higher foreign ownership limit may be delayed.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-december-21-2026-nifty-sensex-decline-as-psu-banks-pharma-stocks-drag"
+        },
+        {
+          "headline": "US: Wall Street gives back most of its early gains",
+          "summary": "Still trading, around 12:20 ET (17:20 GMT): S&P 500 7,325.90 (+0.34%), Dow 49,696.31 (+0.25%), Nasdaq Composite 24,916.41 (+0.11%). Alphabet rose about 3% after launching a new AI model. Anthropic, which makes the AI that writes this briefing, fell about 8% on its first day in the Nasdaq-100.",
+          "whyItMatters": "The 10-year US government bond yield is back above 5%, which raises borrowing costs. On Sunday the Senate voted for tighter limits on chip exports to China, and the bill now goes to the House.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-morning",
       "type": "briefing",
