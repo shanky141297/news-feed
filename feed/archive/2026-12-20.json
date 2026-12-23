@@ -1,7 +1,215 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-20T06:53:49Z",
+  "lastUpdated": "2026-12-20T18:53:19Z",
   "entries": [
+    {
+      "id": "2026-12-20-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T18:53:19Z",
+      "title": "Evening Briefing · 20 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/LErWcaujPoEWt42dqqKMDt",
+      "headlines": [
+        "Bengal mine blast toll rises to 50, with eight miners still missing",
+        "Shooting near a huge Hezbollah rally in Beirut leaves at least one dead",
+        "Conservatives and Reform press No 10 over briefings against the King",
+        "Trains on the Crimea bridge stop again after a Ukrainian attack",
+        "England win the first Test by 218 runs, and Arsenal go six points clear"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 4
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Shooting near a huge Hezbollah rally in Beirut leaves at least one dead",
+          "summary": "Shots were fired as the rally ended this afternoon, near a mostly Sunni area. Security officials reported one person killed and three injured, while later headlines from RTÉ and The Jerusalem Post say two were killed. Lebanese broadcaster LBCI says the army has arrested the suspected shooter.",
+          "whyItMatters": "This was the biggest rally yet against the government's moves to outlaw Hezbollah's activities. The army is now out in force across the capital.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.newarab.com/news/hezbollah-mass-rally-beirut-overshadowed-deadly-shooting"
+        },
+        {
+          "headline": "Trains on the Crimea bridge stop again after a Ukrainian attack",
+          "summary": "Russian authorities said rail traffic was halted, and Crimea's Moscow-appointed leader said Ukraine sent more than 200 drones and missiles. It is not clear whether the bridge was damaged. In Ukraine, President Zelensky said Russian strikes hit seven regions and left more than 40,000 homes in the Zaporizhzhia region without power.",
+          "whyItMatters": "Both sides are still attacking heavily four days before the first of three agreed holiday truces starts on 24 December.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-moscow-new-ukrainian-attack-kerch-bridge-crimea-AJVjd7rC"
+        },
+        {
+          "headline": "Eisenkot says Israel will “not surrender to violence” after the Tel Aviv riot",
+          "summary": "The prime minister spoke at today's cabinet meeting and told the opposition to act responsibly. Security Minister Yair Golan accused Benjamin Netanyahu of inciting hatred against the police. In a video to the crowd, Netanyahu had promised to fight the government in parliament and in the streets.",
+          "whyItMatters": "Eisenkot leads a minority government that relies on Arab-Israeli parties, and it has been in office for less than a month.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://english.alarabiya.net/News/middle-east/2026/12/20/israel-s-eisenkot-vows-no-surrender-after-violent-antigovernment-protests"
+        },
+        {
+          "headline": "Iran now claims four tankers exploded around Hormuz on Saturday",
+          "summary": "Last night's briefing reported two. The Revolutionary Guards later said two more blew up while moving crude oil from ship to ship. They did not name the vessels, and the claims have not been independently verified.",
+          "whyItMatters": "The US has rejected similar claims before. More attacks could push oil prices up when markets reopen.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+        },
+        {
+          "headline": "Conservatives and Reform press No 10 over briefings against the King",
+          "summary": "Conservative Alex Burghart asked whether a leak inquiry has been opened and whether the King has had a full apology. Reform's Richard Tice wants the Cabinet Secretary to investigate and those responsible sacked. The government is understood to be trying to find the source, and the Prime Minister has condemned the briefings.",
+          "whyItMatters": "The row is taking attention from Andy Burnham's plan to replace the House of Lords, which is still only a proposal.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.irishnews.com/news/uk/tories-and-reform-pressure-government-over-unauthorised-briefings-against-king-4TJWBD5HS5MJVJ52K4ASRQFGDA/"
+        },
+        {
+          "headline": "NHS told to expect 35,000 alcohol-related admissions over Christmas",
+          "summary": "The estimate was reported today as the Centre for Social Justice, a think tank, launches an inquiry into addiction. Alcohol was a main or contributing cause of 1,071,000 hospital admissions in England in 2024/25, which the report calls a record.",
+          "whyItMatters": "Only 174,000 adults with alcohol problems were in specialist treatment in 2025/26, while up to 420,000 in England may be dependent on alcohol.",
+          "category": "uk",
+          "sourceUrl": "https://uk.news.yahoo.com/nhs-hospitals-braced-35-000-130835763.html"
+        },
+        {
+          "headline": "Bengal mine blast toll rises to 50, with eight miners still missing",
+          "summary": "This morning's briefing gave 42 dead and 16 not located. The chairman of Eastern Coalfields told Reuters on Saturday that eight more bodies had been found underwater. Rescuers have brought out 35 bodies so far, and six people are in custody.",
+          "whyItMatters": "Army divers have joined the search because the mine is flooded. A high-level committee has 15 days to report on the 13 December blast.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://openthemagazine.com/india/asansol-coal-mine-blast-50-dead-35-bodies-recovered-eight-still-missing-as-rescue-enters-eighth-day"
+        },
+        {
+          "headline": "All-party meeting ends with more than 50 issues raised for a seven-day session",
+          "summary": "Leaders from 31 parties met the government today. Opposition parties want debates on voter-roll deletions, the mine disaster, tribal rights in Chhattisgarh and rising prices. Parliamentary Affairs Minister Kiren Rijiju said the government is ready to discuss issues under the rules, but may not have time for all of them.",
+          "whyItMatters": "Parliament sits from tomorrow until 30 December. Six bills are listed, including three on the goods and services tax and one on how banks are run.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.millenniumpost.in/big-stories/all-party-meet-govt-calls-for-ruckus-free-winter-session-opposition-to-raise-sir-tribal-rights-mine-tragedy-687638"
+        },
+        {
+          "headline": "Six people returning from a wedding die in a Rajasthan bus crash",
+          "summary": "A tourist bus and a truck collided head-on near Nagaur on Saturday evening, and more than 30 people were injured. Two of the dead were children. The bus was going back to Jodhpur.",
+          "category": "india",
+          "sourceUrl": "https://themeghalayanexpress.com/6-killed-30-injured-as-tourist-bus-collides-head-on-with-truck-in-rajasthans-nagaur/"
+        },
+        {
+          "headline": "Priyanka Gandhi says her mother did not vote in 1980",
+          "summary": "She was responding on Saturday to the police case over Sonia Gandhi's name being on a Delhi voter list before she became a citizen in 1983. She called the case political. BJP leaders want the Congress party to explain the entry.",
+          "whyItMatters": "Police must report back to the court by Tuesday 22 December. Congress is reportedly preparing a challenge in the Delhi High Court.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.nationpress.com/national/priyanka-sonia-did-not-vote-in-1980-election"
+        },
+        {
+          "headline": "No new UK immigration rule changes found this evening",
+          "summary": "The latest change we can find is still HC 791 of 10 December. We could not open GOV.UK's list of rule changes tonight, so this rests on searches and on the Home Office's own memorandum. We did not recheck fees.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Reminder: who can still settle after five years from 27 January 2027",
+          "summary": "The standard wait for Skilled Workers goes from five to ten years. It stays at five if your sponsor pays you at least £50,271, if you are in a listed degree-level public service job, or if you are in certain care, health or education jobs and applied for the route before the May 2025 White Paper. Other conditions still apply.",
+          "whyItMatters": "The £50,271 and care, health and education routes are one-off. You generally have 28 days after completing five years to apply, and you cannot use the route again if you miss that window or are refused.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "England beat South Africa by 218 runs inside four days",
+          "summary": "South Africa were all out for 332 in Johannesburg. Gus Atkinson took 4-51 and Ollie Robinson 3-69. Marques Ackerman made 124 and Temba Bavuma 81, but the last five wickets fell for 30 runs.",
+          "whyItMatters": "England lead the three-match series 1-0. The second Test starts at Centurion on Saturday 26 December.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson"
+        },
+        {
+          "headline": "Arsenal beat Manchester United 3-2 to go six points clear",
+          "summary": "Christos Tzolis, Piero Hincapié and Kai Havertz scored for Arsenal. Bruno Fernandes scored both United goals, the first from a penalty.",
+          "whyItMatters": "Arsenal will be top at Christmas and United bottom.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://arseblog.news/2026/12/report-arsenal-3-2-manchester-united-inc-goals/"
+        },
+        {
+          "headline": "India win the Women's Under-19 Asia Cup again",
+          "summary": "India made 172-4 in Dubai and held Sri Lanka to 107-9, winning the final by 65 runs. Ira Jadhav top-scored with 50 from 41 balls. India kept the title without losing a match.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://telanganatoday.com/india-beat-sri-lanka-by-65-runs-to-retain-womens-under-19-asia-cup-title"
+        },
+        {
+          "headline": "Brighton go third with a 4-0 win over Ipswich",
+          "summary": "They are a point behind second-placed Manchester City. Nottingham Forest beat Everton 2-1, and Sunderland drew 2-2 with Crystal Palace thanks to a goal in the 95th minute.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.the42.ie/premier-league-55-7265142-Dec2026/"
+        },
+        {
+          "headline": "Starship could still fly tonight, but Monday has the better weather",
+          "summary": "The launch window opens at 21:00 GMT and lasts 75 minutes. Our latest report, from 09:46 GMT, says SpaceX's countdown still showed today while Elon Musk was pointing to Monday. The forecast was for 90% cloud today and about 30% on Monday.",
+          "whyItMatters": "SpaceX wants to catch the booster after launch and the ship about a day later. If both work, Starship could be the first orbital rocket recovered in full, according to the tracker Starbase Events.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://starlust.org/is-starship-flight-16-launching-on-december-20-or-21-spacex-ceo-elon-musks-post-sparks-confusion/"
+        },
+        {
+          "headline": "US: all three indexes rose on Friday and over the week",
+          "summary": "Friday close, 16:00 ET (21:00 GMT): S&P 500 7,301.33 (+1.46%), Dow 49,574.63 (+1.23%), Nasdaq Composite 24,888.18 (+1.92%). Technology shares led, and buying spread to other sectors.",
+          "whyItMatters": "Trading ends early on Thursday, at 13:00 ET (18:00 GMT), and markets are shut on Friday. November inflation figures are due on Wednesday.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+        },
+        {
+          "headline": "UK: oil shares lifted the FTSE 100 on Friday, but it lost 1% over the week",
+          "summary": "Friday close, 16:30 GMT: FTSE 100 10,684.84, up 88.59 points (+0.84%). Shell and BP rose with the oil price.",
+          "whyItMatters": "London closes at 12:30 on Christmas Eve and reopens on Tuesday 29 December. Revised UK growth figures are due on Tuesday.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-rises-89-points-as-oil-stocks-lift-london-market/"
+        },
+        {
+          "headline": "India: state-owned banks led a small gain on Friday",
+          "summary": "Friday close, 15:30 IST (10:00 GMT): Nifty 50 25,728.55 (+0.27%) and Sensex 83,654.40 (+0.08%). The state-owned bank index rose 3.13%, while private banks fell 0.46%. Both main indexes still lost ground over the week.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-morning",
       "type": "briefing",
