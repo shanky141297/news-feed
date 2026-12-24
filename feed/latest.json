@@ -1,7 +1,175 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23T18:50:50Z",
+  "lastUpdated": "2026-12-24T06:47:53Z",
   "entries": [
+    {
+      "id": "2026-12-24-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T06:47:53Z",
+      "title": "Morning Briefing · 24 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/EQf5W1vv1nVEBy3UFciVbY",
+      "headlines": [
+        "Russia and Ukraine's 48-hour Christmas ceasefire took hold at 21:01 GMT on Wednesday, after Russian strikes killed at least 20 people.",
+        "The US and China extend their Busan trade truce by six months, to 10 July 2027, Treasury Secretary Bessent says.",
+        "Altria and Japan Tobacco face a 5pm deadline today to make a firm bid for Imperial Brands or walk away, after their 'best and final' £40-a-share offer.",
+        "Iran claims 11 vessels have hit mines near the Strait of Hormuz in two days. The claim is unconfirmed, and Reuters could not verify it.",
+        "The Dow closes back above 50,000 as chip stocks rebound, while the Sensex and Nifty are down about 0.8% in pre-Christmas trading."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Russia and Ukraine's 48-hour Christmas ceasefire is in force",
+          "summary": "The US-brokered truce began at 21:01 GMT on Wednesday and is due to run until the end of Friday 25 December. It followed almost a day of Russian strikes that killed at least 20 people, including 11 in Zaporizhzhia and five in Kyiv. No breaches had been reported by early Thursday, but both sides said they would respond to any violation.",
+          "whyItMatters": "It is the first of three planned holiday pauses, with another due on 5 to 7 January for Orthodox Christmas, and a test of whether US mediation can hold the front line quiet.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        },
+        {
+          "headline": "US and China extend their Busan trade truce by six months, to 10 July 2027",
+          "summary": "Treasury Secretary Scott Bessent announced the extension on Wednesday. Under the truce, the US holds off new technology restrictions on China and China keeps rare-earth exports flowing. Rare-earth shipments to the US have only just recovered to early-2025 levels.",
+          "whyItMatters": "It removes a January cliff edge for tariffs and critical minerals, although a tougher chip export bill passed by Congress still awaits Donald Trump's signature and China has threatened to retaliate.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/u-china-extend-trade-truce-210354872.html"
+        },
+        {
+          "headline": "Iran says more tankers hit mines near the Strait of Hormuz",
+          "summary": "Iran's Revolutionary Guards said on Wednesday that four tankers caught fire after hitting mines near the strait, and Iran's army claimed four more were hit overnight, bringing its count to 11 vessels in two days. Reuters said it could not verify the reports, and there has been no independent confirmation.",
+          "whyItMatters": "Any real escalation in Hormuz threatens oil supplies, although oil prices eased on Wednesday and Thursday morning.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports/"
+        },
+        {
+          "headline": "France brings its 2027 presidential election forward to 11 and 25 April",
+          "summary": "The Elysee set the first round for Sunday 11 April and the run-off for 25 April, a week earlier than planned. Overseas territories vote the day before each round.",
+          "whyItMatters": "Parties across the spectrum had objected to holding the run-off the day after the 1 May demonstrations, and the earlier date shortens the campaign.",
+          "category": "world",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+        },
+        {
+          "headline": "Imperial Brands bidders face a 5pm deadline today",
+          "summary": "Altria and Japan Tobacco must either make a firm offer for Imperial Brands or walk away by 17:00 GMT today under UK takeover rules, unless the Takeover Panel extends the deadline. On Wednesday they raised their cash proposal to £40 a share and called it their best and final offer. Imperial's board had rejected three earlier offers and was still considering the £38.50 offer when the £40 offer arrived.",
+          "whyItMatters": "At £40 a share the deal would value Imperial at about £30bn. Imperial shares helped lift the index on Wednesday.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326"
+        },
+        {
+          "headline": "Burnham's Christmas message: every area expects to meet the rough-sleeping pledge",
+          "summary": "In his Christmas message, recorded at a homelessness charity in east London, Andy Burnham said every area in England was confident it would meet the pledge to end rough sleeping by Christmas. He added that the job would not be finished until everyone had a home.",
+          "whyItMatters": "The pledge was a flagship promise launched in the summer, so expect scrutiny of how ending rough sleeping is being measured.",
+          "category": "uk",
+          "sourceUrl": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026"
+        },
+        {
+          "headline": "Lok Sabha expected to pass three GST bills today before an early break",
+          "summary": "The Lok Sabha debated the Central, Integrated and Union Territory GST (Amendment) Bills late into Wednesday, and the government plans to pass them today and then adjourn both Houses early for Christmas. On Wednesday the Lok Sabha passed a bill extending protection for unauthorised buildings in Delhi to 2030, and the Rajya Sabha passed the National Anti-Doping (Amendment) Bill.",
+          "whyItMatters": "The GST bills carry out the 57th GST Council's recommendations, including removing tax officers' powers of arrest. The session is due to end on 30 December.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+        },
+        {
+          "headline": "Chinakuri mine blast: eight arrested and an inquiry due within 15 days",
+          "summary": "The coal minister told Parliament that a high-level committee will report within 15 days on the explosion at the Chinakuri mine in West Bengal. Eight people have been arrested and two are on the run. Families will receive assistance of Rs 99 lakh.",
+          "whyItMatters": "It is one of India's worst mining disasters in years. The Trinamool Congress has protested over it in Parliament, which keeps pressure on mine safety rules.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://english.dainikjagranmpcg.com/top-stories/parliament-winter-session-2026-gst-bills-lok-sabha-news/article-53769"
+        },
+        {
+          "headline": "No new UK immigration rule changes; the first HC 791 changes start in a week",
+          "summary": "No new Statement of Changes has been published since HC 791 on 10 December. Its confirmed dates are: the Immigration Salary List closes on 31 December; from 1 January 2027 new Skilled Worker rules and a 28-occupation Temporary Shortage List apply, though applications using a CoS issued before 1 January are decided under the old rules; from 27 January 2027 most Skilled Workers need 10 years rather than 5 to qualify for settlement.",
+          "whyItMatters": "The 5-year route to settlement stays open for those earning at least £50,271 from their sponsor and for some public-service and transitional care roles. Anyone nearing five years should check the one-off application window. The wider earned-settlement plans are still proposals.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "India v Sri Lanka, 2nd T20I in Cuttack tonight, India's 2,000th international",
+          "summary": "The match at Barabati Stadium starts at 7pm IST (13:30 GMT). India lead the three-match series and can win it tonight. The final match is in Pune on 27 December.",
+          "whyItMatters": "It is a milestone for Indian cricket: the 2,000th international match India has played since its first Test in 1932.",
+          "category": "sport",
+          "sourceUrl": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-cricket-score"
+        },
+        {
+          "headline": "Seven Premier League games on Boxing Day, with Newcastle v Man City last",
+          "summary": "Saturday's fixtures: Aston Villa v Leeds (12:30 GMT); Everton v Sunderland, Tottenham v Bournemouth, Ipswich v Brentford and Fulham v Brighton (all 15:00); Hull v Liverpool (17:30); and Newcastle v Manchester City (20:00).",
+          "whyItMatters": "The league has gone back to a full Boxing Day programme after only one game was played on 26 December last season, and the two biggest games come in the evening.",
+          "category": "sport",
+          "sourceUrl": "https://www.nbcsports.com/pressbox/press-releases/premier-league-festive-fixtures-continue-this-weekend-with-seven-matches-on-boxing-day-sat-dec-26-and-record-three-weekend-matches-on-nbc"
+        },
+        {
+          "headline": "NASA-backed LOXSAT launches to test refuelling with liquid oxygen in orbit",
+          "summary": "Eta Space's LOXSAT payload launched on a Rocket Lab Electron from New Zealand at 05:16 GMT on Wednesday. During a nine-month mission it will store liquid oxygen with minimal losses, move it between tanks and control tank pressure in microgravity.",
+          "whyItMatters": "Keeping cryogenic propellant in orbit is key to refuelling for Moon and Mars missions, and the flight was funded under NASA's Tipping Point programme.",
+          "category": "space",
+          "sourceUrl": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+        },
+        {
+          "headline": "Wall Street: Dow closes back above 50,000 as chip stocks rebound",
+          "summary": "On Wednesday the Dow rose 0.7% to close at 50,106.46, the S&P 500 rose 0.8% to 7,378.44 and the Nasdaq Composite rose 1.1% to 25,028.96. Nvidia led a rebound in chip stocks, and lower oil prices helped airline shares. A hot inflation reading did little to slow the gains.",
+          "whyItMatters": "The year-end rally is still going. US markets close early at 1pm ET (18:00 GMT) today and are shut on Christmas Day.",
+          "category": "markets",
+          "sourceUrl": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+        },
+        {
+          "headline": "FTSE 100 closed at 10,907.42 (+0.97%), its fifth straight gain",
+          "summary": "Banks, miners and Imperial Brands led London higher on Wednesday. The London Stock Exchange has a half-day session today, closing at 12:30 GMT, and stays shut on Friday 25 and Monday 28 December.",
+          "whyItMatters": "Trading is thin before the holiday, so the result of the Imperial bid could move the index today.",
+          "category": "markets",
+          "sourceUrl": "https://www.nasdaq.com/articles/ftse-100-extends-gains-5th-session-banks-miners-rise"
+        },
+        {
+          "headline": "India, still trading: Sensex down 0.8% and Nifty below 25,350",
+          "summary": "At 12:00 IST, the Sensex was at 82,299.01, down 0.80%, and the Nifty 50 was at 25,313.15, down 0.84%. Bharti Airtel, Hindustan Unilever and UltraTech led the losses, and FMCG was the weakest sector, with few buyers before Christmas. Indian markets are closed on Friday 25 December.",
+          "whyItMatters": "Analysts say concerns that hot US inflation could lead the Fed to raise rates in January are weighing on shares, although most Asian markets were slightly higher.",
+          "category": "markets",
+          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-evening",
       "type": "briefing",
