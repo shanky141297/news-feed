@@ -1,7 +1,165 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-24T06:47:53Z",
+  "lastUpdated": "2026-12-24T18:50:16Z",
   "entries": [
+    {
+      "id": "2026-12-24-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T18:50:16Z",
+      "title": "Evening Briefing · 24 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/GVsJvzG2qDHqrqjmkuhasW",
+      "headlines": [
+        "Ukraine's Christmas truce is broadly holding, though both sides allege breaches",
+        "Imperial Brands' board is minded to back the £40-a-share, £30.2bn takeover",
+        "Iran says four more tankers hit mines in Hormuz, which is not independently confirmed",
+        "Lok Sabha passes three GST bills that remove tax officers' powers of arrest",
+        "Sensex falls 786 points while London and Wall Street end higher into Christmas"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Ukraine's Christmas truce broadly holds, with each side accusing the other",
+          "summary": "The first of three US-brokered 48-hour truces began overnight. Russia claims 346 Ukrainian breaches. Kyiv reports Russian drone, artillery and small-arms fire on frontline towns, but neither side reported long-range air strikes. Since this morning, a US European Command monitoring mission has been set up, with Ukrainian and Russian military intelligence taking part.",
+          "whyItMatters": "This is the first real test of whether a monitored pause can hold. Further truces are planned for 31 December to 2 January and 6 to 8 January.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+        },
+        {
+          "headline": "Iran says four more tankers hit mines in the Strait of Hormuz",
+          "summary": "Iran's army says four tankers caught fire overnight after hitting sea mines, having switched off their transponders. It says 11 vessels have been hit in two days. The Revolutionary Guards also claim to have destroyed a fourth US unmanned vessel. Euronews could not verify Iran's video, and experts and US officials blame Iranian missiles and drones for much of the damage.",
+          "whyItMatters": "Shipping through Hormuz affects oil prices worldwide. Brent is near $90 a barrel, which weighed on Indian shares today.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+        },
+        {
+          "headline": "Sheikh Hasina says she will cross from India into Bangladesh by Saturday",
+          "summary": "An aide told AP that the ousted leader, 79, plans to cross by land from West Bengal into Jashore district by Saturday night, without a passport. A Dhaka tribunal sentenced her to death in absentia, and the government says she will be arrested if she returns. India has repeatedly turned down requests to extradite her.",
+          "whyItMatters": "Her return could set off more unrest in Bangladesh. At least 26 people have died in violence since she announced the plan in November, and the crossing would be on India's border.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/amp/world-news/bangladesh-s-ousted-leader-sheikh-hasina-plans-to-return-home-by-dec-26-126122400170_1.html"
+        },
+        {
+          "headline": "Imperial Brands' board says it is minded to back the £40-a-share bid",
+          "summary": "The board would unanimously recommend the all-cash offer from Altria and Japan Tobacco if it becomes a firm offer. The bid values Imperial at about £30.2bn and is 32% above its pre-bid price. The Takeover Panel moved the deadline from today to 15 January. Imperial shares rose about 5% to 3,835p.",
+          "whyItMatters": "This would be one of the largest takeovers of a FTSE 100 company in years. A firm offer still depends on whether the deal can be completed and on regulators.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+          "headline": "Met Police 999 call handlers strike over Christmas",
+          "summary": "PCS union members who answer 999 calls for the Metropolitan Police are on strike from 6:30pm tonight until 7am on Boxing Day, after rejecting a 3.5% pay offer. Talks at Acas on 22 December did not end the dispute. PCS says the Met is offering officers double time and a £250 bonus to cover the call centres.",
+          "whyItMatters": "Emergency call handling in London depends on cover staff over the holiday. The strike is part of a wider civil service pay dispute.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.pcs.org.uk/news-events/news/pcs-members-met-police-strike-over-christmas"
+        },
+        {
+          "headline": "Lok Sabha passes three GST bills that end tax officers' powers of arrest",
+          "summary": "As expected this morning, MPs passed the CGST, IGST and UTGST amendment bills by voice vote. They remove officers' powers of arrest, raise the threshold for prosecution to Rs 5 crore, and set a Rs 10,000 minimum for show-cause notices. The IGST change takes effect on 1 January 2027 and the others on 1 April 2027. Both Houses are adjourned until Monday 28 December.",
+          "whyItMatters": "The bills ease enforcement for businesses and carry out the GST Council's October decisions. The finance minister says officers have been told not to make arrests before the changes start.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://dailypioneer.com/india/lok-sabha-passes-three-gst-amendment-bills-arrest-powers"
+        },
+        {
+          "headline": "Fog in Delhi cancels dozens of flights",
+          "summary": "Visibility at Delhi airport fell to 300 metres this morning. The civil aviation ministry reported 70 domestic flights cancelled and 16 delayed, while low-visibility CAT III runways stayed open. Flight trackers counted more disruption over the day.",
+          "whyItMatters": "Winter fog disrupts travel in north India in the peak holiday week, including connections to the UK.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-delhi-ncr-fog-smog-alert-up-election-2027-dec-24"
+        },
+        {
+          "headline": "No new UK immigration rule changes today, and HC 791 is still the latest",
+          "summary": "GOV.UK lists nothing published after HC 791 (10 December). Its next dates: the Immigration Salary List closes on 31 December and is replaced by a shorter Temporary Shortage List. Most changes start on 27 January 2027. From then the standard wait for settlement on the Skilled Worker route rises from 5 to 10 years. Some groups keep a 5-year route, such as people earning at least £50,271 from their sponsor and certain protected workers.",
+          "whyItMatters": "If you are an Indian Skilled Worker nearing five years, check now whether you qualify for the 5-year exceptions or transitional protection. Under the rules, the one-off 5-year window generally needs an application within 28 days of reaching five years.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "headline": "India beat Sri Lanka by 30 runs in Cuttack to win the T20I series",
+          "summary": "Ishan Kishan made 82 from 54 balls, taking India from 36 for 3 to 191 for 8. Sri Lanka finished on 161 for 7, with an unbeaten 50 from Tharindu Ratnayake. India lead the three-match series 2-0 in their 2,000th international match. The final T20I is on Sunday 27 December.",
+          "whyItMatters": "The series is part of India's build-up to the next T20 World Cup. With the series won, India may try out more players on Sunday.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.freepressjournal.in/sports/ind-vs-sl-2nd-t20i-ishan-kishans-82-powers-india-to-30-run-win-over-sri-lanka-seal-series-2-0"
+        },
+        {
+          "headline": "SpaceX's Starship flies its delayed test flight, and the booster returns to the pad",
+          "summary": "Flight 16 was scrubbed on 20 December because of a ground-side propellant leak and was then rescheduled. AP reports the redo has flown, with the Super Heavy booster coming back to the launch pad. The planned mission included deploying 24 Starlink V3 satellites. NASA's next big date is the uncrewed Starliner-1 launch, planned for 19 January.",
+          "whyItMatters": "Reliable booster recovery is central to SpaceX's plans for cheap, frequent launches and to NASA's Artemis Moon landings.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html"
+        },
+        {
+          "headline": "FTSE 100 closes at 10,946.32 (+0.36%) in a half-day session, a sixth straight gain",
+          "summary": "London closed early at 12:30 GMT, up 38.90 points. Imperial Brands led the risers on the takeover news. Endeavour Mining rose with gold, while British American Tobacco and Experian fell. The extended US-China trade truce, now running to 10 July 2027, helped sentiment.",
+          "whyItMatters": "The index is near its record high going into the holiday. London is shut on Friday and on Monday 28 December, which is the Boxing Day bank holiday, and reopens on Tuesday.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+          "headline": "Sensex closes 786 points lower at 82,179.20 and Nifty at 25,280.40",
+          "summary": "By the close, the Sensex was down 0.95% and the Nifty 50 down 0.96%, after a 0.8% fall this morning. That wiped out Wednesday's gains. IT, FMCG and realty shares each lost about 2%, with Tech Mahindra and Infosys among the fallers, while banks were flat. Behind the fall: stubborn US inflation (core PCE 3.4%) raised bets on a Fed rate rise in January, and Brent was near $90.",
+          "whyItMatters": "Fears of a Fed rate rise usually hit Indian IT exporters hardest. The rupee ended at 92.93 to the dollar. Markets are shut on Friday and reopen on Monday 28 December.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.newsdrum.in/business/stock-market-closing-december-24-2026-christmas-eve-selloff-sensex-nifty-it-stocks-12944614"
+        },
+        {
+          "headline": "Wall Street closes higher after the early finish: Dow 50,539, S&P 500 +0.71%",
+          "summary": "US markets closed early, at 1pm ET (18:00 GMT), so these are final closing figures. The Dow rose 432.69 points (+0.86%) to 50,539.15, the S&P 500 52.49 points (+0.71%) to 7,430.93, and the Nasdaq Composite 158.19 points (+0.63%) to 25,187.15. The US-China truce extension lifted shares. Investors are also watching President Trump's plan to sign a bill tightening exports of AI chips, which Beijing may answer with rare-earth controls.",
+          "whyItMatters": "The Dow has now closed above 50,000 for two days running. The S&P 500 is still about 5% below its October high.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-morning",
       "type": "briefing",
@@ -787,198 +945,6 @@
           "category": "markets",
           "badge": "developing",
           "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-morning",
-      "type": "briefing",
-      "edition": "morning",
-      "date": "2026-12-22",
-      "generatedAt": "2026-12-22T06:52:06Z",
-      "title": "Morning Briefing · 22 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/PTEgwUmJzz3YWgh9TmdnMU",
-      "headlines": [
-        "SpaceX catches a Starship booster again, and tries for the ship tonight",
-        "Trump meets Israel's new prime minister at Mar-a-Lago tonight",
-        "US chip export curbs head to Trump, and Asian chip stocks fall",
-        "Indian shares fall for a second day after a big foreign sell-off",
-        "Delhi bus crash kills seven and injures 36"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 5
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 1
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 3
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 1
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 2
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 4
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Trump hosts Israel's new prime minister for the first time tonight",
-          "summary": "Gadi Eisenkot, sworn in on 10 December, meets Donald Trump at Mar-a-Lago at 5pm Florida time (22:00 GMT), in a meeting closed to the press. Iran is expected to dominate, along with the US Gaza plan, West Bank settler violence and normalisation with Saudi Arabia.",
-          "whyItMatters": "Any joint plan on Iran could shape the next phase of the war and the crisis in the Gulf shipping lanes.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://forward.com/fast-forward/869769/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda/"
-        },
-        {
-          "headline": "Iran says another tanker hit a mine near Hormuz, and the US says it has turned back 174 ships",
-          "summary": "Iran's navy says, through state media, that an oil tanker struck a mine east of the strait overnight and caught fire; this has not been independently verified. US Central Command says its blockade of Iranian ports has redirected 174 ships and disabled seven.",
-          "whyItMatters": "The danger to ships is keeping Brent crude around 90 dollars, which feeds into fuel prices and inflation in the UK and India.",
-          "category": "world",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-        },
-        {
-          "headline": "Congress sends tighter AI chip export controls to Trump",
-          "summary": "After the Senate vote on Sunday, the House has now passed broad export-control legislation aimed at limiting China's access to advanced US chips. It would also push allies such as Japan and the Netherlands to tighten their own rules, and it awaits Trump's signature.",
-          "whyItMatters": "It hit chip shares in Asia this morning, and it could change who can buy the hardware behind AI.",
-          "category": "world",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
-        },
-        {
-          "headline": "Russia sends 154 drones at Ukraine overnight",
-          "summary": "Ukraine's air force says 114 drones were shot down or jammed by 8am local time, with hits at 19 locations and up to 10 still in the air. On Monday evening, Zelensky warned that Russia was preparing new missile strikes.",
-          "whyItMatters": "The attacks on energy and cities show no sign of easing before Christmas.",
-          "category": "world",
-          "sourceUrl": "https://censor.net/en/news/4039907/nighttime-attack-on-december-22-air-defense-forces-shot-down-and-suppressed-114-enemy-uavs"
-        },
-        {
-          "headline": "Lebanese judge issues indictment over the 2020 Beirut port blast",
-          "summary": "After years of delays, a judge has issued the long-awaited indictment over the explosion, which killed more than 220 people.",
-          "whyItMatters": "It is the biggest step yet towards holding someone responsible for one of the largest non-nuclear blasts on record.",
-          "category": "world",
-          "sourceUrl": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026"
-        },
-        {
-          "headline": "Burnham reportedly scraps Starmer's resignation honours list as the King row goes on",
-          "summary": "The i Paper reports that Prime Minister Andy Burnham has dropped his predecessor's resignation honours, which No 10 has not confirmed. The Conservatives want details of the leak inquiry into the briefings against the King and a full apology, and Reform UK wants the head of the Civil Service to lead the investigation.",
-          "whyItMatters": "The row over who briefed against the King, which started over plans to abolish the Lords, is now a test of Burnham's control of No 10.",
-          "category": "uk",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://www.itv.com/news/2026-12-21/andy-burnham-pledges-to-take-action-against-those-briefing-against-the-king"
-        },
-        {
-          "headline": "Delhi electric bus crash kills seven and injures 36",
-          "summary": "A DTC electric bus on route 440 lost control near Hamdard junction in south Delhi on Monday, hitting vehicles and people on foot before stopping against a wall at a Metro building site. Police have detained the driver and started legal action.",
-          "whyItMatters": "This will add to questions about safety checks on Delhi's growing fleet of electric buses.",
-          "category": "india",
-          "badge": "breaking",
-          "sourceUrl": "https://www.easternmirrornagaland.com/7-dead-36-injured-after-out-of-control-bus-runs-over-pedestrians-crashes-into-vehicles-in-delhi"
-        },
-        {
-          "headline": "Three GST amendment bills are introduced as Parliament meets again today",
-          "summary": "Finance Minister Nirmala Sitharaman introduced the Central, Integrated and Union Territory GST (Amendment) Bills in the Lok Sabha on Monday. Both Houses were then adjourned for the day amid protests over tribal rights and the revision of voter lists, and the session runs until 30 December.",
-          "whyItMatters": "With only a few sittings left, there is little time to pass the tax changes if protests keep halting business.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.tribuneindia.com/live-blog/delhi/parliament-winter-session-live-sir-tribal-rights-price-rise-top-oppositions-agenda/"
-        },
-        {
-          "headline": "Bengal mine: former Navy divers join the search, and about 20 workers are still missing",
-          "summary": "On the tenth day of the rescue at Chinakuri No. 3 colliery, 36 bodies have been recovered, and none were found overnight. The deepest sections have about two metres of water, and pumping is expected to begin in two to three days.",
-          "whyItMatters": "It is one of India's deadliest mining disasters in years, and the families are still waiting for answers.",
-          "category": "india",
-          "badge": "update",
-          "sourceUrl": "https://www.deccanherald.com/india/west-bengal/chinakuri-mine-blast-ex-navy-divers-join-rescue-operation-on-tenth-day-20-still-feared-trapped-underground-4263187"
-        },
-        {
-          "headline": "No new UK immigration rule changes this morning",
-          "summary": "Nothing new on the Home Office's GOV.UK page since the HC 791 Statement of Changes of 10 December. The Immigration Salary List closes at the end of December, and from 27 January 2027 the normal Skilled Worker route to settlement goes from 5 to 10 years, with a 5-year route kept for those paid at least 50,271 pounds and for some public-sector jobs.",
-          "whyItMatters": "If you plan to apply for ILR after five years and do not qualify for an exception, getting your application in before 27 January keeps you under the current rules.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
-        },
-        {
-          "headline": "Ten-man Aston Villa win 2-0 at Chelsea",
-          "summary": "Alysson scored both goals in the first half, and his straight red card was reduced to a yellow after a VAR review, which caused controversy. Villa's Joao Gomes was sent off for a second yellow card after about 55 minutes, and Chelsea had two goals ruled out for offside.",
-          "whyItMatters": "Villa move up to seventh, above Chelsea, and are now unbeaten in 12 league games. Their next game is at home to Leeds on Boxing Day at 12:30.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
-        },
-        {
-          "headline": "India v Sri Lanka: the first T20 is today at 13:30 GMT in Rajkot",
-          "summary": "The three-match series starts at Niranjan Shah Stadium at 7pm IST (13:30 GMT).",
-          "whyItMatters": "India are the clear favourites at home as the series begins.",
-          "category": "sport",
-          "sourceUrl": "https://www.bcci.tv/matches/18d813c0-a7e3-42dd-a3a2-382251cc41ee/india-vs-sri-lanka/match-details"
-        },
-        {
-          "headline": "Starship Flight 16 launches, and the booster is caught at the tower",
-          "summary": "Starship lifted off from Starbase at about 21:14 GMT on Monday, and its Super Heavy booster was caught by the tower, the first catch of the new V3 booster. The ship carries 24 Starlink satellites, and a tower catch is planned at about 19:46 GMT today.",
-          "whyItMatters": "If the ship is caught too, it will be the first full recovery of both stages, which is key to Starship's reusability.",
-          "category": "space",
-          "badge": "confirmed",
-          "sourceUrl": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
-        },
-        {
-          "headline": "Ariane 6 is delayed a third time, and Europe's weather satellite now aims for Wednesday",
-          "summary": "High winds stopped the Metop-SGB1 launch again overnight. The new target is 00:36 GMT on Wednesday 23 December from French Guiana.",
-          "whyItMatters": "The satellite is part of Europe's next generation of polar weather satellites and will improve forecasts.",
-          "category": "space",
-          "badge": "update",
-          "sourceUrl": "https://www.clubic.com/actualite-645472-enieme-report-pour-ariane-6-dont-la-derniere-mission-de-2026-est-decidement-pourrie-par-la-meteo.html"
-        },
-        {
-          "headline": "US: Wall Street rises for a fourth day, but AI worries limit the gains",
-          "summary": "At the Monday 21 December close, the S&P 500 was 7,349.16 (+0.66%), the Dow 49,799.83 (+0.45%) and the Nasdaq Composite 25,017.28 (+0.52%). Alphabet and Meta rose, while several chip and memory stocks and Tesla fell.",
-          "whyItMatters": "The 10-year yield went back above 5% and Brent settled at 90.61 dollars, so borrowing and energy costs are a threat to the rally.",
-          "category": "markets",
-          "sourceUrl": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
-        },
-        {
-          "headline": "UK: defence, oil and Lion Finance lift the FTSE 100",
-          "summary": "The FTSE 100 closed on Monday 21 December at 10,753.45, up 68.61 (+0.6%). BAE Systems gained 5.3%, BP 2.1% and Lion Finance 8.6%, while Imperial Brands fell 4.7% after rejecting a takeover approach.",
-          "whyItMatters": "Defence and energy shares continue to lead while the conflicts drag on.",
-          "category": "markets",
-          "sourceUrl": "https://www.share-talk.com/ftse-100-rises-69-points-as-defence-and-oil-stocks-rally/"
-        },
-        {
-          "headline": "India (LIVE, still trading): banks and IT pull shares down after foreign selling",
-          "summary": "At 10:40 IST, the Sensex was 82,748.39 (-0.64%) and the Nifty 50 25,424.45 (-0.54%), after Monday closes of 83,277.82 (-0.45%) and 25,562.55 (-0.65%). Foreign investors sold a net Rs 9,429.67 crore on Monday, mostly in an Adani Enterprises block deal.",
-          "whyItMatters": "Brent above 90 dollars, a weak rupee and US yields over 5% are all weighing on Indian shares.",
-          "category": "markets",
-          "sourceUrl": "https://www.newsdrum.in/business/sensex-nifty-fall-foreign-investors-selling-stock-market-december-22-2026-12935549"
-        },
-        {
-          "headline": "Asia (LIVE, still trading): Kospi falls after the US chip vote",
-          "summary": "In early Tuesday trade, Kospi fell between 1.6% and 2%, depending on the time, and SK Hynix dropped more than 3%. Japan's Nikkei was roughly flat, and MSCI's Asia-Pacific index excluding Japan fell 0.8%.",
-          "whyItMatters": "Korea, a big chip exporter, is the market most affected by tighter US export rules.",
-          "category": "markets",
-          "sourceUrl": "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
         }
       ]
     }
