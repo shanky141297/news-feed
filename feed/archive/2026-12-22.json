@@ -1,7 +1,200 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T06:52:06Z",
+  "lastUpdated": "2026-12-22T18:52:46Z",
   "entries": [
+    {
+      "id": "2026-12-22-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T18:52:46Z",
+      "title": "Evening Briefing · 22 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/QQSXZV9SYQUKCQKZVSDcJW",
+      "headlines": [
+        "Iran says it fired missiles at a US Patriot site in Kuwait; Kuwait says its air defences met missile and drone attacks.",
+        "More ships are hit near Hormuz and off Oman, and Brent crude rises above $93.",
+        "The China chip-export bill hits Wall Street: the Nasdaq is down 1.6% and chip stocks are about 6% lower at midday.",
+        "The FTSE 100 rises for a fourth day to 10,802, while the Sensex falls 446 points.",
+        "India beat Sri Lanka by five wickets in the first T20I in Rajkot."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 6
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Iran says it hit a US Patriot site in Kuwait",
+          "summary": "Iran's Revolutionary Guards say they fired surface-to-surface missiles at a US Patriot air-defence site at Ali Al Salem Air Base in Kuwait. They called it retaliation for what they described as a failed US attack near Jask in southern Iran. Kuwait's military said its air defences met missile and drone attacks and reported no damage or casualties, but did not say who launched them.",
+          "whyItMatters": "A strike on a Gulf state that hosts US forces would widen the conflict beyond the US blockade at sea.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+        },
+        {
+          "headline": "More ships are hit near Hormuz, and Brent crude passes $93",
+          "summary": "This morning's report was one mined tanker. Since then, the UK's maritime agency UKMTO has reported a tanker hit by an unknown projectile off Sohar in Oman, with the crew safe. It also reported a bulk carrier and another tanker set on fire in the Strait of Hormuz about 90 minutes apart.",
+          "whyItMatters": "Higher oil prices add to inflation worries. Today they lifted UK oil majors and weighed on Indian shares.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+        },
+        {
+          "headline": "Eisenkot meets Trump tonight under the shadow of a row over an Iran strike order",
+          "summary": "Israel's new prime minister meets Donald Trump at Mar-a-Lago at 5pm Florida time (22:00 GMT), then flies straight home. Before the meeting, his predecessor Benjamin Netanyahu said he had ordered the army on 9 December to prepare a major strike on Iran, and accused Eisenkot and Defence Minister Avigdor Liberman of stopping it. Eisenkot's party denies that any attack was cancelled, and Liberman called the order illegal.",
+          "whyItMatters": "The meeting will show whether Washington and Israel's new government agree on Iran, Gaza and US military aid.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago"
+        },
+        {
+          "headline": "Ukraine's holiday truce starts Wednesday night, and Zelensky warns of new Russian strikes",
+          "summary": "Russia's defence ministry has announced 48-hour pauses in strikes starting at 00:01 Moscow time on 24 December, 31 December and 6 January. The first starts at 21:01 GMT on Wednesday. Ukraine's and Washington's versions of the dates differ from Russia's.",
+          "whyItMatters": "The first pause will test whether the US-brokered truce holds at all.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://euromaidanpress.com/2026/12/22/a-christmas-truce-is-meant-to-stop-the-missiles-zelenskyy-says-russia-is-preparing-new-strikes/"
+        },
+        {
+          "headline": "A drone strike in southern Iraq kills a militia commander and three Iranians",
+          "summary": "A drone hit a vehicle on the Karbala to Basra road on Monday and killed four people. AP reports that they were a Kataib Hezbollah commander and three Iranian advisers. Iran called it a terrorist attack, and Iraq's prime minister condemned it as a breach of Iraqi sovereignty.",
+          "whyItMatters": "If the US carried it out, the strike would bring the Iran conflict further into Iraq.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+        },
+        {
+          "headline": "Beirut blast indictment names a former president and a former prime minister",
+          "summary": "This morning's story was the indictment itself. It is now reported that the judge has issued arrest warrants for former President Michel Aoun and former Prime Minister Hassan Diab over the 2020 port explosion.",
+          "whyItMatters": "It is the first time the blast case has reached Lebanon's top former leaders.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+        },
+        {
+          "headline": "UK growth is revised down, but November borrowing comes in lower than expected",
+          "summary": "Official figures out today revised growth for July to September down to 0.6%, from 0.7%. Public sector net borrowing in November was £8.7bn, lower than expected. A CBI survey on Monday also showed retail sales falling sharply in December.",
+          "whyItMatters": "Weaker growth and soft shop sales weighed on the pound, while lower borrowing gives the Treasury slightly more room.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://sundayguardianlive.com/business/ftse-100-index-today-news-uk-stock-market-extends-rally-as-index-climbs-046-to-1080299-whats-driving-the-gains-heres-market-drivers-stock-movers-more-339585/"
+        },
+        {
+          "headline": "The King briefing row: Burnham says the person responsible could be sacked",
+          "summary": "An anonymous government source criticised King Charles for questioning Andy Burnham's plan to replace the House of Lords with a mostly elected Senate. Burnham says the official behind the briefing could lose their job, and an investigation is under way. Angela Rayner called the briefings completely unacceptable.",
+          "whyItMatters": "The row is hanging over the Lords reform plan. Downing Street says it will consult on that plan in the new year.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://ibtimes.co.uk/burnham-official-briefing-against-king-charles-investigation-1840091"
+        },
+        {
+          "headline": "Parliament is disrupted for a second day, and the government turns down a Christmas Eve holiday",
+          "summary": "Both Houses adjourned several times as opposition MPs pushed for debates on the Election Commission's voter-roll revision and on tribal rights. The Lok Sabha meets again at 11am IST on Wednesday. The government turned down the opposition's request for a holiday on 24 December, saying eight bills have to pass in the seven-day session.",
+          "whyItMatters": "With little time left, the disruption puts the GST amendment bills and other legislation at risk.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.outlookindia.com/national/india-breaking-news-live-updates-parliament-winter-session-pm-modi-varanasi-visit-up-punjab-election-2027-asansol-coal-mine-rescue-dec-22"
+        },
+        {
+          "headline": "Modi in Varanasi: women's seat quota to apply from 2029",
+          "summary": "In his constituency, the prime minister opened a 100-bed eye hospital and held a roadshow. He said a 33% quota for women in the Lok Sabha and state assemblies will apply from 2029, and attacked the record of the Samajwadi Party.",
+          "whyItMatters": "It is an early pitch for Uttar Pradesh's 2027 election, as parties compete with schemes aimed at women.",
+          "category": "india",
+          "sourceUrl": "https://www.outlookindia.com/national/india-breaking-news-live-updates-parliament-winter-session-pm-modi-varanasi-visit-up-punjab-election-2027-asansol-coal-mine-rescue-dec-22"
+        },
+        {
+          "headline": "No new UK immigration rule changes today",
+          "summary": "No new Statement of Changes or Home Office rule announcement was found today. The latest rules are still HC 791 of 10 December. The GOV.UK pages could not be opened directly in this run, so this check relied on GOV.UK search results and law-firm summaries.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Key dates from HC 791 for Skilled Workers",
+          "summary": "On 1 January 2027 the Immigration Salary List closes, and a revised Temporary Shortage List applies until 31 July 2028. On 4 January a new credibility test starts for family visas; the financial threshold does not change. On 27 January the standard qualifying period for Skilled Worker settlement (ILR) rises from five years to ten.",
+          "whyItMatters": "Indian Skilled Workers close to five years in the UK should check now whether they qualify for the five-year route and when their window opens.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "India beat Sri Lanka by five wickets in the first T20I",
+          "summary": "Sri Lanka made 168 for 8, led by Kamindu Mendis with 58 off 26 balls and Lahiru Udara with 45. Axar Patel took 4 for 26. India reached 169 for 5 with 21 balls to spare, with Abhishek Sharma making 48 and Ishan Kishan 41.",
+          "whyItMatters": "The second match is in Cuttack on Thursday 24 December at 13:30 GMT, and the third is in Pune on 27 December.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.deccanherald.com/sports/india-beat-sri-lanka-by-5-wickets-in-first-t20i-4264307"
+        },
+        {
+          "headline": "Starship Flight 16: the ship tries to land on the tower tonight",
+          "summary": "After Monday's booster catch, Ship 43 reached orbit and released 24 Starlink V3 satellites. SpaceX plans to bring it back to the launch tower about 22.5 hours after liftoff, which is roughly 19:30 to 19:45 GMT tonight, but only if its systems check out. When this briefing was written, the result was not yet known.",
+          "whyItMatters": "Catching both stages on the same flight would be a big step towards fast, full reuse.",
+          "category": "space",
+          "badge": "developing",
+          "sourceUrl": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+        },
+        {
+          "headline": "Ariane 6 and Europe's weather satellite are still aiming for 00:36 GMT",
+          "summary": "The last announced target for the Metop-SG B1 launch from French Guiana is 00:36 GMT on Wednesday, after high winds caused three delays. No new date had been confirmed when this briefing was written. There were no new ISRO announcements today.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.eumetsat.int/metop-sgb1/launch"
+        },
+        {
+          "headline": "FTSE 100 closes at 10,802.32, up 0.45%, its fourth gain in a row",
+          "summary": "The FTSE 100 closed on Tuesday 22 December up 48.87 points. Oil companies led the gains, with Shell up 2.4% and BP up 1.6%. Reckitt fell 7.7% after cutting its sales growth outlook for the second time in two months, citing China, and Anglo American fell 6.1% after Chile suspended its Los Bronces mine for 10 days.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aol.co.uk/articles/oil-majors-climb-ftse-100-172853000.html"
+        },
+        {
+          "headline": "India: Sensex closes at 82,831.56, down 0.54%, a second day of falls",
+          "summary": "At Tuesday's close, the Sensex was down 446.26 points and the Nifty 50 was down 97.35 points (-0.38%) at 25,465.20. At its lowest point the Sensex was almost 1,000 points down. Brent above $90, a weaker rupee at about 92.8 to the dollar, foreign selling and the US chip vote all weighed on shares.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+        },
+        {
+          "headline": "Wall Street, still trading: chip stocks fall after Congress passes the China export bill",
+          "summary": "At 12:10 ET (17:10 GMT), the S&P 500 was at 7,288.85 (-0.8%), the Dow was down 0.3% and the Nasdaq Composite was down 1.6%. The Philadelphia chip index was down about 6%, with AMD down about 7% and Nvidia down about 5%. The Conference Board's consumer confidence index fell about 10 points to 92.2.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-morning",
       "type": "briefing",
