@@ -1,7 +1,179 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23T06:52:37Z",
+  "lastUpdated": "2026-12-23T18:50:50Z",
   "entries": [
+    {
+      "id": "2026-12-23-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T18:50:50Z",
+      "title": "Evening Briefing · 23 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/8c1frvvWbTdpXNsMYpdCLR",
+      "headlines": [
+        "Ukraine's Christmas truce starts at 21:01 GMT tonight, after Russian strikes killed at least 15 people across the country in a day.",
+        "The FTSE 100 closes at a two-week high, up 0.97%, as Altria and Japan Tobacco make a 'final' £40-a-share cash offer for Imperial Brands.",
+        "Hotter US inflation (core PCE 3.4%) lifts bets on a Fed rate rise in January, but Wall Street is edging higher.",
+        "India's coal minister tells the Lok Sabha that 58 miners were trapped by the Chinakuri blast and 42 bodies have been found.",
+        "India condemns Pakistan's air strikes in Afghanistan, which killed at least 19 people."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Ukraine's Christmas truce begins tonight after a day of heavy Russian strikes",
+          "summary": "A 48-hour ceasefire brokered by the US starts at 23:01 Kyiv time (21:01 GMT). In the hours before it, Russia fired nearly 30 ballistic missiles and more than 140 drones, and local officials say at least 15 people were killed and 66 hurt in a day, with power, heating and water cut in parts of Kyiv.",
+          "whyItMatters": "Update from this morning: the death toll has risen and the start time is confirmed. Russia has broken earlier truces, so whether this one holds is the first test of the US plan, which also covers New Year and Orthodox Christmas.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+        },
+        {
+          "headline": "Trump tells Iran to give in or face a US decision in January, as the UN reports progress on Hormuz",
+          "summary": "Speaking in Florida, Trump warned Iran to surrender or face a US decision next month, without announcing new strikes. The UN said talks in Tehran had made progress on a mechanism to let ships through the Strait of Hormuz, but it needs political agreement first. More ships were hit near Hormuz and Oman.",
+          "whyItMatters": "Brent crude fell to about $90.50 from $93.40 on the lower risk of immediate US action. That helped Indian shares and hurt UK oil stocks today.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
+        },
+        {
+          "headline": "Security Council picks Catherine Pollard as interim UN Secretary-General, reports say",
+          "summary": "The Security Council is reported to have backed Catherine Pollard of Guyana, unanimously, to lead the UN from 1 January when António Guterres's term ends, until about 28 February. The General Assembly still has to approve her.",
+          "whyItMatters": "She would be the first woman to lead the UN. The interim choice suggests the race for a full-term successor is not settled yet.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.democracynow.org/2026/12/23/headlines"
+        },
+        {
+          "headline": "Altria and Japan Tobacco make a 'final' £40-a-share cash offer for Imperial Brands",
+          "summary": "The two tobacco groups raised their proposal to £40 a share in cash, valuing Imperial Brands at about £30.2bn, and called it their best and final offer. They urged shareholders to push the board to extend Thursday's 17:00 GMT deadline to firm up a bid. Imperial shares rose about 7%.",
+          "whyItMatters": "It would be one of the biggest takeovers of a FTSE 100 company in years. Imperial's board has not yet said publicly whether it will engage.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326"
+        },
+        {
+          "headline": "Police merger plan: reports say at least 20 forces, and No 10 calls it speculation",
+          "summary": "Following this morning's reports, The Times and GB News say Andy Burnham's plan would cut England and Wales's 43 police forces to a minimum of 20, with reforms due in the new year. The Home Secretary and the Met chief are reported to have favoured 8 to 10 larger forces. A government spokesman called the reports purely speculative.",
+          "whyItMatters": "It would be the biggest change to policing structure in decades, but nothing has been announced yet.",
+          "category": "uk",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://uklive.substack.com/p/rise-and-shine-with-uklive-wednesday-da3"
+        },
+        {
+          "headline": "Chinakuri mine blast: 58 were trapped and 42 bodies have been found, minister says",
+          "summary": "Coal Minister G Kishan Reddy told the Lok Sabha that 61 workers were in the Chinakuri No. 3 mine near Asansol when it exploded on 13 December. Three near the entrance were rescued and 58 were trapped. 42 bodies have been located and 36 brought out of the flooded mine. DNA tests have identified 25, and 83 rescue teams are deployed.",
+          "whyItMatters": "These are the first official figures in Parliament. The workers came from six states, and a high-level inquiry was set up on 17 December.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://thefederal.com/category/news/parliament-winter-session-live-gst-delhi-laws-and-anti-doping-bills-on-agenda-267122"
+        },
+        {
+          "headline": "Lok Sabha debates GST bills that would remove officers' powers of arrest",
+          "summary": "Finance Minister Nirmala Sitharaman moved three GST amendment bills. They drop the power to arrest, raise the threshold for prosecution from ₹1 crore to ₹5 crore, cut the general penalty cap and scrap notices for amounts under ₹10,000. Debate was under way this evening, but passage had not been confirmed when this went out. Parliament also agreed to debate tribal protests on 28 and 29 December.",
+          "whyItMatters": "The changes would make GST much less of a criminal matter for businesses. If passed, the IGST changes start on 1 January 2027 and most others on 1 April 2027.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/finance/news/govt-tables-3-gst-bills-to-scrap-arrest-powers-ease-taxpayer-compliance-126122100527_1.html"
+        },
+        {
+          "headline": "India condemns Pakistan's air strikes on Afghanistan",
+          "summary": "The Ministry of External Affairs said Pakistan's early-morning strikes on Afghan territory, which killed at least 19 people including civilians, were part of a series of heinous acts of aggression and broke international law. It restated India's support for Afghanistan's sovereignty.",
+          "whyItMatters": "The death toll is up from the 12 reported this morning. India's quick and strongly worded statement shows its closer ties with Kabul and adds to tension with Islamabad.",
+          "category": "india",
+          "sourceUrl": "https://www.deccanherald.com/india/heinous-acts-of-aggression-india-condemns-pakistans-airstrikes-on-afghanistan-4265462"
+        },
+        {
+          "headline": "No new UK immigration rule changes today. HC 791 is still the latest",
+          "summary": "No new Statement of Changes was found for 22 or 23 December. The GOV.UK Home Office news page could not be checked directly this run. The confirmed HC 791 dates still apply: on 1 January 2027 the Immigration Salary List is replaced by a Temporary Shortage List, with certificates of sponsorship issued before then judged under the old rules. From 27 January 2027 the standard Skilled Worker route to settlement becomes 10 years. Five years remains for those earning at least £50,271, and for some public-service and care roles.",
+          "whyItMatters": "For Skilled Workers, including many Indian nationals, who want the five-year route under the salary or care options, HC 791 sets a one-off window: apply within 28 days of reaching five years, or before the permission you hold on 27 January 2027 runs out. There are no fee changes in HC 791.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Boxing Day Test: Santner back for New Zealand, who lead Australia 1-0",
+          "summary": "Mitchell Santner has recovered from a broken hand and joins New Zealand's squad for the third Test at the MCG, starting 26 December. Ajaz Patel goes home. New Zealand won in Adelaide by 77 runs after a draw in Perth.",
+          "whyItMatters": "Australia have to win in Melbourne to keep the series alive. Santner's left-arm spin gives New Zealand more balance.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test"
+        },
+        {
+          "headline": "Liverpool go to Hull on Boxing Day without Araújo, and van Dijk is a doubt",
+          "summary": "Ronald Araújo is suspended after his fifth yellow card, Virgil van Dijk has a knee problem and had not trained this week, and Hugo Ekitiké is out after Achilles surgery. Elsewhere, Aston Villa and Leeds both lose a midfielder to suspension for their Boxing Day game.",
+          "whyItMatters": "Boxing Day starts a busy run of league games, so squad depth will be tested.",
+          "category": "sport",
+          "sourceUrl": "https://fanbanter.co.uk/football-injury-and-suspension-news-23-december-2026"
+        },
+        {
+          "headline": "ISRO's year in review: NavIC grows and private rockets arrive",
+          "summary": "Year-end reviews list ISRO's 2026 milestones: NavIC now has four NVS satellites after NVS-03 in October, EOS-05 became India's first geosynchronous imaging satellite, and Skyroot's Vikram-1 was the first private orbital launch from India. ISRO also transferred 83 technologies to industry.",
+          "whyItMatters": "NVS-04 and NVS-05 are next, and the Moon programme expands in 2027 with Chandrayaan-4 and -5. As reported this morning, the uncrewed Gaganyaan test is expected to slip to 2027.",
+          "category": "space",
+          "sourceUrl": "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-space-private-sector-push-new-frontiers-4264936"
+        },
+        {
+          "headline": "FTSE 100 closes at 10,907.42, up 0.97%, a fifth straight gain",
+          "summary": "London closed at its highest level since 9 December, up 105 points. Imperial Brands rose about 7% on the takeover offer, and Anglo American (+2.6%) and Halma (+2.1%) also gained. BP and Ithaca slipped as Brent fell about 3% to $90.47.",
+          "whyItMatters": "The index is up 3.9% in five sessions in a Christmas rally. London closes early at 12:30 GMT tomorrow.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-climbs-to-two-week-high-as-santa-rally-gathers-pace/"
+        },
+        {
+          "headline": "India: Sensex closes at 82,965.33 (+0.16%) and Nifty at 25,526 (+0.24%)",
+          "summary": "Indian shares ended a two-day losing run after a choppy session. They recovered as oil fell back from above $93 once Trump ruled out immediate action against Iran. Pharma and consumer stocks led (Cipla +3%, Eternal +3%), while IT fell 1.3% (Tech Mahindra -3.1%, TCS -1.4%). Small caps rose 1.2%.",
+          "whyItMatters": "Both indices are still down about 2.8% in December, and foreign investors are still selling.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+        },
+        {
+          "headline": "Wall Street, still trading: small gains despite hotter inflation",
+          "summary": "As of about 12:31 pm ET: Dow 49,882 (+0.20%), S&P 500 7,337 (+0.26%), Nasdaq Composite 24,852 (+0.43%). November core PCE inflation came in at 3.4% a year, above the 3.3% expected and the highest since 2023. Traders now put the chance of a Fed rate rise in January at about 83%, and the 10-year yield is just above 5%.",
+          "whyItMatters": "These are intraday figures, not closes. US markets close early tomorrow and are shut on Christmas Day.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-morning",
       "type": "briefing",
