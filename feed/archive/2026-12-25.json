@@ -1,7 +1,152 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-25T06:47:00Z",
+  "lastUpdated": "2026-12-25T18:50:30Z",
   "entries": [
+    {
+      "id": "2026-12-25-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T18:50:30Z",
+      "title": "Evening Briefing · 25 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/XwKjj5rU6hV2gfFoACzt92",
+      "headlines": [
+        "Ukraine's Christmas truce enters its last hours with no extension agreed; Moscow says it is holding despite thousands of alleged violations",
+        "King Charles warns new technology could do great harm in his first Christmas broadcast from Highgrove",
+        "Iran claims two more tankers hit mines near Hormuz; the US calls the unconfirmed claim a lie",
+        "Awami League sets a new date for Sheikh Hasina's return to Bangladesh: 28 December via Benapole",
+        "Blast at an illegal coal mine in Meghalaya kills Assam workers, with others feared trapped"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 2
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Ukraine's Christmas truce: Kremlin says it holds despite thousands of alleged violations",
+          "summary": "The US-brokered 48-hour ceasefire expires at 21:01 GMT tonight. In a day, Ukraine reported 101 clashes, over 4,000 kamikaze drones and 655 shelling attacks, while Russia counted 3,210 Ukrainian violations. The Kremlin says it will keep observing the truce, but Ukraine and its European allies' call for an extension of about two weeks has had no reply.",
+          "whyItMatters": "Long-range strikes have largely stopped, and whether that lasts past tonight tests the planned New Year and Orthodox Christmas truces.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+        },
+        {
+          "headline": "Iran says two more tankers hit mines near Hormuz, and the US says it is lying",
+          "summary": "Iran's military said two unnamed tankers caught fire after striking mines east of the strait. No one has independently verified the claim. US Treasury Secretary Scott Bessent said the Revolutionary Guards were lying and that the strait is open to all shipping except Iran's, which is under a US naval blockade.",
+          "whyItMatters": "The claims and the drop in traffic keep oil near 90 dollars, which feeds into UK and Indian fuel prices.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+        },
+        {
+          "headline": "Pope Leo XIV urges an awakening of conscience in his Urbi et Orbi address",
+          "summary": "In his Christmas Day message, the Pope asked people to wake from the slumber of reason and responsibility behind today's tragedies. He named the suffering of children in Ukraine and Gaza and the war in Sudan, and condemned grave violations of international humanitarian law.",
+          "whyItMatters": "It adds moral pressure on the conflicts it names, including the Ukraine truce that ends tonight.",
+          "category": "world",
+          "sourceUrl": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+        },
+        {
+          "headline": "King's Christmas message: technology must not eclipse human values",
+          "summary": "In his first Christmas broadcast recorded at Highgrove, King Charles said new technology's potential was almost limitless, for great good and for great harm. He set compassion and faith against a troubled world, and looked back on his April US state visit and the Bayeux Tapestry's return to England.",
+          "whyItMatters": "It continues the King's public warnings about AI, which remains a live regulatory question for the government.",
+          "category": "uk",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
+        },
+        {
+          "headline": "Boxing Day falls on a Saturday, so Monday 28 December is the bank holiday",
+          "summary": "Every UK nation gets the substitute bank holiday on Monday 28 December. Banks and the London Stock Exchange stay shut until Tuesday 29 December.",
+          "whyItMatters": "Payments and any paperwork due early next week, including visa or employer documents, will move by a working day.",
+          "category": "uk",
+          "sourceUrl": "https://www.gov.uk/bank-holidays"
+        },
+        {
+          "headline": "Illegal rat-hole coal mine blast in Meghalaya kills Assam workers",
+          "summary": "An explosion on Thursday afternoon hit an illegal mine near Thangsko in East Jaintia Hills. A senior official says at least 10 workers from Assam's Darrang district died. Police have confirmed five deaths, and several more workers are feared trapped.",
+          "whyItMatters": "Rat-hole mining is banned but keeps causing deaths in Meghalaya, and the toll may change as rescuers reach the pit.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.onmanorama.com/news/india/2026/12/25/coal-mine-blast-kills-assam-workers-meghalaya.html"
+        },
+        {
+          "headline": "Awami League now says Hasina will return on 28 December via Benapole",
+          "summary": "Sheikh Hasina's party says she will cross on Monday morning through the Benapole land port in Jashore, and has asked supporters to gather in Sharsha. Bangladesh's home minister said the public would not let her back into politics. India's MEA says her travel documents are a matter for Dhaka.",
+          "whyItMatters": "She was sentenced to death in absentia and Dhaka wants her extradited, so any crossing from Indian soil strains India-Bangladesh ties.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.indiatvnews.com/news/world/sheikh-hasina-set-to-return-to-bangladesh-on-dec-28-awami-league-calls-supporters-to-gather-at-border-2026-12-25-1062865"
+        },
+        {
+          "headline": "No new UK immigration rule changes today; HC 791 is still the latest",
+          "summary": "Nothing newer than HC 791 (10 December) has been published. From 1 January 2027 the Immigration Salary List closes and a Temporary Shortage List applies, and a family-visa credibility test starts on 4 January. From 27 January the standard Skilled Worker settlement period becomes 10 years, with a 5-year route kept for some, such as those earning at least 50,271 pounds.",
+          "whyItMatters": "For Indian Skilled Workers and employers, a certificate of sponsorship assigned by 31 December keeps the current rules, and Monday's bank holiday leaves only a few working days.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "headline": "Arsenal spend Christmas six points clear going into Boxing Day",
+          "summary": "After 16 games Arsenal have 37 points, ahead of Manchester City (31), Brighton (30) and Liverpool (29), while Manchester United are bottom on 11. Saturday's fixtures include Newcastle v Man City and Hull City v Liverpool, and Arsenal visit Crystal Palace over the holiday weekend.",
+          "whyItMatters": "The holiday run of games often decides who keeps pace at the top, and Arsenal have not kept a clean sheet since 7 November.",
+          "category": "sport",
+          "sourceUrl": "https://www.foxsports.com/stories/soccer/premier-league-boxing-day-schedule-arsenal-man-city-man-united-relegation"
+        },
+        {
+          "headline": "Christmas Eve spacewalk cut short by a stuck clamp, so more ISS repairs are needed",
+          "summary": "NASA's Anil Menon and Canada's Joshua Kutryk spent 6 hours 20 minutes working to replace a failed ammonia pump module. They removed two of four fluid lines before a stuck clamp stopped progress. NASA plans more spacewalks, with dates being re-evaluated.",
+          "whyItMatters": "The ammonia loop cools the station's systems, and the spare pump cannot go in until the remaining lines come off.",
+          "category": "space",
+          "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+        },
+        {
+          "headline": "Markets closed for Christmas: FTSE 100 10,946.32 (+0.36%), Dow 50,539 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq 25,187 (+0.63%)",
+          "summary": "These are Thursday 24 December closes from half-day sessions; no market traded today. The FTSE notched a sixth straight gain, and Wall Street rose on the extended US-China trade truce and big tech buying. US markets reopen on Monday 28 December and London on Tuesday 29 December.",
+          "whyItMatters": "The weekend's news, especially China's response to the chip bill, decides the next move.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+          "headline": "India: Sensex closed at 82,179.20 (-0.95%) and Nifty 50 at 25,280.40 (-0.96%)",
+          "summary": "These are Thursday 24 December closes. IT, FMCG and realty shares each fell about 2% as US inflation raised Fed rate-rise talk and Brent stayed near 90 dollars. Indian markets reopen on Monday 28 December.",
+          "whyItMatters": "Gulf shipping risk and oil prices are the main overhang when trading resumes.",
+          "category": "markets",
+          "sourceUrl": "https://www.newsdrum.in/business/stock-market-closing-december-24-2026-christmas-eve-selloff-sensex-nifty-it-stocks-12944614"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-morning",
       "type": "briefing",
