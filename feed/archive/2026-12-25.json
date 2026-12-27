@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-25T06:47:00Z",
+  "entries": [
+    {
+      "id": "2026-12-25-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T06:47:00Z",
+      "title": "Morning Briefing · 25 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/Po6HvZoG2J4BieScrPEbXW",
+      "headlines": [
+        "Ukraine's Christmas truce mostly holds on its last day, and the Kremlin rebuffs calls to extend it",
+        "Trump says he will sign the bill curbing China's access to US AI chips; Beijing threatens retaliation",
+        "Suicide bombing at a funeral in northwest Pakistan kills at least 19",
+        "India proposes VPN user registration and WhatsApp interoperability in an online safety consultation",
+        "Markets shut for Christmas after Wall Street's half-day gains; Japan and China slip"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Ukraine truce mostly holding as it enters its final hours",
+          "summary": "The US-brokered 48-hour ceasefire that began at 21:01 GMT on Wednesday ends late tonight. Zelensky said no Russian missile strikes, glide bombs or mass drone attacks were recorded on Thursday, though Kyiv counts over 100 smaller violations and Moscow 346. Putin said he and Trump agreed on three separate truces, rebuffing Ukrainian and European calls to extend this one.",
+          "whyItMatters": "Whether fighting resumes tonight tests the US-led monitoring mechanism and whether the truce series can grow into wider talks, which remain deadlocked.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+        },
+        {
+          "headline": "Trump says he will sign the China AI-chip export bill",
+          "summary": "Trump told NBC News on Thursday that he would sign the bill, which passed Congress unanimously. It gives Congress more say over advanced chip exports, requires chip tracking to stop smuggling and pushes allies such as the Netherlands and Japan to tighten sales of chipmaking equipment to China. Beijing has threatened to retaliate, and Reuters reported China is weighing broad rare-earth export curbs.",
+          "whyItMatters": "It lands a day after the US-China trade truce was extended to July 2027, and US officials say that truce does not cover export controls.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+        },
+        {
+          "headline": "Funeral bombing kills at least 19 in Pakistan's Khyber district",
+          "summary": "A suicide bomber struck funeral prayers in Khyber district, on the Afghan border, on Thursday. Police put the toll at at least 19 with more than a dozen injured, while AFP quotes a provincial spokeswoman giving 27 dead and 37 injured. No group has claimed it, and the Pakistani Taliban denied involvement.",
+          "whyItMatters": "It comes a day after Pakistani air strikes on Afghanistan that India condemned, adding to tension along a volatile border.",
+          "category": "world",
+          "sourceUrl": "https://www.al-monitor.com/originals/2026/12/bombing-funeral-northwest-pakistan-kills-least-19-police-say"
+        },
+        {
+          "headline": "Hormuz traffic falls by two-fifths as attacks on Gulf shipping spread",
+          "summary": "Ship transits through the Strait of Hormuz fell 41% last week, to 126 from 215, according to Kpler and MarineTraffic data. Beyond Iran's unverified claims of mined tankers, vessels were hit off Fujairah, near Iraq's Basra terminal and off Shinas in Oman, with no crew hurt.",
+          "whyItMatters": "Fewer transits keep oil near 90 dollars a barrel, which feeds into fuel prices and inflation in both the UK and India.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+        },
+        {
+          "headline": "The King's Christmas message airs at 3pm, recorded at Highgrove",
+          "summary": "King Charles recorded this year's broadcast at Highgrove in Gloucestershire, the first time it has been filmed there. It airs at 15:00 on BBC, ITV, Sky and the Royal Family's YouTube channel. The Palace's previews point to kindness and loneliness as themes.",
+          "whyItMatters": "The message is the monarch's main personal address of the year and usually reflects on national and world events.",
+          "category": "uk",
+          "sourceUrl": "https://www.lbc.co.uk/article/when-king-speech-christmas-2026-5Hjdpnx_2/"
+        },
+        {
+          "headline": "Rough-sleeping pledge reaches its Christmas Day deadline",
+          "summary": "Andy Burnham promised that everyone sleeping rough in England would be offered a way off the streets by today. By the end of November almost 6,000 people had received at least one offer, just under two-thirds of the more than 9,000 estimated in September. The government says it is on track, and the December figure that settles it is due in January.",
+          "whyItMatters": "It is one of the Prime Minister's most personal early pledges, and January's data will be the first hard test of it.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.lbc.co.uk/article/has-andy-burnham-tackled-rough-sleeping-christmas-5HjdpsS_2/"
+        },
+        {
+          "headline": "IT ministry floats VPN registration and messaging-app interoperability",
+          "summary": "The Ministry of Electronics and IT published an online safety consultation paper on Thursday. Ideas include VPN providers registering users, letting smaller apps message WhatsApp users, mandatory labels for AI-generated content, age checks and a tiered grievance system. Feedback is open until 31 January 2027, and these are not final rules.",
+          "whyItMatters": "If adopted, it would reshape how big platforms and VPNs operate in India. Ministers cite more than 66 lakh digital-arrest scam complaints over five years.",
+          "category": "india",
+          "badge": "proposal",
+          "sourceUrl": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/"
+        },
+        {
+          "headline": "Sheikh Hasina's planned border crossing: India and Bangladesh at odds",
+          "summary": "An aide told AP the ousted Bangladeshi leader will cross from West Bengal into Jashore by the night of 26 December. Dhaka says anyone convicted faces arrest on any route, and a Bangladeshi official claimed she was turned back on Tuesday, which Indian government sources deny. India's MEA says she must first obtain a travel document.",
+          "whyItMatters": "She was sentenced to death in absentia, so any crossing from Indian soil puts New Delhi's ties with Dhaka under strain.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://pressinsider.com/news/sheikh-hasina-return-bangladesh-border-petrapole/"
+        },
+        {
+          "headline": "No new UK immigration rule changes; HC 791 is still the latest, with its first Skilled Worker changes in a week",
+          "summary": "Nothing new has been published since HC 791 on 10 December. From 1 January 2027 the Immigration Salary List closes and a Temporary Shortage List applies, and applications using a CoS issued before 1 January are decided under the old rules. A family-visa credibility test starts on 4 January, and from 27 January the standard Skilled Worker settlement period becomes 10 years, with a 5-year route kept for some, such as those earning at least 50,271 pounds.",
+          "whyItMatters": "For Indian Skilled Workers and employers, a certificate of sponsorship assigned by 31 December keeps the current rules, and anyone close to five years should note the 27 January switch.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "headline": "Boxing Day Test: Cummins and Hazlewood back as Australia chase New Zealand",
+          "summary": "The third Test at the MCG starts at 23:30 GMT tonight. Australia made four changes: Pat Cummins and Josh Hazlewood return, Todd Murphy and Jake Weatherald come in, and Mitchell Starc is out injured. New Zealand lead the series 1-0 after winning in Adelaide by 77 runs.",
+          "whyItMatters": "Defeat would leave Australia 2-0 down with one match left, so they would lose the series.",
+          "category": "sport",
+          "sourceUrl": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026"
+        },
+        {
+          "headline": "Atlas V being stacked for Starliner's first cargo flight on 19 January",
+          "summary": "United Launch Alliance has begun stacking the Atlas V that will carry Boeing's uncrewed Starliner-1 cargo mission to the International Space Station, scheduled for 19 January 2027.",
+          "whyItMatters": "A clean flight is key to Boeing getting Starliner back on track as NASA's second crew vehicle.",
+          "category": "space",
+          "sourceUrl": "https://behindtheblack.com/behind-the-black/points-of-information/december-24-2026-quick-space-links/"
+        },
+        {
+          "headline": "SpaceX Starlink launch from California moves to Boxing Day",
+          "summary": "A Falcon 9 carrying Starlink 15-21 was held on Wednesday because an aircraft strayed into the launch area. It is now due to fly from Vandenberg on 26 December, between 19:18 and 23:18 GMT.",
+          "category": "space",
+          "sourceUrl": "https://lompocrecord.com/news/local/military/vandenberg/spacex-falcon-9-launch-rescheduled-for-dec-26/article_c5542201-7774-5475-a223-d222158847fc.html"
+        },
+        {
+          "headline": "Wall Street closes higher in the half-day session: Dow 50,539 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq 25,187 (+0.63%)",
+          "summary": "These are Thursday 24 December closes from a session that ended at 13:00 ET. The extended US-China trade truce and strength in big tech and AI shares drove the rise. US markets are closed today and reopen on Monday 28 December.",
+          "whyItMatters": "China's response to the chip bill is the main risk when trading resumes.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        },
+        {
+          "headline": "FTSE 100 closed at 10,946.32 (+0.36%), a sixth straight gain",
+          "summary": "London closed early at 12:30 GMT on Thursday, up 38.90 points, led by Imperial Brands and Endeavour Mining. The London Stock Exchange is closed today and on Monday 28 December, and reopens on Tuesday 29 December.",
+          "category": "markets",
+          "sourceUrl": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+          "headline": "India: Sensex closed at 82,179.20 (-0.95%) and Nifty 50 at 25,280.40 (-0.96%)",
+          "summary": "These are Thursday 24 December closes. IT, FMCG and realty shares each fell about 2% as stubborn US inflation raised bets on a Fed rate rise and Brent stayed near 90 dollars. Indian markets are closed today for Christmas and reopen on Monday 28 December.",
+          "category": "markets",
+          "sourceUrl": "https://www.newsdrum.in/business/stock-market-closing-december-24-2026-christmas-eve-selloff-sensex-nifty-it-stocks-12944614"
+        },
+        {
+          "headline": "Asia, still trading: Nikkei and Shanghai slip on the chip-bill news",
+          "summary": "The Nikkei 225 was at 60,242.34 (-0.62%) at 14:55 Tokyo time, and the Shanghai Composite at 3,561.61 (-0.62%) with Shenzhen down 1.47% at 14:11 Beijing time. Chip shares led Tokyo lower, and Tokyo core inflation rose to 3.1%. Hong Kong, South Korea and Australia are closed.",
+          "category": "markets",
+          "badge": "update",
+          "sourceUrl": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        }
+      ]
+    }
+  ]
+}
