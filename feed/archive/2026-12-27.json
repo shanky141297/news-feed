@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-27T18:51:43Z",
+  "entries": [
+    {
+      "id": "2026-12-27-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T18:51:43Z",
+      "title": "Evening Briefing · 27 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/2h1D5mvsKwsjGTDx9TpcGG",
+      "headlines": [
+        "Israel bombs Lebanon's Bekaa Valley a day after killing Hezbollah's military chief",
+        "Russian overnight strikes kill four across Ukraine as Zelensky appeals for air defence",
+        "Hasina reported to be in Kolkata ahead of Monday's planned border crossing",
+        "João Pedro hat-trick gives Chelsea a 3-1 win at Coventry; Man Utd beat Forest 2-0",
+        "No new UK immigration rules today; the Immigration Salary List closes after Thursday 31 December"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 5
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Israel widens strikes to Lebanon's Bekaa Valley after killing Hezbollah's military chief",
+          "summary": "Update on this morning: a day after killing Hezbollah commander Mohammed Ali Sharf south of Beirut, Israeli jets carried out more than 17 strikes around Nabi Chit in the eastern Bekaa Valley on Sunday, after Israel's first evacuation warning in Lebanon since early September. Two Lebanese civil defence workers were hurt. President Joseph Aoun called it a dangerous escalation; Israel's prime minister said operations would go on.",
+          "whyItMatters": "It is the heaviest Israeli action since the June ceasefire and puts that truce under real strain heading into the new year.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+        },
+        {
+          "headline": "Russian overnight strikes kill four in Ukraine; Zelensky asks allies for air defence",
+          "summary": "Russian drones and missiles hit energy infrastructure and homes overnight into Sunday, killing four people and wounding at least 12, Zelensky said; damage was reported in eight regions, and a drone partly destroyed a Red Cross warehouse near Odesa. He counted more than 1,750 drones and 87 missiles fired at Ukraine this week and appealed for anti-ballistic defences.",
+          "whyItMatters": "It follows his warning of a big attack before New Year; the next 48-hour ceasefire is due to run from 31 December to 2 January.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.yahoo.com/news/world/articles/zelenskyy-accuses-russia-deadly-overnight-124323180.html"
+        },
+        {
+          "headline": "Chad says 56 soldiers died in a Boko Haram attack; stampedes kill dozens in Cameroon and Nigeria",
+          "summary": "Chad's army said a Christmas Eve attack in the Lake Chad region killed 56 soldiers and wounded 145, and claimed more than 200 militants died. Separately, at least 21 people died in a stampede before a concert in Yaoundé, Cameroon, and at least 20 women at a Christmas food handout in Bauchi state, Nigeria.",
+          "whyItMatters": "The toll shows the Boko Haram insurgency around Lake Chad remains a serious threat to the region's armies.",
+          "category": "world",
+          "sourceUrl": "https://morningstaronline.co.uk/article/world-brief-december-27"
+        },
+        {
+          "headline": "Colder end to the year: snow possible on northern hills from Wednesday",
+          "summary": "The Met Office expects showers all week, with winds turning northerly from Wednesday; daytime highs could fall to about 4C in the north and 6C in the south, with snow on higher ground and perhaps lower parts of Scotland. Two flood warnings (Felixstowe ferry terminal and a Keswick campsite) and 17 flood alerts were in force on Sunday.",
+          "whyItMatters": "New Year's Eve travel and celebrations in northern England and Scotland could be affected; check forecasts before travelling.",
+          "category": "uk",
+          "sourceUrl": "https://uk.news.yahoo.com/met-office-forecasts-years-eve-130728053.html"
+        },
+        {
+          "headline": "£100 Household Energy Payment for about 20 million homes: start date unclear",
+          "summary": "Reports say the government's one-off £100 payment to households in council tax bands A to D will start reaching bank accounts from Monday, shown as GOV ENERGY PAYMENT. Earlier coverage said January, and no official start date has been confirmed.",
+          "whyItMatters": "It is meant to soften the 26% rise in the energy price cap; a separate £100m council fund covers vulnerable households outside bands A to D.",
+          "category": "uk",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://www.birminghammail.co.uk/news/midlands-news/andy-burnham-planning-new-cost-35108113"
+        },
+        {
+          "headline": "Hasina reported to be in Kolkata ahead of Monday's planned border crossing",
+          "summary": "Update on this morning: Awami League leaders say Sheikh Hasina travelled from Delhi to Kolkata on Sunday and will head for the Petrapole-Benapole crossing on Monday morning (they give times from 8am to 11am). Neither India nor West Bengal has confirmed her movements. Dhaka says she can return only through extradition and faces arrest; tribunal officials inspected Benapole and cargo through the crossing has been halted.",
+          "whyItMatters": "A crossing would test India-Bangladesh relations and could spark more unrest in Bangladesh, where at least 10 people have died in related violence since 19 December.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.business-standard.com/india-news/sheikh-hasina-to-arrive-in-kolkata-today-security-tightened-along-border-126122700179_1.html"
+        },
+        {
+          "headline": "Chinakuri mine blast: 42 confirmed dead as rescue enters its 14th day",
+          "summary": "At the Chinakuri No. 3 coal mine in Paschim Bardhaman, West Bengal, 42 deaths are now confirmed after the 13 December explosion; 36 bodies have been recovered and about 20 workers are still feared trapped. Eastern Coalfields has begun paying compensation to families.",
+          "whyItMatters": "Together with this week's illegal-mine blast in Meghalaya, it puts mine safety, and inspector shortages flagged by a parliamentary panel, under scrutiny.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://kiosknews.app/article/6aeb7d785353fe70"
+        },
+        {
+          "headline": "Nine pilgrims, including two children, killed on the Bengaluru-Mysuru highway",
+          "summary": "An SUV hit a road divider near Bidadi in Ramanagara district early on Sunday, killing nine pilgrims and injuring two.",
+          "whyItMatters": "The expressway has faced repeated questions over road safety since it opened.",
+          "category": "india",
+          "sourceUrl": "https://kiosknews.app/article/6aeb7d785353fe70"
+        },
+        {
+          "headline": "Heavy snow shuts the Jammu-Srinagar highway for a third day",
+          "summary": "Snowfall and landslides kept the national highway closed, hundreds were rescued overnight in Doda, and snow-related deaths in Jammu and Kashmir reached seven on Saturday. Special trains are running for stranded travellers.",
+          "whyItMatters": "The Kashmir Valley depends on the highway for supplies during peak tourist season.",
+          "category": "india",
+          "sourceUrl": "https://thereader.ai/news/politics/top-news-of-the-day-december-27-2026-6b3112eaa97eaf4eb31b4566"
+        },
+        {
+          "headline": "Cricketer Mohammed Shami joins the RLD ahead of the 2027 UP election",
+          "summary": "The India fast bowler joined Jayant Chaudhary's Rashtriya Lok Dal, a BJP ally, at his Amroha farmhouse on Sunday.",
+          "whyItMatters": "It gives the RLD a high-profile face in western Uttar Pradesh before the state votes in 2027.",
+          "category": "india",
+          "sourceUrl": "https://thereader.ai/news/politics/top-news-of-the-day-december-27-2026-6b3112eaa97eaf4eb31b4566"
+        },
+        {
+          "headline": "No new UK immigration rule changes today; HC 791 is still the latest",
+          "summary": "GOV.UK's Immigration Rules updates page was last changed on 10 December 2026 (HC 791), and searches found no new Statement of Changes, fee change or Home Office announcement since then.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/updates"
+        },
+        {
+          "headline": "HC 791 countdown: Immigration Salary List closes after 31 December; settlement change on 27 January",
+          "summary": "From 1 January 2027 the Immigration Salary List closes and a revised Temporary Shortage List applies until 31 July 2028. From 4 January family visas get a new check that income is genuine (the threshold is unchanged). From 27 January the standard Skilled Worker route to settlement goes from five years to ten; five years remains for those on the required salary (reported as £50,271) and for transitional cases, who must apply within 28 days of reaching five years.",
+          "whyItMatters": "Indian Skilled Workers close to five years should check now whether they keep the five-year route and when their 28-day window falls.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "João Pedro hat-trick earns Chelsea a 3-1 win at Coventry",
+          "summary": "João Pedro scored on 7, 56 and 62 minutes in his first start since October before going off; Ephram Mason-Clark replied for Coventry after a VAR review. Chelsea move up to eighth.",
+          "whyItMatters": "It eases pressure on Chelsea, now two points off fifth, while Coventry stay 16th.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+        },
+        {
+          "headline": "Man Utd beat Nottingham Forest 2-0 to climb off the bottom",
+          "summary": "Youri Tielemans (47 minutes) and Marcus Rashford (51) scored early in the second half at Old Trafford, after Mason Mount had a first-half goal ruled out for offside.",
+          "whyItMatters": "United go to 14 points and above Crystal Palace, easing a relegation scare.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.espn.in/football/match/_/gameId/401879195/nottingham-forest-manchester-united"
+        },
+        {
+          "headline": "Tonight: leaders Arsenal at Crystal Palace, 19:00 GMT",
+          "summary": "Arsenal (37 points from 16 games) can go six clear of Manchester City with a win at Selhurst Park; Palace are in the bottom three on 12 points. The result was not in when this briefing was written.",
+          "whyItMatters": "After City and Brighton both won on Boxing Day, a win would restore Arsenal's cushion at the top.",
+          "category": "sport",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
+        },
+        {
+          "headline": "Boxing Day Test: New Zealand 109-3, trailing Australia by 119",
+          "summary": "Update on this morning: after bowling Australia out for 228 (Cummins 58, Rachin Ravindra 4-14), New Zealand reached 109-3 at stumps on day two, with Devon Conway out for 47. Day three starts at 23:00 GMT tonight.",
+          "whyItMatters": "New Zealand lead the three-match series 1-0, so a strong reply would put the Trans-Tasman Trophy within reach.",
+          "category": "sport",
+          "badge": "developing",
+          "sourceUrl": "https://sportnation.nz/article/boxing-day-test-kiwis-ram-home-advantage-over-flailing-aussies-at-mcg"
+        },
+        {
+          "headline": "ISRO lines up PSLV's return to flight for early 2027",
+          "summary": "A quiet day for launches. ISRO has finished a ground test of the PSLV third stage, the part that failed in January, and is reported to be aiming at a January 2027 return to flight, though no date is set. The first uncrewed Gaganyaan test (G1) is not expected before February 2027.",
+          "whyItMatters": "PSLV is India's workhorse rocket; several satellites, including TDS-01 and Oceansat-3A, are waiting for it.",
+          "category": "space",
+          "sourceUrl": "https://spacecraftindia.com/isro-launch-schedule-2026/"
+        },
+        {
+          "headline": "FTSE 100 last closed at 10,946.32 (+0.36%); London shut until Tuesday",
+          "summary": "Thursday 24 December half-day close, its sixth gain in a row, helped by the Imperial Brands takeover battle and the extended US-China trade truce. Monday 28 December is a bank holiday, so London reopens on Tuesday 29 December.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html"
+        },
+        {
+          "headline": "India: Sensex 82,179.20 (-0.95%), Nifty 50 25,280.40 (-0.96%) at Thursday's close",
+          "summary": "Thursday 24 December close; for the week the Sensex lost 1.76% and the Nifty 1.74%. Foreign investors sold about Rs 13,805 crore over the week, and a US 10-year Treasury yield above 5%, firmer crude and a weaker rupee weighed. Markets reopen on Monday 28 December.",
+          "whyItMatters": "Analysts watch 25,000 on the Nifty as support, with Hasina's border plan, US Fed minutes and monthly expiry in focus this week.",
+          "category": "markets",
+          "sourceUrl": "https://www.theindianwire.com/business/sensex-nifty-weekly-fall-final-week-2026-triggers-357187/"
+        },
+        {
+          "headline": "Wall Street: Dow 50,539 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq 25,187 (+0.63%)",
+          "summary": "Thursday 24 December half-day closes, lifted by the US-China trade-truce extension; the S&P 500 had its highest close since 13 November. US markets reopen on Monday 28 December, so nothing is trading this evening.",
+          "category": "markets",
+          "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T06:50:28Z",
+      "title": "Morning Briefing · 27 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/AaWU1WQER3citFDrGPP5Zu",
+      "headlines": [
+        "Israel kills Hezbollah's chief of staff in a strike near Beirut, the closest to the capital since the June ceasefire",
+        "Zelensky warns of a massive Russian strike before New Year as 3,000 Kyiv blocks go without heating",
+        "Hasina's return is set for Monday as Bangladesh sends tribunal prosecutors to the border to plan her arrest",
+        "Man City win 2-1 at Newcastle to go second; Liverpool held 1-1 at Hull",
+        "No new UK immigration rules; the Immigration Salary List closes on Thursday 31 December"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Israel kills Hezbollah's chief of staff in a strike south of Beirut",
+          "summary": "Hezbollah confirmed early on Sunday that its chief of staff, Mohammad Ali Sharaf, known as Hajj Abu Issa, was killed in an Israeli strike on the Doha al-Hoss area of Mount Lebanon on Saturday. An Israeli military official said he had been driving Hezbollah's effort to rebuild its forces since taking the post about a year ago.",
+          "whyItMatters": "It is the closest strike to Beirut since the US-brokered ceasefire in June and the first on a senior Hezbollah figure under Prime Minister Gadi Eisenkot's new government, so the risk of a wider flare-up rises.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://uk.news.yahoo.com/israel-kills-hezbollah-chief-staff-061700328.html"
+        },
+        {
+          "headline": "Zelensky warns of a massive strike before New Year as Kyiv loses heating",
+          "summary": "Updated from yesterday: Zelensky said Russia fired 11 ballistic missiles, some North Korean, plus dozens of drones as soon as the Christmas truce ended, and that Ukrainian intelligence expects another massive strike a few days before New Year. At least 3,000 apartment blocks in Kyiv were without heating, and the mayor said 14 people were hurt in the capital.",
+          "whyItMatters": "The next two-day truce is due on New Year's Eve; a large strike before then would test whether these short pauses mean anything.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
+        },
+        {
+          "headline": "Debris from an intercepted Houthi missile kills two women in Riyadh",
+          "summary": "Saudi Civil Defence said debris from a Houthi missile shot down over Riyadh on Saturday fell on homes, killing two women, an Egyptian and a Syrian, and injuring 24 people, eight of them Saudi citizens.",
+          "whyItMatters": "Deaths in the Saudi capital mark a serious escalation of Houthi fire at Saudi Arabia, adding to the strain on Gulf security and shipping.",
+          "category": "world",
+          "sourceUrl": "https://gulfnews.com/world/gulf/saudi/two-women-killed-24-injured-by-debris-from-intercepted-houthi-missile-in-riyadh-1.500796910"
+        },
+        {
+          "headline": "Frosty start, then rain and strong winds in the north; flood warnings still in force",
+          "summary": "No Met Office weather warnings were listed for Sunday as of Saturday evening. Expect a frosty start in northern England, Scotland and Northern Ireland, a mostly dry day in central and eastern England, and rain spreading across Scotland and Northern Ireland with very strong winds later. The Environment Agency had three flood warnings and 17 flood alerts in England on Saturday night.",
+          "whyItMatters": "It matters for anyone travelling on the last days of the holiday weekend; Monday stays windy and showery in the north, and the Met Office's warnings page has reported technical issues, so check it before setting out.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"
+        },
+        {
+          "headline": "Hasina's return set for Monday; Dhaka sends prosecutors to the border to plan an arrest",
+          "summary": "In a statement on Saturday, Sheikh Hasina rejected her death sentence and said she is coming home; the Awami League says she will cross at Petrapole-Benapole on Monday 28 December. Bangladesh's chief prosecutor said a 12-member war crimes tribunal team is visiting Benapole on Sunday to arrange her arrest, and the home minister ordered police and border guards to stop any push-in.",
+          "whyItMatters": "India has been sheltering her since August 2024 and says Dhaka's extradition request is being examined legally, so how she leaves Indian soil puts Delhi in a delicate spot with its neighbour.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.tribuneindia.com/news/world/bangladesh-steps-up-security-at-beenapole-border-crime-tribunal-prosecutors-to-seek-hasina-arrest-if-she-returns/"
+        },
+        {
+          "headline": "Meghalaya mine blast: at least eight Assam workers dead as the search goes on",
+          "summary": "Rescuers are still searching an illegal rat-hole coal mine in East Jaintia Hills after the explosion reported on Christmas Day. Assam Police say at least eight workers from Assam are dead; unconfirmed reports put the toll at ten.",
+          "whyItMatters": "Rat-hole mining was banned by the National Green Tribunal in 2014, so repeated deaths raise questions about how the ban is enforced.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://thereader.ai/news/politics/the-hindu-morning-digest-december-27-2026-6b308648a97eaf4eb31b44e2"
+        },
+        {
+          "headline": "Modi chairs the final day of the Chief Secretaries' conference",
+          "summary": "The sixth National Conference of Chief Secretaries ends in New Delhi today, chaired by Prime Minister Narendra Modi, with officials from every state and union territory.",
+          "whyItMatters": "The meeting sets shared priorities between the Centre and the states for the year ahead.",
+          "category": "india",
+          "sourceUrl": "https://english.dainikjagranmpcg.com/top-stories/december-27-2026-national-and-international-news/article-54672"
+        },
+        {
+          "headline": "No new UK immigration rule changes overnight; HC 791 is still the latest",
+          "summary": "Search results showed no new Statement of Changes, fee change or Home Office immigration announcement since HC 791, laid on 10 December 2026. The GOV.UK listing pages could not be opened directly this morning, so this rests on search results and legal summaries of HC 791.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "HC 791 countdown: Immigration Salary List closes 31 December, settlement changes 27 January",
+          "summary": "The Immigration Salary List closes on 31 December, and from 1 January the revised Temporary Shortage List applies until 31 July 2028. From 4 January a new credibility requirement applies to family visas, with the financial threshold unchanged. From 27 January the Skilled Worker qualifying period for settlement rises from five to ten years; the five-year route stays for those on the required salary and for transitional cases, and the one-time offer requires applying within 28 days of reaching five years.",
+          "whyItMatters": "Skilled Workers, including many Indian nationals, who are close to five years should check whether they qualify for the five-year route or the 28-day window before 27 January.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Boxing Day Test: Australia all out for 228 as Ravindra takes 4-14",
+          "summary": "Rachin Ravindra took career-best Test figures of 4-14 and Pat Cummins top-scored with 58. Steve Smith went for 27 to a one-handed, full-stretch catch by Glenn Phillips. New Zealand were 56-1 in reply at the last available update, 172 behind, with Tom Latham out for 29.",
+          "whyItMatters": "New Zealand have a real chance to take a first-innings lead at the MCG. Day three starts at 10am Melbourne time, 23:00 GMT tonight, half an hour earlier than usual.",
+          "category": "sport",
+          "sourceUrl": "https://www.1news.co.nz/2026/12/27/australia-rolled-for-228-at-mcg/"
+        },
+        {
+          "headline": "Man City win 2-1 at Newcastle to go second",
+          "summary": "Erling Haaland scored after 17 minutes, Jacob Murphy equalised on 41 after a Gianluigi Donnarumma error, and Jeremy Doku won it on 44. City have 34 points, second and three behind Arsenal, with Brighton third.",
+          "whyItMatters": "City's win cuts Arsenal's lead to three points before the leaders play tonight.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://global.espn.com/football/match/_/gameId/401878732/manchester-city-newcastle-united"
+        },
+        {
+          "headline": "Liverpool held 1-1 at Hull after a disputed equaliser",
+          "summary": "Alexis Mac Allister headed Liverpool ahead just before half-time, but John Egan equalised on 61 minutes while Joe Gomez was off the pitch on the referee's instruction after a challenge on him, leaving Liverpool aggrieved.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
+        },
+        {
+          "headline": "Today: Coventry v Chelsea, Man Utd v Forest, Palace v Arsenal",
+          "summary": "Three Premier League games today, all on Sky: Coventry v Chelsea at 2pm, Manchester United v Nottingham Forest at 4.30pm and Crystal Palace v Arsenal at 7pm (UK times).",
+          "category": "sport",
+          "sourceUrl": "https://www.footballwebpages.co.uk/20261227"
+        },
+        {
+          "headline": "Falcon 9 launches 27 Starlink satellites from California after delays",
+          "summary": "Updated from yesterday's evening briefing: the launch slipped again and lifted off from Vandenberg at 22:28 GMT on Saturday, with booster B1095 landing on a drone ship on its 10th flight. It was Falcon 9's first dedicated Starlink flight since 30 October.",
+          "whyItMatters": "SpaceX says launches for a US government satellite network had pushed its own Starlink flights aside, so this restarts the build-out of its broadband constellation.",
+          "category": "space",
+          "badge": "confirmed",
+          "sourceUrl": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+        },
+        {
+          "headline": "FTSE 100 last closed at 10,946.32 (+0.36%); London shut until Tuesday",
+          "summary": "Thursday 24 December half-day close, the sixth gain in a row, helped by the Imperial Brands takeover battle and the extended US-China trade truce. Monday 28 December is a bank holiday, so London reopens on Tuesday 29 December.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html"
+        },
+        {
+          "headline": "India: Sensex 82,179.20 (-0.95%), Nifty 50 25,280.40 (-0.96%) at Thursday's close",
+          "summary": "Thursday 24 December close. Worries about US interest rates and selling in IT and consumer-goods shares drove the fall. Indian markets reopen on Monday 28 December, with Hasina's border crossing also in view.",
+          "category": "markets",
+          "sourceUrl": "https://www.nationpress.com/business/sensex-sheds-786-as-us-rate-fears-bite"
+        },
+        {
+          "headline": "Wall Street: Dow 50,539 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq 25,187 (+0.63%)",
+          "summary": "Thursday 24 December half-day closes. The S&P 500 posted its highest close since 13 November on the US-China trade-truce extension. US markets reopen on Monday 28 December; no Asian markets trade today.",
+          "category": "markets",
+          "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        }
+      ]
+    }
+  ]
+}
