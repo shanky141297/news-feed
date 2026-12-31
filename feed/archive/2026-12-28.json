@@ -1,7 +1,156 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-28T06:52:22Z",
+  "lastUpdated": "2026-12-28T18:51:37Z",
   "entries": [
+    {
+      "id": "2026-12-28-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28T18:51:37Z",
+      "title": "Evening Briefing · 28 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/3Wt9KP8bMD4K2xQ4VkMBf2",
+      "headlines": [
+        "US strikes a military site and naval shipyard in Havana; Cuba cuts its remaining diplomatic ties",
+        "Sheikh Hasina turned back at the Bangladesh border; she says she will try again on another date",
+        "Wall Street slips on the Cuba strike and new US chip curbs; Indian shares recover to close up about 0.4%",
+        "Another tanker hit near Hormuz, the seventh vessel struck since 24 December; Iran's mine claims unverified",
+        "India's V Pranav wins the World Rapid chess title, beating Praggnanandhaa in the last round"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 1
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "US launches a precision strike on Cuba",
+          "summary": "US F-35s hit a military facility and a naval shipyard in the Port of Havana at about 07:00 GMT, which the White House says housed attack drones and missiles. One person was reported injured. Trump warned of a far heavier attack if Cuba retaliates; US officials said no further strikes are planned unless it does.",
+          "whyItMatters": "It is a sharp escalation after weeks of rising US-Cuba tension, at a time when the US is already engaged in the Iran war.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "headline": "Cuba calls the attack unjustified and severs remaining ties with Washington",
+          "summary": "President Diaz-Canel said Cuba keeps its right to defend itself, put the armed forces on full readiness and urged the UN to press for peace. AP reports Havana has cut its remaining diplomatic ties and ordered US diplomats to leave.",
+          "whyItMatters": "Whether Havana responds militarily decides if this stays a one-off strike or becomes a wider conflict.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/"
+        },
+        {
+          "headline": "Hormuz: seventh vessel hit since Christmas Eve",
+          "summary": "UKMTO says a tanker was struck by an unknown projectile in the Strait of Hormuz; all crew are safe and the ship continued its voyage. Iran's claim that three more tankers hit mines is still not independently confirmed. Trump said the US has total control of the strait.",
+          "whyItMatters": "Repeated attacks keep shipping insurance and oil prices high; Brent was near 88 dollars today.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.tribuneindia.com/news/world/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe"
+        },
+        {
+          "headline": "UK says it was not involved in the Cuba strike and urges restraint",
+          "summary": "The government said it is concerned by the overnight events, played no part in the US operation and is talking to the US and regional partners to avoid escalation. The UK embassy in Havana stays open; the FCDO advises against all but essential travel to Cuba.",
+          "whyItMatters": "Britons with Cuba trips booked should check FCDO advice and their insurer.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.lbc.co.uk/article/cuba-usa-trump-war-strikes-5HjdpyT_2/"
+        },
+        {
+          "headline": "Hasina denied entry at Benapole after Petrapole formalities",
+          "summary": "After completing Indian exit procedures at Petrapole, Sheikh Hasina was not allowed through by Bangladeshi authorities under PM Tarique Rahman's government. She said she will return on another date. India advised its nationals in Bangladesh to limit movement and avoid protests.",
+          "whyItMatters": "The stand-off puts India, which has hosted Hasina since 2024, in a delicate spot as Dhaka keeps demanding her extradition.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.nationalheraldindia.com/national/live-they-intended-to-overthrow-government-says-hasina-on-arrival-at-petrapole"
+        },
+        {
+          "headline": "No new UK immigration rule changes today",
+          "summary": "No new Statement of Changes, fee change or Home Office rules announcement has appeared since HC 791 was laid on 10 December 2026.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Skilled Worker settlement moves from 5 to 10 years on 27 January 2027",
+          "summary": "Under HC 791 the standard qualifying period for ILR on the Skilled Worker route doubles from 27 January. Five years stays open for some, including higher earners and certain care and public-sector workers, but they must apply within 28 days of reaching five years, and a refusal after 27 January cannot be retried on the five-year basis.",
+          "whyItMatters": "Indian Skilled Workers nearing five years should check now whether they qualify for the shorter route and plan the application date carefully.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Blundell's record hundred puts New Zealand 118 ahead at the MCG",
+          "summary": "New Zealand closed day three on 346-7 in reply to Australia's 228. Tom Blundell is 111 not out, the first New Zealander with three Test hundreds in Australia. New Zealand lead the four-Test series 1-0.",
+          "whyItMatters": "A win would give New Zealand a rare Test series victory in Australia with a match to spare.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://www.skysports.com/cricket/news/13628017/new-zealand-take-118-run-lead-in-third-test-against-australia-as-tom-blundell-scores-record-making-century"
+        },
+        {
+          "headline": "V Pranav is World Rapid chess champion",
+          "summary": "The 20-year-old Indian grandmaster beat R Praggnanandhaa in 48 moves in the final round in Istanbul to finish unbeaten on 10 out of 13, half a point clear of Magnus Carlsen. He is the second Indian to win the title after Viswanathan Anand.",
+          "whyItMatters": "It adds a major senior title to his 2025 world junior crown and underlines India's depth in elite chess.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown"
+        },
+        {
+          "headline": "Premier League: United off the bottom, Joao Pedro hat-trick then injury",
+          "summary": "Manchester United beat Nottingham Forest 2-0 to move up to 17th. Chelsea won 3-1 at Coventry with a Joao Pedro hat-trick before he went off with a knee problem. After Arsenal's 1-1 at Palace, their lead over Manchester City is four points.",
+          "whyItMatters": "The title race has tightened over the festive period.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.clickondetroit.com/sports/2026/12/27/premier-league-joao-pedro-goes-from-joy-of-hat-trick-to-pain-of-injury-in-chelseas-win-at-coventry/"
+        },
+        {
+          "headline": "India close: Sensex 82,519.08 (+0.41%), Nifty 50 25,390.65 (+0.44%) at 15:30 IST",
+          "summary": "Both indices opened lower after cyber incidents at Bank of India and Axis Bank, then turned higher on buying in banks, IT and realty. Bank of India fell 1.8%; Yes Bank jumped about 7.7% on reports SMFG may raise its stake.",
+          "whyItMatters": "The recovery suggests the bank incidents were seen as contained, though high oil keeps India's import bill in focus.",
+          "category": "markets",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/"
+        },
+        {
+          "headline": "US live, still trading: S&P 500 7,401.85 (-0.39%), Dow about 50,499 (-0.1%), Nasdaq about 24,988 (-0.8%) around 13:00 ET",
+          "summary": "Stocks fell from the open on the Cuba strike, with chipmakers sliding ahead of US curbs on Chinese access to advanced chips due Friday. Cruise lines and airlines also fell. Brent eased 0.7% to about 87.6 dollars and the 10-year Treasury yield was 5.04%.",
+          "whyItMatters": "It is a weak start to the year-end rally window, with Fed minutes due on Wednesday.",
+          "category": "markets",
+          "sourceUrl": "https://www.wdio.com/ap-top-news/us-stocks-fall-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/"
+        },
+        {
+          "headline": "FTSE 100 closed for the bank holiday; last close 10,946.32 (+0.36%) on Thursday 24 December",
+          "summary": "London was shut for the Boxing Day substitute holiday and reopens on Tuesday. Its last session was Thursday's half day, a sixth straight gain.",
+          "category": "markets",
+          "sourceUrl": "https://www.londonstockexchange.com/indices/ftse-100"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-morning",
       "type": "briefing",

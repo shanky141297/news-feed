@@ -1,7 +1,197 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-30T18:46:18Z",
+  "lastUpdated": "2026-12-31T06:46:07Z",
   "entries": [
+    {
+      "id": "2026-12-31-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31T06:46:07Z",
+      "title": "Morning Briefing · 31 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/JXJ9KvAVGz93TumMANC4d3",
+      "headlines": [
+        "Russia and Ukraine begin a second 48-hour New Year truce after swapping 350 prisoners each; more swaps due.",
+        "Wall Street falls for a third day as Fed minutes show most officials expect more rate rises in 2027.",
+        "India sets up a Delimitation Commission under retired Supreme Court judge Satish Chandra Sharma.",
+        "Today is the last day to apply for a two-year UK Graduate visa; from tomorrow it lasts 18 months.",
+        "Snow and gales forecast for New Year's Day; yellow cold-health alert across England until Monday."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 3
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 3
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 2
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Second New Year truce under way in Ukraine",
+          "summary": "The second of three US-brokered 48-hour ceasefires began at 23:01 Kyiv time on Wednesday (21:01 GMT) and runs until Friday night; US European Command says it is monitoring it. Russia and Ukraine exchanged 350 prisoners of war each on Wednesday, with another 350 each expected today. Hours before the truce, Russian strikes killed at least eight people across Ukraine, Kyiv says.",
+          "whyItMatters": "Russia still rejects a full ceasefire, but Kremlin aide Yuri Ushakov says a new round of talks may follow in January, possibly in Abu Dhabi. A third truce is planned for 5 to 7 January.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
+        },
+        {
+          "headline": "Iran's tanker claims unverified as oil prices fall",
+          "summary": "Iran's navy and Revolutionary Guards say six tankers were hit near the Strait of Hormuz on Tuesday and Wednesday but have not named any ship; the claims have not been independently confirmed. US officials deny that ships have hit mines in the traffic lanes. Brent crude settled 2.6% lower at 87.03 dollars on Wednesday.",
+          "whyItMatters": "Hormuz traffic is still far below pre-war levels, so any confirmed attack could move fuel prices quickly. For now the market is betting against a wider disruption.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+        },
+        {
+          "headline": "Cuba says drones cited for US strikes posed no threat",
+          "summary": "Cuban President Miguel Diaz-Canel said on Wednesday that the drones the US cited to justify its strike near Havana's port never threatened anyone. The strike was debated at the UN Security Council on Tuesday.",
+          "whyItMatters": "Washington and Havana give opposite accounts of whether any talks are under way, so the risk of further US action stays open.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+        },
+        {
+          "headline": "Snow, gales and Storm Eric threaten New Year's Day travel",
+          "summary": "The UK Health Security Agency has a yellow cold-health alert for all of England until 08:00 on Monday 4 January. The Met Office has yellow warnings for snow from 03:00 to 15:00 on Friday across parts of southern, central and eastern England, including north London, and much of south and mid Wales, with up to 10cm above 300m. Gusts of up to 70mph are expected in the far south-west from 03:00 to midday.",
+          "whyItMatters": "Expect possible disruption to New Year's Day travel; many places will see rain or sleet rather than settling snow.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.kentonline.co.uk/news/national/cold-health-alerts-issued-ahead-of-snow-and-gales-on-new-year-s-day-176060/"
+        },
+        {
+          "headline": "New Year Honours: knighthood for Nick Park, MBE for Lando Norris",
+          "summary": "More than 1,560 people are recognised in the King's New Year Honours 2027. Wallace and Gromit creator Nick Park, Lloyds chief executive Charles Nunn and Richer Sounds founder Julian Richer are knighted; Formula 1 driver Lando Norris and dancer Shirley Ballas receive MBEs, and cricketer Jonny Bairstow an OBE.",
+          "category": "uk",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.aol.com/articles/honours-list-2027-full-shirley-223449000.html"
+        },
+        {
+          "headline": "Delimitation Commission formed to redraw seats",
+          "summary": "The Law Ministry notified the commission on Wednesday. Retired Supreme Court judge Satish Chandra Sharma chairs it, with Chief Election Commissioner Gyanesh Kumar and state election commissioners as ex officio members, and it has two years to report. It will carry out the redrawing under the new Delimitation Act and bring in 33% reservation for women in the Lok Sabha and Assemblies by 2029.",
+          "whyItMatters": "The Lok Sabha could grow from 543 to as many as 850 seats, shifting political weight between states. Critics, including The Wire, have questioned the chair's impartiality.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.theweek.in/news/india/2026/12/31/delimitation-commission-constituted-justice-satish-chandra-sharma.html"
+        },
+        {
+          "headline": "Indian tax deadlines close today",
+          "summary": "Today is the last day to file a belated or revised income tax return for assessment year 2026-27; the late fee is 1,000 rupees for total income up to 5 lakh and 5,000 rupees above that. The FAST-DS 2026 disclosure scheme for small taxpayers' foreign assets also closes today.",
+          "whyItMatters": "Relevant to NRIs with Indian income to report. Check the Income Tax portal for your own case, as reports of later extensions are unclear.",
+          "category": "india",
+          "sourceUrl": "https://english.dainikjagranmpcg.com/top-stories/december-31-news-itr-deadline-global-updates-new-year/article-55431"
+        },
+        {
+          "headline": "Graduate visa: last day for two years",
+          "summary": "GOV.UK confirms that a Graduate visa applied for on or before today, 31 December 2026, lasts two years. Applications from 1 January 2027 get 18 months; PhD and other doctoral graduates still get three years.",
+          "whyItMatters": "Anyone eligible who wants the full two years must submit today. The visa cannot be extended.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/graduate-visa"
+        },
+        {
+          "headline": "Shortage lists switch at midnight; 10-year settlement from 27 January",
+          "summary": "Under HC 791, the Immigration Salary List closes and a new Temporary Shortage List of 28 occupation codes applies to sponsorship certificates issued from 1 January; certificates issued before then are judged under the old rules. A new credibility check on partner and child applications starts on 4 January. From 27 January the default Skilled Worker route to settlement becomes ten years, keeping five years for those paid at least 50,271 pounds by their sponsor, some health and education jobs, and transitional cases, who must apply within 28 days of reaching five years.",
+          "whyItMatters": "This is the biggest change to settlement for Indian Skilled Workers in years. Applications made before 27 January are decided under the current rules.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "No new immigration rule changes overnight",
+          "summary": "GOV.UK still lists HC 791 of 10 December 2026 as the latest Statement of Changes; nothing new has been published since.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
+        },
+        {
+          "headline": "Arsenal win at Fulham to go six points clear",
+          "summary": "Arsenal came from behind to win 2-1 at Fulham on Wednesday: Calvin Bassey scored early for Fulham before Piero Hincapie and Christos Tzolis replied before half-time. Arsenal have 41 points from 18 games, six ahead of Manchester City; Brighton are third and Liverpool fourth.",
+          "whyItMatters": "Arsenal host Ipswich on Saturday at 15:00; City play Tottenham on Sunday.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/"
+        },
+        {
+          "headline": "Liverpool hit five at 10-man Villa; Chelsea and United win",
+          "summary": "Liverpool came from 2-0 down to win 5-2 at Aston Villa after Tyrone Mings was sent off in the 40th minute. Chelsea won 4-0 at Ipswich and Manchester United beat Sunderland 2-0, while Newcastle and Nottingham Forest drew 2-2.",
+          "whyItMatters": "Fulham, Crystal Palace and Ipswich are now level on 13 points in the bottom three.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/"
+        },
+        {
+          "headline": "England add James Rew before the Cape Town decider",
+          "summary": "The third and final Test between South Africa and England starts on Sunday 3 January at Newlands with the series level at 1-1. England have added 22-year-old batter James Rew as cover after a century for the Lions earlier this month.",
+          "whyItMatters": "The result also matters for the World Test Championship table that India are chasing.",
+          "category": "sport",
+          "sourceUrl": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-add-batting-cover-ahead-of-third-south-africa-test"
+        },
+        {
+          "headline": "Artemis III fuelling test set for 6 January",
+          "summary": "With the Artemis III core stage and boosters at Launch Pad 39B, NASA will load about 733,000 gallons of propellant in a tanking test, with live coverage from 12:00 GMT on 6 January. The test checks fixes for the hydrogen leaks that delayed earlier missions.",
+          "whyItMatters": "Artemis III is now a crewed Earth-orbit docking test planned for 2027, with the first landing moved to Artemis IV in 2028.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+        },
+        {
+          "headline": "ISRO to open 2027 with an SSLV rideshare",
+          "summary": "ISRO's next listed launch is a Small Satellite Launch Vehicle mission from Sriharikota carrying AayulSAT-1A and other small satellites, expected in early January; no date has been confirmed. The first uncrewed Gaganyaan test flight is listed for the first quarter.",
+          "whyItMatters": "A clean SSLV flight would help India offer a cheaper, quicker ride to orbit for small satellites.",
+          "category": "space",
+          "sourceUrl": "https://rocketlaunch.org/launch-schedule/indian-space-research-organization"
+        },
+        {
+          "headline": "Wall Street falls a third day on Fed hike signals",
+          "summary": "Wednesday 30 December close: S&P 500 7,331.44 (-0.84%), Dow Jones 49,962.51 (-0.98%, -493 points), Nasdaq Composite 24,729.82 (-0.83%). Selling began before the minutes of the Fed's 8-9 December meeting, which showed most officials expect further rate rises in 2027; all 11 S&P sectors fell and Nvidia lost about 2.5%, while cybersecurity stocks rose.",
+          "whyItMatters": "The Dow has slipped back below 50,000 and the 10-year Treasury yield is near 5.07%. Today is the last session of 2026.",
+          "category": "markets",
+          "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        },
+        {
+          "headline": "FTSE 100 flat before a half-day finish",
+          "summary": "Wednesday 30 December close: FTSE 100 10,948.63 (+0.03%). Reckitt rose on its infant-formula settlement and RS Group fell 7.7% after a cyber incident. The London Stock Exchange closes early at 12:30 GMT today and is shut on Friday, reopening on Monday 4 January.",
+          "category": "markets",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-closes-at-10948-as-reckitt-gains-rs-group-slumps-7-7/"
+        },
+        {
+          "headline": "Sensex and Nifty LIVE: flat in thin final-day trade",
+          "summary": "LIVE, still trading at 12:00 IST (06:30 GMT) on 31 December: Sensex 81,523.59 (-0.03%), Nifty 50 25,084.85 (+0.02%). Metal stocks led early gains that faded, while banks were weaker and small caps fell about 0.9%. Wednesday's close was Sensex 81,546.42 and Nifty 25,078.65.",
+          "whyItMatters": "Indian markets close at 15:30 IST (10:00 GMT); lower oil prices are a help for India's import bill.",
+          "category": "markets",
+          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-evening",
       "type": "briefing",
@@ -693,155 +883,6 @@
           "whyItMatters": "The index is about 80 points below its record, so a strong reopening could set a new high before the year ends.",
           "category": "markets",
           "sourceUrl": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-28",
-      "generatedAt": "2026-12-28T18:51:37Z",
-      "title": "Evening Briefing · 28 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/3Wt9KP8bMD4K2xQ4VkMBf2",
-      "headlines": [
-        "US strikes a military site and naval shipyard in Havana; Cuba cuts its remaining diplomatic ties",
-        "Sheikh Hasina turned back at the Bangladesh border; she says she will try again on another date",
-        "Wall Street slips on the Cuba strike and new US chip curbs; Indian shares recover to close up about 0.4%",
-        "Another tanker hit near Hormuz, the seventh vessel struck since 24 December; Iran's mine claims unverified",
-        "India's V Pranav wins the World Rapid chess title, beating Praggnanandhaa in the last round"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 3
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 1
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 1
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 2
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 3
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "US launches a precision strike on Cuba",
-          "summary": "US F-35s hit a military facility and a naval shipyard in the Port of Havana at about 07:00 GMT, which the White House says housed attack drones and missiles. One person was reported injured. Trump warned of a far heavier attack if Cuba retaliates; US officials said no further strikes are planned unless it does.",
-          "whyItMatters": "It is a sharp escalation after weeks of rising US-Cuba tension, at a time when the US is already engaged in the Iran war.",
-          "category": "world",
-          "badge": "breaking",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-        },
-        {
-          "headline": "Cuba calls the attack unjustified and severs remaining ties with Washington",
-          "summary": "President Diaz-Canel said Cuba keeps its right to defend itself, put the armed forces on full readiness and urged the UN to press for peace. AP reports Havana has cut its remaining diplomatic ties and ordered US diplomats to leave.",
-          "whyItMatters": "Whether Havana responds militarily decides if this stays a one-off strike or becomes a wider conflict.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/"
-        },
-        {
-          "headline": "Hormuz: seventh vessel hit since Christmas Eve",
-          "summary": "UKMTO says a tanker was struck by an unknown projectile in the Strait of Hormuz; all crew are safe and the ship continued its voyage. Iran's claim that three more tankers hit mines is still not independently confirmed. Trump said the US has total control of the strait.",
-          "whyItMatters": "Repeated attacks keep shipping insurance and oil prices high; Brent was near 88 dollars today.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.tribuneindia.com/news/world/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe"
-        },
-        {
-          "headline": "UK says it was not involved in the Cuba strike and urges restraint",
-          "summary": "The government said it is concerned by the overnight events, played no part in the US operation and is talking to the US and regional partners to avoid escalation. The UK embassy in Havana stays open; the FCDO advises against all but essential travel to Cuba.",
-          "whyItMatters": "Britons with Cuba trips booked should check FCDO advice and their insurer.",
-          "category": "uk",
-          "badge": "update",
-          "sourceUrl": "https://www.lbc.co.uk/article/cuba-usa-trump-war-strikes-5HjdpyT_2/"
-        },
-        {
-          "headline": "Hasina denied entry at Benapole after Petrapole formalities",
-          "summary": "After completing Indian exit procedures at Petrapole, Sheikh Hasina was not allowed through by Bangladeshi authorities under PM Tarique Rahman's government. She said she will return on another date. India advised its nationals in Bangladesh to limit movement and avoid protests.",
-          "whyItMatters": "The stand-off puts India, which has hosted Hasina since 2024, in a delicate spot as Dhaka keeps demanding her extradition.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://www.nationalheraldindia.com/national/live-they-intended-to-overthrow-government-says-hasina-on-arrival-at-petrapole"
-        },
-        {
-          "headline": "No new UK immigration rule changes today",
-          "summary": "No new Statement of Changes, fee change or Home Office rules announcement has appeared since HC 791 was laid on 10 December 2026.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
-        },
-        {
-          "headline": "Skilled Worker settlement moves from 5 to 10 years on 27 January 2027",
-          "summary": "Under HC 791 the standard qualifying period for ILR on the Skilled Worker route doubles from 27 January. Five years stays open for some, including higher earners and certain care and public-sector workers, but they must apply within 28 days of reaching five years, and a refusal after 27 January cannot be retried on the five-year basis.",
-          "whyItMatters": "Indian Skilled Workers nearing five years should check now whether they qualify for the shorter route and plan the application date carefully.",
-          "category": "immigration",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
-        },
-        {
-          "headline": "Blundell's record hundred puts New Zealand 118 ahead at the MCG",
-          "summary": "New Zealand closed day three on 346-7 in reply to Australia's 228. Tom Blundell is 111 not out, the first New Zealander with three Test hundreds in Australia. New Zealand lead the four-Test series 1-0.",
-          "whyItMatters": "A win would give New Zealand a rare Test series victory in Australia with a match to spare.",
-          "category": "sport",
-          "badge": "update",
-          "sourceUrl": "https://www.skysports.com/cricket/news/13628017/new-zealand-take-118-run-lead-in-third-test-against-australia-as-tom-blundell-scores-record-making-century"
-        },
-        {
-          "headline": "V Pranav is World Rapid chess champion",
-          "summary": "The 20-year-old Indian grandmaster beat R Praggnanandhaa in 48 moves in the final round in Istanbul to finish unbeaten on 10 out of 13, half a point clear of Magnus Carlsen. He is the second Indian to win the title after Viswanathan Anand.",
-          "whyItMatters": "It adds a major senior title to his 2025 world junior crown and underlines India's depth in elite chess.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown"
-        },
-        {
-          "headline": "Premier League: United off the bottom, Joao Pedro hat-trick then injury",
-          "summary": "Manchester United beat Nottingham Forest 2-0 to move up to 17th. Chelsea won 3-1 at Coventry with a Joao Pedro hat-trick before he went off with a knee problem. After Arsenal's 1-1 at Palace, their lead over Manchester City is four points.",
-          "whyItMatters": "The title race has tightened over the festive period.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.clickondetroit.com/sports/2026/12/27/premier-league-joao-pedro-goes-from-joy-of-hat-trick-to-pain-of-injury-in-chelseas-win-at-coventry/"
-        },
-        {
-          "headline": "India close: Sensex 82,519.08 (+0.41%), Nifty 50 25,390.65 (+0.44%) at 15:30 IST",
-          "summary": "Both indices opened lower after cyber incidents at Bank of India and Axis Bank, then turned higher on buying in banks, IT and realty. Bank of India fell 1.8%; Yes Bank jumped about 7.7% on reports SMFG may raise its stake.",
-          "whyItMatters": "The recovery suggests the bank incidents were seen as contained, though high oil keeps India's import bill in focus.",
-          "category": "markets",
-          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/"
-        },
-        {
-          "headline": "US live, still trading: S&P 500 7,401.85 (-0.39%), Dow about 50,499 (-0.1%), Nasdaq about 24,988 (-0.8%) around 13:00 ET",
-          "summary": "Stocks fell from the open on the Cuba strike, with chipmakers sliding ahead of US curbs on Chinese access to advanced chips due Friday. Cruise lines and airlines also fell. Brent eased 0.7% to about 87.6 dollars and the 10-year Treasury yield was 5.04%.",
-          "whyItMatters": "It is a weak start to the year-end rally window, with Fed minutes due on Wednesday.",
-          "category": "markets",
-          "sourceUrl": "https://www.wdio.com/ap-top-news/us-stocks-fall-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/"
-        },
-        {
-          "headline": "FTSE 100 closed for the bank holiday; last close 10,946.32 (+0.36%) on Thursday 24 December",
-          "summary": "London was shut for the Boxing Day substitute holiday and reopens on Tuesday. Its last session was Thursday's half day, a sixth straight gain.",
-          "category": "markets",
-          "sourceUrl": "https://www.londonstockexchange.com/indices/ftse-100"
         }
       ]
     }
