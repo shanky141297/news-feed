@@ -1,7 +1,182 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-29T06:47:00Z",
+  "lastUpdated": "2026-12-29T18:52:39Z",
   "entries": [
+    {
+      "id": "2026-12-29-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29T18:52:39Z",
+      "title": "Evening Briefing · 29 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/U5eCJhCp9VWkfHXpzCeKo4",
+      "headlines": [
+        "UN chief condemns US strikes on Cuba at an emergency Security Council meeting; Trump says the US is not finished",
+        "UK says it cannot back the Cuba strikes: Ed Miliband says there is no evidence to justify them in international law",
+        "Indian seafarer killed in a drone attack on the tanker Ocean Freedom near Hormuz; India condemns it",
+        "Dhaka summons India's envoy over Hasina's failed border return and repeats its extradition demand",
+        "FTSE 100 notches a seventh straight gain at 10,945; Indian shares fall on expiry day; Wall Street lower in early afternoon"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 4
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "UN Security Council meets on the Cuba strikes; Guterres condemns them",
+          "summary": "At an emergency session on Tuesday, the UN Secretary-General called Monday's US strikes on Havana's port a breach of international law and urged diplomacy. US envoy Mike Waltz defended the action, while China and Russia condemned it; no vote was reported. Trump says the US is not finished, and Cuba has cut ties and halted migrant return flights.",
+          "whyItMatters": "Further strikes would widen a second US military front alongside the Gulf; Senate Democrats want written answers from the White House by 4 January.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "headline": "Russia and Ukraine to swap 700 prisoners on Wednesday",
+          "summary": "Ukraine's Davyd Arakhamia announced the exchange, set for the same day the second of three US-brokered 48-hour truces begins on Wednesday night. Zelensky repeated his warning that Russia has about 70 missiles ready for a large strike first.",
+          "whyItMatters": "The swap is the main sign of progress; diplomacy has so far brought no breakthrough on ending the war.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.wsbradio.com/news/business/russia-ukraine-set/7OFFSB3FEM4DFNH6GZDVDTWHTI/"
+        },
+        {
+          "headline": "More ship incidents in the Gulf; US says it destroyed a mine-laying drone",
+          "summary": "UKMTO reported a tanker hit by a projectile on Monday evening, causing a fire that was put out with no casualties, and a projectile exploding near another tanker south of Iraq's Al Faw. US Central Command says it destroyed an Iranian sea drone suspected of laying mines in Hormuz, and Iran says it will not talk until sanctions and the blockade are lifted.",
+          "whyItMatters": "Shipping risk keeps Brent near 90 dollars a barrel, feeding fuel prices and supporting oil shares in London.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+        },
+        {
+          "headline": "UK will not back the US strikes on Cuba",
+          "summary": "Foreign Secretary Ed Miliband said the government has seen no evidence that would justify the strikes under international law, and that Britain was not involved. The government says it is pushing for de-escalation and is in touch with the US and partners.",
+          "whyItMatters": "It is a rare public split with Washington on military action, as the UN and EU states urge restraint.",
+          "category": "uk",
+          "badge": "breaking",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"
+        },
+        {
+          "headline": "Snow and ice warning for Scotland on Wednesday; cold health alert in the south-east",
+          "summary": "The Met Office has a yellow snow and ice warning for much of the Highlands and parts of central Scotland from 03:00 to midnight on Wednesday, with up to 20cm possible above 400m. UKHSA has issued a yellow cold health alert for the south-east from 20:00 Wednesday to 08:00 Monday 4 January.",
+          "whyItMatters": "Expect travel disruption and possible power cuts in Scotland, and colder nights in the south over New Year.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.irishnews.com/news/uk/yellow-warning-for-snow-and-ice-issued-by-met-office-7JW365TZ4RNVFKWZZUT6LO52OI/"
+        },
+        {
+          "headline": "Indian seafarer killed in drone attack on a tanker near Hormuz",
+          "summary": "An Indian crew member died of his injuries after a drone hit the Antigua and Barbuda-flagged MV Ocean Freedom on Monday. The External Affairs Ministry condemned the attack and said the other 16 Indian seafarers are safe; the mission in the UAE is arranging repatriation of his remains.",
+          "whyItMatters": "Indians make up a large share of crews on Gulf shipping, so the attacks put Indian lives directly at risk.",
+          "category": "india",
+          "badge": "breaking",
+          "sourceUrl": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+        },
+        {
+          "headline": "Bangladesh summons India's envoy over Hasina's failed return",
+          "summary": "Dhaka summoned High Commissioner Dinesh Trivedi on Tuesday, called Monday's events at the border a carefully staged event and said India's role was a grave concern. It asked India to extradite Sheikh Hasina quickly; she reportedly went back to Delhi after about 90 minutes at the Indian immigration post.",
+          "whyItMatters": "Relations with Dhaka are at a low, with unrest in Bangladesh and pressure on New Delhi over Hasina's future.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://tbsnews.net/foreign-policy/dhaka-summons-indian-envoy-trivedi-over-situation-surrounding-hasinas-benapole-border"
+        },
+        {
+          "headline": "Parliament clears the Railways (Amendment) Bill",
+          "summary": "The Lok Sabha passed the bill by voice vote on Tuesday, a day after the Rajya Sabha. It sets a legal framework for high-speed rail, lets the Railway Protection Force fine offences such as stone-pelting, and brings deliberate train-wrecking under the NIA Act.",
+          "whyItMatters": "It gives the bullet-train project its own legal basis; it now needs presidential assent.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.greaterkashmir.com/national/parliament-approves-railways-amendment-bill-2026-12961774"
+        },
+        {
+          "headline": "Lok Sabha passes the anti-doping amendment",
+          "summary": "The National Anti-Doping (Amendment) Bill, already passed by the Rajya Sabha, cleared the Lok Sabha on Tuesday evening. Supplying or trafficking banned substances can bring up to five years in jail and a Rs 2 lakh fine, rising to ten years and Rs 5 lakh where athletes under 18 are involved.",
+          "whyItMatters": "It targets the people behind doping, not only athletes.",
+          "category": "india",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-29-lok-sabha-rajya-sabha-tribal-rights-bills-govt-agenda-nda-bjp-congress-opposition-india-discussion-enn26122900945"
+        },
+        {
+          "headline": "No new UK immigration rule changes today; HC 791 is still the latest",
+          "summary": "Nothing newer than the 10 December Statement of Changes (HC 791) turned up today. GOV.UK pages could not be opened directly this evening, so this rests on this morning's direct check and today's searches.",
+          "whyItMatters": "From 1 January 2027 the Immigration Salary List is deleted and the Temporary Shortage List shrinks to 28 roles, with CoS issued by 31 December decided under current rules. From 27 January settlement moves to a 10-year baseline, with a five-year route for some Skilled Workers earning at least 50,271 pounds.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://freemovement.org.uk/statement-of-changes-hc-791-earned-settlement/"
+        },
+        {
+          "headline": "MCG Test: Australia 87 ahead going into the final day",
+          "summary": "Australia closed day four on 233 for 4, a lead of 87 after trailing by 146 on first innings, with Steve Smith 64 not out and Josh Inglis on 30. Day five begins overnight UK time. AAP says a New Zealand win would bring their first series victory in Australia in 41 years.",
+          "whyItMatters": "Australia need to bat most of the day to save the match and keep the Trans-Tasman Trophy alive before Sydney.",
+          "category": "sport",
+          "badge": "update",
+          "sourceUrl": "https://sportnation.nz/article/blackcaps-move-in-for-mcg-kill-as-test-series-triumph-beckons"
+        },
+        {
+          "headline": "Third spacewalk wraps up the ISS cooling pump repair",
+          "summary": "NASA's Anil Menon and Canada's Joshua Kutryk carried out the station's 289th spacewalk on Tuesday to finish work on the cooling pump that failed on 21 December. The replacement was bolted on during Sunday's outing; today's tasks were stowing the failed unit and final clean-up.",
+          "whyItMatters": "The station has run on one cooling loop for over a week; NASA aims to restore both loops to full operation.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+        },
+        {
+          "headline": "FTSE 100 closes at 10,945.47, up 7.47 points (+0.07%)",
+          "summary": "London reopened after Christmas with a seventh straight gain (close 16:30 GMT, 29 Dec). BP rose 2.6% and Ithaca Energy 4% with oil, while Endeavour Mining fell 3.1% with gold and IAG lost 1.6% on Cuba-related flight bans. The FTSE 250 rose 0.6% to 24,906.46.",
+          "whyItMatters": "London shuts early on Thursday and is closed on Friday. PA's figures imply a previous close of 10,938.00, not the 10,946.32 quoted this morning.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.lbc.co.uk/article/bbbbe073ff0a40138e134fc705ec251f-5Hjdq2Z_2/"
+        },
+        {
+          "headline": "Sensex 82,181.98 (-0.41%), Nifty 50 25,274.85 (-0.46%) at the close",
+          "summary": "Selling in banks, IT stocks and Reliance pulled India lower on monthly F&O expiry day (close 15:30 IST, 29 Dec). Every NSE sector closed lower, PSU banks worst at about 1% down. Analysts pointed to crude near 91 dollars, the rupee near 93.5 to the dollar and the Cuba strike.",
+          "whyItMatters": "A weak rupee and high oil keep pressure on Indian shares as the year ends.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+        },
+        {
+          "headline": "Wall Street LIVE, still trading: S&P 500 -0.3%, Nasdaq -0.3%, Dow -72 points (-0.1%) at 11:35 ET",
+          "summary": "Big tech (Alphabet, Netflix, Micron) and airlines and cruise lines fell again after the Cuba strike, with about three in four S&P 500 stocks lower. Moderna led gains, up 6.2%. The 10-year Treasury yield rose to 5.06% after briefly touching 5.10%.",
+          "whyItMatters": "Yields above 5% and Fed minutes due Wednesday are weighing on tech; the S&P 500 is on course for a gain of about 8% this year.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.whec.com/ap-top-news/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-morning",
       "type": "briefing",

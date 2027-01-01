@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-30T06:46:44Z",
+  "entries": [
+    {
+      "id": "2026-12-30-morning",
+      "type": "briefing",
+      "edition": "morning",
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30T06:46:44Z",
+      "title": "Morning Briefing · 30 December 2026",
+      "artifactUrl": "https://claude.ai/artifact/KoGngwogKBZUYpEqHyoKRf",
+      "headlines": [
+        "UN Security Council takes no action on the US strikes on Cuba; Trump says the US will never seek permission to defend itself.",
+        "Russia and Ukraine begin a 1,400-prisoner swap; a New Year truce is due to start at 21:01 GMT tonight.",
+        "Two more tankers hit overnight, one in the Strait of Hormuz and one at a Saudi Red Sea refinery.",
+        "Graduate visa: Thursday 31 December is the last day to apply for two years; applications from 1 January get 18 months.",
+        "Rain forces a draw at the MCG, so New Zealand take a 1-0 lead into the SCG finale."
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 2
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Security Council takes no action on US strikes on Cuba",
+          "summary": "At an emergency UN Security Council meeting on Tuesday, several members said the US strikes on Cuba broke international law. The Council took no action, which was expected because the US has a veto. Secretary-General Guterres again condemned the strikes and urged restraint. Trump said the US would never seek permission to defend itself and that Secretary of State Rubio had been sent to deliver US terms to Havana. Cuba denies the weapons claims and its UN envoy said it was ready to fight.",
+          "whyItMatters": "With the UN unable to act and Washington leaving the door open to more strikes, the risk of further escalation in the Caribbean remains high.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
+        },
+        {
+          "headline": "Russia and Ukraine begin a 1,400-prisoner swap before the New Year truce",
+          "summary": "Ukraine said 700 prisoners would be exchanged on Wednesday. Trump said 700 from each side would be freed over Wednesday and Thursday, 1,400 in all, under terms agreed in Abu Dhabi. A New Year ceasefire is due to begin at 00:01 Moscow time on Thursday, which is 21:01 GMT tonight, with a further pause around Orthodox Christmas on 7 January. Kyiv warns Russia may launch a large missile strike before the truce starts.",
+          "whyItMatters": "The swap and the truce are the first real test of the Abu Dhabi talks. Accounts differ on how many prisoners move today and on the exact length of the January pause.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.wsls.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
+        },
+        {
+          "headline": "Two more tankers struck overnight, one at a Saudi Red Sea refinery",
+          "summary": "The UK's maritime security agency UKMTO said an unknown projectile hit a tanker in the Strait of Hormuz at about 20:30 GMT on Tuesday. A second tanker was hit at Saudi Arabia's Jazan refinery on the Red Sea at about 01:46 GMT on Wednesday. UKMTO said all crew were safe in both cases. Separately, Iran's navy said a tanker hit a mine in the eastern strait and caught fire; that claim is unconfirmed.",
+          "whyItMatters": "Attacks are no longer limited to the Gulf, which adds to the risk for shipping and for oil and gas supplies.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+        },
+        {
+          "headline": "UK tells the UN it \"cannot support\" the US strike on Cuba",
+          "summary": "At the Security Council, Britain's UN ambassador Dame Sarah MacIntosh said the UK could not support the US attack on Cuba, but she did not condemn it. That follows Prime Minister Andy Burnham's statement that the UK had seen no evidence to justify the strike.",
+          "whyItMatters": "London's stance is now on the formal UN record, publicly separating the UK from Washington's action.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
+        },
+        {
+          "headline": "38,460 tax returns filed over Christmas; deadline is 31 January",
+          "summary": "HMRC says 38,460 Self Assessment returns were filed over Christmas Eve, Christmas Day and Boxing Day, 1,025 more than last year. That included 4,906 on Christmas Day itself. The deadline to file 2025-26 returns and pay any tax owed is 31 January 2027.",
+          "whyItMatters": "Anyone with self-employed, rental or other untaxed income has about a month left before late-filing penalties apply.",
+          "category": "uk",
+          "sourceUrl": "https://uk.news.yahoo.com/nearly-5-000-people-filed-050000046.html"
+        },
+        {
+          "headline": "India rejects Dhaka's allegations over Hasina's failed return",
+          "summary": "India's Ministry of External Affairs called Bangladesh's charge that Sheikh Hasina's attempt to cross at Petrapole was a staged event baseless. It said the gates on the Bangladeshi side were locked while armed men threw stones into Indian territory, so Hasina chose to turn back. The ministry said she is free to go home and urged Dhaka to rein in groups that are worsening the atmosphere.",
+          "whyItMatters": "The row is pushing India-Bangladesh relations to a new low while Dhaka seeks her extradition, and New Delhi says that would need judicial consideration.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.indiatvnews.com/news/india/india-rejects-bangladesh-allegations-over-sheikh-hasina-failed-return-bid-says-she-is-free-to-go-home-2026-12-30-1063167"
+        },
+        {
+          "headline": "Parliament's short winter session ends today",
+          "summary": "The session that began on 21 December is due to end today after seven sittings. Both Houses have cleared the Railways (Amendment) Bill and the National Anti-Doping (Amendment) Bill, which brings criminal penalties for supplying and trafficking performance-enhancing drugs. The government also told Parliament that a strong El Nino could hurt wheat, mustard and lentil output through spring 2027.",
+          "whyItMatters": "The El Nino warning matters for food prices and inflation in the months ahead.",
+          "category": "india",
+          "sourceUrl": "https://ommcomnews.com/india-news/parliaments-winter-session-set-to-conclude-today/"
+        },
+        {
+          "headline": "Graduate visa: apply by Thursday 31 December for two years",
+          "summary": "GOV.UK confirms the Graduate visa lasts 2 years if you apply on or before 31 December 2026, and 18 months if you apply on or after 1 January 2027. PhD and other doctoral graduates still get 3 years. The application fee is 937 pounds, plus the Immigration Health Surcharge, usually 1,035 pounds a year.",
+          "whyItMatters": "The length depends on the date you apply, not when you graduate or get a decision. Indian students finishing UK degrees who are eligible now can lock in six extra months by applying tomorrow at the latest.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.gov.uk/graduate-visa"
+        },
+        {
+          "headline": "No new UK immigration rule changes overnight; Immigration Salary List ends after Thursday",
+          "summary": "The Home Office has not published any new Statement of Changes since HC 791 on 10 December. Under HC 791, the Immigration Salary List closes after 31 December, and the move of Skilled Worker settlement from 5 to 10 years starts on 27 January 2027.",
+          "whyItMatters": "Skilled Worker applications that rely on Immigration Salary List rates need to be submitted by Thursday.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Rain forces a draw at the MCG; New Zealand lead the series 1-0",
+          "summary": "Australia were bowled out for 346 in their second innings, leaving New Zealand 201 to win in 45 overs. Rain then took over, and the match was called off as a draw with New Zealand on 27 for 1. Nathan Smith took 6 for 77, Steve Smith made 84, and Tom Blundell won player of the match for his first-innings 112.",
+          "whyItMatters": "New Zealand need only to avoid defeat in the fourth Test at the SCG, starting Monday 4 January, to win their first series in Australia in 41 years.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://sportnation.nz/article/steve-smith-falls-short-of-ton-as-blackcaps-bowlers-fight-on-in-mcg-test"
+        },
+        {
+          "headline": "Man City held 0-0 at Everton, three points behind Arsenal",
+          "summary": "Manchester City drew 0-0 at Everton on Tuesday. They had a chance to cut Arsenal's lead to one point and instead stay second, three points behind the leaders.",
+          "whyItMatters": "City's dropped points hand Arsenal a little more breathing space at the top going into the new year.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.beinsports.com/en-us/soccer/premier-league/articles/manchester-city-held-to-a-goalless-draw-by-everton-dropping-two-points-in-the-premier-league-title-race-2026-12-29"
+        },
+        {
+          "headline": "Gaganyaan G1 orbital module passes its environmental tests",
+          "summary": "ISRO says the orbital module for G1, Gaganyaan's first uncrewed flight, has completed environmental testing at the U R Rao Satellite Centre in Bengaluru. The tests included vibration at about 1.5 times expected launch loads and thermal-vacuum cycling from minus 30 to plus 50 degrees Celsius. G1 is due to fly on the human-rated LVM3 in the first quarter of 2027 with the humanoid robot Vyommitra on board.",
+          "whyItMatters": "It is one of the last major ground milestones before India's first test flight of its crew spacecraft. Crewed flight is targeted for 2028.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://www.isro.gov.in/OrbitalModuleforG1.html"
+        },
+        {
+          "headline": "Wall Street slips as big tech pulls back again",
+          "summary": "At Tuesday's close the S&P 500 was at 7,393.40 (-0.34%), the Dow at 50,455.94 (-0.05%) and the Nasdaq Composite at 24,936.33 (-0.62%). Alphabet, Nvidia, Micron and Netflix fell, and the 10-year Treasury yield rose to 5.06%, close to a four-week high. Brent settled 0.9% lower at 89.37 dollars a barrel.",
+          "whyItMatters": "Yields above 5% are weighing on expensive tech stocks into year-end. Minutes of the Fed's December meeting are due today.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+        },
+        {
+          "headline": "FTSE 100 makes it seven gains in a row",
+          "summary": "The FTSE 100 closed Tuesday at 10,945.47, up 7.47 points (+0.07%), its seventh straight rise. BP (+2.6%) and Shell gained on higher oil prices, while gold miners such as Endeavour (-3.1%) and British Airways owner IAG (-1.6%) fell. London reopens at 08:00 GMT.",
+          "whyItMatters": "The index is near a one-year high, but the gains are getting smaller as the Cuba and Gulf tensions keep investors cautious.",
+          "category": "markets",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-extends-santa-rally-to-seven-sessions/"
+        },
+        {
+          "headline": "India LIVE, still trading: Sensex 82,892.62 (+0.86%), Nifty 50 25,469.20 (+0.77%) at 09:39 IST",
+          "summary": "Indian shares opened higher, helped by foreign investors, who bought 4,731 crore rupees of shares on Tuesday, by easing crude and by hopes of US-Iran diplomacy. Dixon Technologies fell more than 11%. A later Business Standard live-blog headline (time not confirmed) says the Sensex fell about 700 points from its high and the Nifty slipped back below 25,300, so check the close.",
+          "whyItMatters": "Both indices are still about 3 to 4% down for 2026, with two trading sessions left in the year.",
+          "category": "markets",
+          "badge": "update",
+          "sourceUrl": "https://hdfcsky.com/news/market-open-report-today-sensex-nifty-surge-after-positive-start-as-asia-oil-lift-sentiment"
+        },
+        {
+          "headline": "Asia mixed: Nikkei and Hang Seng up, Kospi down 1.6%",
+          "summary": "In Wednesday trading the Nikkei 225 was at 60,985.36 (+0.4%), the Hang Seng at 22,744.52 (+1.1%) and the Kospi at 5,153.39 (-1.6%), per AP. Brent eased 1.3% to 86.01 dollars. Japan and South Korea close on Thursday and reopen on 4 January.",
+          "whyItMatters": "Lower oil gives some relief to importers such as India, but chip stocks remain under pressure.",
+          "category": "markets",
+          "sourceUrl": "https://abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049"
+        }
+      ]
+    }
+  ]
+}
