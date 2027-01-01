@@ -1,7 +1,166 @@
 {
   "version": 1,
-  "lastUpdated": "2027-01-01T06:51:34Z",
+  "lastUpdated": "2027-01-01T18:51:52Z",
   "entries": [
+    {
+      "id": "2027-01-01-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01T18:51:52Z",
+      "title": "Evening Briefing · 1 January 2027",
+      "artifactUrl": "https://claude.ai/artifact/XRjspYf4mGR8AzWZmFmKPh",
+      "headlines": [
+        "Gurez avalanche toll climbs sharply: police count 72 bodies across the valley, with 10 still missing",
+        "Iran to host five regional foreign ministers on Sunday as Trump says he has not decided on new strikes",
+        "Sensex and Nifty end 2027's first session about 0.1% lower after cutting early losses; oil stays above 90 dollars",
+        "Storm Eric snow strands drivers on the A417 in Gloucestershire; amber cold health alerts in northern England until Monday",
+        "Bangladesh PM Tarique Rahman seeks a reset in ties with India in a New Year message to Narendra Modi"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 3
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 1
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 3
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 1
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 1
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 3
+        }
+      ],
+      "stories": [
+        {
+          "headline": "Iran to host regional foreign ministers on Sunday; Trump still undecided on strikes",
+          "summary": "Axios reports the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday 3 January, which Iran says shows its good faith. Trump said he has not decided whether to resume large-scale strikes and spoke to Qatar's emir about de-escalation. The cause of the overnight blasts near Bandar Abbas and Qeshm is still not established, and the US denies involvement.",
+          "whyItMatters": "Sunday's talks are the clearest diplomatic off-ramp so far. Iran's military says seven tankers hit mines near Hormuz, which Reuters could not verify, and shipping risk keeps Brent above 90 dollars.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://anewz.tv/world/world-news/28709/trump-says-no-decision-yet-on-how-to-proceed-with-iran-in-2027/news"
+        },
+        {
+          "headline": "Ukraine-Russia New Year truce nears its end after 700 prisoners are swapped",
+          "summary": "Both sides exchanged 350 prisoners of war on Thursday in a US and UAE mediated swap, with another of about 500 Ukrainians pencilled in for 7 January. Each side accuses the other of thousands of violations, mostly by drones, and Ukraine reports six civilians killed since the pause began, though one outlet says three. Long-range strikes have largely stopped.",
+          "whyItMatters": "Reports disagree on whether the truce ends at 21:01 GMT tonight or on 2 January; a further truce is planned around Orthodox Christmas.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+        },
+        {
+          "headline": "US Medicaid work requirements take effect",
+          "summary": "From today, adults aged 19 to 64 in the Medicaid expansion group must show 80 hours a month of work, volunteering, training or half-time study to keep cover, with exemptions for groups such as parents of under-14s. At least 26 states have chosen a grace period in which nobody can be removed until July.",
+          "whyItMatters": "The Congressional Budget Office expects about 2 million fewer insured Americans in 2027. Democrats take control of Congress on 3 January and have pledged to reverse the rules.",
+          "category": "world",
+          "badge": "update",
+          "sourceUrl": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+        },
+        {
+          "headline": "Storm Eric: snow strands drivers on the A417; cold alerts stay until Monday",
+          "summary": "By 9am the A417 at Birdlip Hill in Gloucestershire was closed in both directions with vehicles stuck in snow, and roads in south Wales were treacherous. The wind, ice and snow warnings ran out during the day as snow turned back to sleet and rain. No deaths or major power cuts have been reported.",
+          "whyItMatters": "UKHSA cold health alerts stay in force until 08:00 on Monday 4 January, at amber in Yorkshire and the Humber, the North West and the North East.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://uk.news.yahoo.com/storm-eric-brings-snow-rain-110016074.html"
+        },
+        {
+          "headline": "Gurez avalanche: police count 72 bodies across the valley as more villages are reached",
+          "summary": "Figures rose sharply through the day: the Army counted 30 dead this morning, Chief Minister Omar Abdullah said 36 with 20 to 25 missing at 18:37 IST, and by 20:31 IST police counted 72 bodies across five villages with 10 still missing. Army teams trekked through deep snow and IAF Chinooks are evacuating villagers. PM Modi announced 2 lakh rupees ex gratia for each bereaved family.",
+          "whyItMatters": "It is among Kashmir's deadliest avalanche disasters in decades. An inquiry has been ordered and the Bandipora forest officer attached after claims that mitigation work was refused.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://etvbharat.com/en/bharat/live-blog--gurez-avalanche-rescue-live-updates-january-1-2027-jammu-kashmir-army-rescue-helicopter-airlift-omar-abdullah-pm-modi-enn27010103227"
+        },
+        {
+          "headline": "Bangladesh PM Tarique Rahman seeks a fresh start with India",
+          "summary": "In a New Year Facebook post, Rahman called for a new horizon in relations with India and reportedly sent Narendra Modi a Jamdani kurta. It comes days after Dhaka summoned India's envoy over an alleged attempt by exiled former PM Sheikh Hasina to re-enter Bangladesh on 28 December.",
+          "whyItMatters": "Ties have been strained since Hasina's fall; a reset would matter for trade, border management and water-sharing talks.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://www.anews.com.tr/asia/2027/01/01/bangladesh-pm-seeks-reset-in-ties-with-india-in-new-year-message-to-modi"
+        },
+        {
+          "headline": "Delimitation Commission formally begins work",
+          "summary": "The new Delimitation Commission started functioning today, asked states to nominate associate members and opened official social media accounts.",
+          "whyItMatters": "It will redraw parliamentary and assembly seats, which could shift political weight between northern and southern states.",
+          "category": "india",
+          "badge": "update",
+          "sourceUrl": "https://enewsinsight.com/delimitation-commission-begins-functioning-seeks-nomination-of-associate-members/"
+        },
+        {
+          "headline": "No new immigration rule changes since this morning; next dates are 4 and 27 January",
+          "summary": "No Statement of Changes newer than HC 791 (10 December 2026) has appeared on GOV.UK, checked by search tonight. The HC 791 changes that took effect today stand: the Temporary Shortage List replaces the Immigration Salary List and the Graduate visa is now 18 months.",
+          "whyItMatters": "From 4 January caseworkers can test whether income in family applications is genuine. From 27 January the standard Skilled Worker route to settlement becomes ten years, with five years kept for those earning at least 50,271 pounds.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Darts: Ross Smith and Ryan Joyce set up a first-time semi-final",
+          "summary": "At the World Championship quarter-finals Ross Smith beat Gary Anderson 5-2 with a 102.47 average, and Ryan Joyce beat Alan Soutar 5-1. Tonight Luke Humphries plays Andrew Gilding and Luke Littler plays Rob Cross from 19:00 GMT.",
+          "whyItMatters": "A new name is guaranteed in Sunday's final at Alexandra Palace; the semi-finals are on Saturday evening.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.skysports.com/darts/news/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals"
+        },
+        {
+          "headline": "ISRO's PSLV return to flight: stacking under way, ground test due this week",
+          "summary": "ISRO began stacking PSLV-C63 at Sriharikota on 21 December to carry the TDS-01 technology satellite. A further ground test of the redesigned third stage is planned for the first week of January, and SSLV-D4 will fly that design first, with the PSLV launch targeted for the first quarter of 2027.",
+          "whyItMatters": "PSLV has failed twice in a row with third-stage problems; its return underpins ISRO's commercial launch plans. No major new space news broke today.",
+          "category": "space",
+          "badge": "update",
+          "sourceUrl": "https://newspaceeconomy.ca/2026/12/26/india-pslv-c63-stacking-return-to-flight-december-2026/"
+        },
+        {
+          "headline": "Sensex and Nifty trim early losses to close slightly lower",
+          "summary": "Friday 1 January close (15:30 IST): Sensex 82,154.55 (-94.64, -0.12%) and Nifty 50 25,275.50 (-34.40, -0.14%), recovering from falls of about 0.4% in early trade. Autos led, with Eicher Motors up 4.7% on December sales, while oil and gas, PSU banks and metals lagged.",
+          "whyItMatters": "Brent near 90 dollars is the main worry for an oil importer like India; foreign investors were net buyers on Thursday.",
+          "category": "markets",
+          "badge": "confirmed",
+          "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-january-1-2027-sensex-nifty-edge-lower-on-first-trading-day-of-2027-as-oil-boils"
+        },
+        {
+          "headline": "FTSE 100: closed today after a sixth straight yearly gain",
+          "summary": "London is shut for the New Year bank holiday. Last close, Thursday 31 December (half day, 12:30 GMT): FTSE 100 10,954.1, up 0.05%, for a 10.3% rise in 2026. Trading resumes on Monday 4 January.",
+          "whyItMatters": "Monday's open is London's first chance to react to the Iran tension and oil above 90 dollars.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.lse.co.uk/news/londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years-9vcbz3crbq3ptdq.html"
+        },
+        {
+          "headline": "Wall Street: closed today after a four-day slide to end 2026",
+          "summary": "US markets are closed for New Year's Day, so there are no live figures. Last close, Thursday 31 December (16:00 ET): S&P 500 7,265.61 (-0.90%), Dow Jones 49,520.78 (-0.88%), Nasdaq Composite 24,493.17 (-0.96%). Trading resumes on Monday 4 January.",
+          "whyItMatters": "High bond yields and dearer oil go into 2027 as the main pressures on US shares.",
+          "category": "markets",
+          "badge": "status",
+          "sourceUrl": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-morning",
       "type": "briefing",
@@ -542,182 +701,6 @@
           "whyItMatters": "Indian markets close at 15:30 IST (10:00 GMT); lower oil prices are a help for India's import bill.",
           "category": "markets",
           "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-30",
-      "generatedAt": "2026-12-30T18:46:18Z",
-      "title": "Evening Briefing · 30 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/CAGfvtZykGfKpHKshjr8QJ",
-      "headlines": [
-        "Russia and Ukraine swap 700 prisoners as a 48-hour New Year truce nears its 21:01 GMT start, after a heavy overnight barrage.",
-        "Iran claims six more tankers hit near Hormuz; UKMTO has confirmed two projectile strikes, with all crews safe.",
-        "Havana denies any talks with Washington as Trump says Rubio is delivering US terms; Democrats ready a war powers vote.",
-        "Sensex sheds 636 points and Nifty ends at 25,079 as an early rally fades; FTSE 100 notches an eighth straight gain.",
-        "UK house prices end 2026 down 0.1% on the year, Nationwide's first annual fall since early 2024."
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 4
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 1
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 3
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 2
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 1
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Russia and Ukraine swap 700 prisoners before the New Year truce",
-          "summary": "Russia's defence ministry says 350 Russian and 350 Ukrainian prisoners of war were exchanged on Wednesday, with a further batch due on Thursday under the US-brokered deal. A 48-hour ceasefire is due to begin at 21:01 GMT tonight. Overnight, Zelenskyy said Russia fired about 55 missiles and nearly 350 drones at energy, heating and water sites; one person was killed in Boryspil near Kyiv.",
-          "whyItMatters": "The truce is the second of three short holiday pauses the US has brokered, and a clean handover tonight would be the first real test of whether they hold.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
-        },
-        {
-          "headline": "223 miners trapped underground after blackout in Kryvyi Rih",
-          "summary": "Regional head Oleksandr Vilkul says 223 miners were stuck underground after the overnight strikes caused a complete power cut in Kryvyi Rih. Rescue work is under way. Ukrenergo has imposed emergency power cuts in Kyiv and nine other regions.",
-          "whyItMatters": "It shows how attacks on the grid ripple into industry and safety, hours before the ceasefire is meant to start.",
-          "category": "world",
-          "badge": "breaking",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
-        },
-        {
-          "headline": "Iran claims six more tankers hit near Hormuz; two strikes confirmed",
-          "summary": "Iran's navy says four tankers hit mines east of the Strait of Hormuz overnight, and the Revolutionary Guards say two more exploded on Wednesday; neither named the ships and the claims have not been independently verified. What is confirmed: UKMTO reported a tanker hit by a projectile in the strait late on Tuesday and another near Saudi Arabia's Jazan refinery early on Wednesday, with crews safe in both. Iran told shipping to use its designated routes.",
-          "whyItMatters": "Iran is asserting control of the world's main oil chokepoint, yet oil prices fell today, a sign traders doubt supply is being cut for now.",
-          "category": "world",
-          "badge": "unconfirmed",
-          "sourceUrl": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
-        },
-        {
-          "headline": "Cuba denies talks as Trump says Rubio is delivering US terms",
-          "summary": "Trump says he has sent Secretary of State Marco Rubio to deliver US terms to Havana and is in daily contact with Cuban leaders. Cuba's UN envoy says there have been no talks since the strikes and calls the weapons claims false. In Washington, Democrats, who take control of Congress on 3 January, plan a war powers resolution; a House vote around 5 January has been reported but not scheduled.",
-          "whyItMatters": "Trump has called Monday's strikes Phase 1, so whether talks are real decides whether there is a second phase, and Congress may try to constrain it.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
-        },
-        {
-          "headline": "House prices end 2026 down 0.1%, Nationwide's first annual fall since early 2024",
-          "summary": "Nationwide says prices fell 0.4% in December after a 0.2% drop in November, leaving the average home at 270,693 pounds and down 0.1% on the year. The North led with growth of 5.4%, while London fell 1.2% and the East Midlands 2.3%. Flats fell 1.2% over the year and now cost about 83% of a terraced home, a record low ratio.",
-          "whyItMatters": "Nationwide blames higher energy costs and mortgage rates linked to the Middle East conflict, calls it a pause rather than a slump, and expects a 1% rise in 2027.",
-          "category": "uk",
-          "badge": "confirmed",
-          "sourceUrl": "https://theintermediary.co.uk/2026/12/annual-house-price-growth-stalls-as-2026-draws-to-a-close-nationwide/"
-        },
-        {
-          "headline": "Indian seafarer killed in drone attack near Hormuz; MEA condemns it",
-          "summary": "Tudar Bellarmine Fernando died after a drone hit the MV Ocean Freedom, an Antigua and Barbuda-flagged ship with 17 Indian crew, on 28 December. The Ministry of External Affairs condemned the attack in the strongest terms and said the other 16 Indians are safe; the ship diverted to Khor Fakkan in the UAE. The attacker has not been identified.",
-          "whyItMatters": "Thousands of Indian sailors work Gulf routes, so the widening tanker war is a direct safety issue for India.",
-          "category": "india",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.nationpress.com/national/indian-seafarer-killed-in-hormuz-drone-attack"
-        },
-        {
-          "headline": "Parliament's winter session ends with an opposition walkout",
-          "summary": "The Lok Sabha was adjourned sine die at about 12:15 IST after seven sittings. Opposition MPs walked out of the Rajya Sabha over tribal issues. The Tobacco Board (Amendment) Bill was listed for the final day; the Railways and National Anti-Doping amendments had already cleared both Houses on Tuesday.",
-          "whyItMatters": "The anti-doping law brings jail terms of 5 to 10 years for supplying or trafficking performance-enhancing drugs once it receives presidential assent.",
-          "category": "india",
-          "badge": "update",
-          "sourceUrl": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-december-30-lok-sabha-rajya-sabha-tribal-rights-railway-bill-govt-nda-bjp-congress-opposition-india-discussion-enn26123000914"
-        },
-        {
-          "headline": "Modi calls 2026 the year India delivered",
-          "summary": "In a year-in-review post, the Prime Minister listed 7.9% real GDP growth in the second quarter, six trade deals including with the US and EU, trade pacts with the UK and Oman now in force, and the Kalpakkam fast breeder reactor reaching first criticality. He signed off with a call to go bigger in 2027.",
-          "category": "india",
-          "sourceUrl": "https://www.deccanherald.com/india/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year-4272060"
-        },
-        {
-          "headline": "No new immigration rule changes today",
-          "summary": "GOV.UK's Statements of Changes page still shows HC 791 of 10 December 2026 as the latest; nothing new was published today.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-        },
-        {
-          "headline": "Deadlines in the next four weeks: Graduate visa tomorrow, settlement change on 27 January",
-          "summary": "Already confirmed: Graduate visas applied for by tomorrow, 31 December, run for 2 years; from 1 January they run for 18 months (doctoral graduates keep 3). The Immigration Salary List closes on 1 January, replaced by a revised Temporary Shortage List to 31 July 2028. From 4 January family visas add a credibility check, with no change to the income threshold. From 27 January the Skilled Worker route to settlement moves from 5 to 10 years, with 5 years kept for some higher earners and those under transitional rules.",
-          "whyItMatters": "Indian graduates and Skilled Workers are the largest groups on these routes, so anyone near a threshold should check their dates now.",
-          "category": "immigration",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
-        },
-        {
-          "headline": "South Africa crush England by 191 runs to level the series",
-          "summary": "South Africa won the second Test, which finished on Tuesday, by 191 runs, with Kagiso Rabada and Anrich Nortje sharing eight wickets. England had won the first Test, so the series is 1-1 with a third Test to decide it in early January.",
-          "category": "sport",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-report"
-        },
-        {
-          "headline": "Seven Premier League games tonight; Arsenal at Fulham",
-          "summary": "Leaders Arsenal visit Fulham at 19:30 GMT, along with Man Utd v Sunderland, Newcastle v Nottingham Forest, Coventry v Brentford and Crystal Palace v Bournemouth. At 20:15, Aston Villa host Liverpool and Ipswich host Chelsea.",
-          "whyItMatters": "Arsenal can go six points clear of Manchester City, who drew at Everton on Tuesday.",
-          "category": "sport",
-          "sourceUrl": "https://www.squawka.com/en/news/how-to-watch-premier-league-tonight-30-12-2026/"
-        },
-        {
-          "headline": "Artemis III rocket core at the pad for a fuelling test",
-          "summary": "NASA rolled the Artemis III SLS core stage and boosters, without the upper stage, to Launch Pad 39B on Monday. The team will rehearse loading propellant in the coming days to check redesigned hydrogen line connections that leaked on earlier flights.",
-          "whyItMatters": "Fixing those leaks is one of the gates before NASA can set a date for the next crewed Moon mission.",
-          "category": "space",
-          "badge": "update",
-          "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
-        },
-        {
-          "headline": "FTSE 100 makes it eight gains in a row, closing at 10,948.63",
-          "summary": "The FTSE 100 closed at 10,948.63, up 3.16 points (+0.03%), while the FTSE 250 fell 0.5% to 24,778.56. Reckitt rose 1.5% after agreeing a settlement of up to 425 million dollars over infant-formula claims, and RS Group fell 7.7% after warning a cyber incident could cut revenue by up to 100 million pounds. Brent slipped to about 87 dollars.",
-          "whyItMatters": "London closes early tomorrow for New Year's Eve, with the index about 50 points short of 11,000.",
-          "category": "markets",
-          "sourceUrl": "https://www.share-talk.com/ftse-100-closes-at-10948-as-reckitt-gains-rs-group-slumps-7-7/"
-        },
-        {
-          "headline": "Sensex and Nifty fall for a second day as the morning rally fades",
-          "summary": "This morning's gains reversed: the Sensex closed at 81,546.42, down 635.55 points (-0.77%), and the Nifty 50 at 25,078.65, down 196.20 (-0.78%). Financials fell about 1.5% and metals more than 2%, led by HDFC Bank and BSE; Jio Financial lost 2.1% after a cyber incident at its payments bank. Realty and IT rose, and the rupee weakened to 93.67 per dollar.",
-          "whyItMatters": "Both indices are now down about 4% for 2026, and the Nifty is close to the 25,000 support level.",
-          "category": "markets",
-          "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
-        },
-        {
-          "headline": "Wall Street LIVE, still trading: lower ahead of Fed minutes",
-          "summary": "At 12:00 ET (17:00 GMT) the S&P 500 was near 7,347 (-0.6%) and the Dow down about 0.7%, with about 88% of S&P stocks lower. The Nasdaq Composite was last reported at 24,960.09 (+0.1%) around 10:35 ET, but the Nasdaq-100 had slipped 0.5% by noon. The 10-year yield is near 5.06% after nine straight rises, and WTI fell about 2.7% to 76.83 dollars after a surprise crude stock build.",
-          "whyItMatters": "Minutes of the Fed's December hike are out at 19:00 GMT; markets price a high chance of another rise in January.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-30"
         }
       ]
     }
