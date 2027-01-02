@@ -1,7 +1,201 @@
 {
   "version": 1,
-  "lastUpdated": "2027-01-02T06:47:41Z",
+  "lastUpdated": "2027-01-02T18:50:15Z",
   "entries": [
+    {
+      "id": "2027-01-02-evening",
+      "type": "briefing",
+      "edition": "evening",
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T18:50:15Z",
+      "title": "Evening Briefing · 2 January 2027",
+      "artifactUrl": "https://claude.ai/artifact/3ZySHCFHahegZaqhSNxMef",
+      "headlines": [
+        "Trump and Israel say Iran's supreme leader Mojtaba Khamenei was killed; Tehran denies it",
+        "Iran strikes across the Gulf and declares the Strait of Hormuz closed; Qatar halts LNG output",
+        "Burnham chairs COBR: UK not involved in the strikes and does not support them; Cyprus evacuates village by RAF Akrotiri",
+        "Modi chairs security cabinet as an Indian national is killed by interception debris in Dubai",
+        "Arsenal go seven points clear; markets face an oil shock when they reopen on Monday"
+      ],
+      "categories": [
+        {
+          "key": "world",
+          "label": "World",
+          "count": 4
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "count": 2
+        },
+        {
+          "key": "india",
+          "label": "India",
+          "count": 2
+        },
+        {
+          "key": "immigration",
+          "label": "UK immigration",
+          "count": 2
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "count": 4
+        },
+        {
+          "key": "space",
+          "label": "Space",
+          "count": 1
+        },
+        {
+          "key": "markets",
+          "label": "Markets",
+          "count": 4
+        }
+      ],
+      "stories": [
+        {
+          "headline": "US and Israel say Mojtaba Khamenei is dead; Iran denies it",
+          "summary": "Donald Trump says Iran's supreme leader was killed along with senior generals, and Israeli PM Gadi Eisenkot's office says he died in the opening strike on Mashhad. Iran has not confirmed: Revolutionary Guards commander Ahmad Vahidi dismissed the reports on state TV and Foreign Minister Abbas Araghchi says he is well.",
+          "whyItMatters": "A confirmed death would leave Iran without its top authority for the second time in a year. Treat the claim as unverified until Iran confirms it or shows him alive.",
+          "category": "world",
+          "badge": "unconfirmed",
+          "sourceUrl": "https://globalnews.ca/news/12212762/khamenei-dead-trump-claims/"
+        },
+        {
+          "headline": "Iran says Hormuz is closed; Qatar halts gas output",
+          "summary": "The Revolutionary Guards navy barred tankers from loading at Gulf and Gulf of Oman terminals from 13:30 GMT and threatened to strike terminals that break the order; Araghchi said the Strait is now closed. QatarEnergy suspended operations at Ras Laffan and Mesaieed, and loading appeared to halt at Fujairah and Sohar.",
+          "whyItMatters": "A large share of the world's oil and LNG passes through Hormuz, making this the biggest energy risk of the war so far for fuel and household bills in the UK and India.",
+          "category": "world",
+          "badge": "breaking",
+          "sourceUrl": "https://www.iranintl.com/en/202701028523"
+        },
+        {
+          "headline": "War spreads across the Gulf, with deaths in Saudi Arabia, Kuwait and Iraq",
+          "summary": "Saudi civil defence says missile debris killed 12 people south of Riyadh; three were killed in Kuwait and Iraq reports 42 dead without naming the attacker. The UAE says it engaged 21 ballistic missiles, six cruise missiles and 75 drones. Iran's health ministry counts 97 dead and 389 injured inside Iran; its emergency service says at least 161.",
+          "whyItMatters": "Iran is now hitting Gulf states that host US forces and millions of foreign workers, including many Indians.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "headline": "Democrats take over Congress on Sunday and vow to stop the war",
+          "summary": "Incoming House Speaker Hakeem Jeffries says Democrats will start with legislation to halt the conflict early next week, and incoming Senate leader Chuck Schumer says the war must end immediately. Republicans such as Senator Tom Cotton back the strikes.",
+          "whyItMatters": "Congress controls war funding, so a fight over war powers could limit how long Washington keeps up the campaign.",
+          "category": "world",
+          "badge": "developing",
+          "sourceUrl": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"
+        },
+        {
+          "headline": "Burnham: UK was not involved and does not support the strikes",
+          "summary": "After chairing COBR, the Prime Minister said Britain opposed the war from the start and wants sustained economic pressure on Iran instead of more military action. He condemned Iran's attacks, said it must never get a nuclear weapon and warned that more fighting would raise petrol, food and energy bills.",
+          "whyItMatters": "It is the clearest public split yet between London and Washington over Iran.",
+          "category": "uk",
+          "badge": "update",
+          "sourceUrl": "https://www.gov.uk/government/news/prime-ministers-statement-on-the-middle-east-2-january-2027"
+        },
+        {
+          "headline": "Cyprus evacuates village beside RAF Akrotiri after missile alert",
+          "summary": "Cyprus detected three ballistic missiles fired from Iran near the island; officials say two were intercepted and one fell into the sea, though the defence minister gave the reverse split. Akrotiri village was cleared as a precaution and British base authorities reported no initial signs of injuries or damage. An Iranian claim to have targeted the base is unverified.",
+          "whyItMatters": "The UK's main Mediterranean air base is in Iran's sights even though Britain took no part in the strikes.",
+          "category": "uk",
+          "badge": "developing",
+          "sourceUrl": "https://www.al-monitor.com/originals/2027/01/cyprus-intercepts-aerial-threats-amid-iran-conflict-orders-evacuation-near-uk-air"
+        },
+        {
+          "headline": "Modi chairs Cabinet Committee on Security over the Gulf crisis",
+          "summary": "S. Jaishankar held a morning review with officials and regional ambassadors before the PM chaired the security cabinet. Modi urged restraint and said the safety of Indians, including seafarers, is the top priority; the MEA has opened helplines and embassies issued advisories for Israel, Iran, the UAE and Oman.",
+          "whyItMatters": "Millions of Indians live in the Gulf and India imports most of its oil, so evacuation planning and fuel supply are now live questions.",
+          "category": "india",
+          "badge": "developing",
+          "sourceUrl": "https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2"
+        },
+        {
+          "headline": "Indian national killed by interception debris in Dubai",
+          "summary": "The UAE says one Indian was killed and others injured when debris from an intercepted Iranian projectile fell in Dubai's Nad Al Sheba area. Indian missions in the UAE have set up 24-hour emergency contacts.",
+          "whyItMatters": "It is the first reported Indian death in this round of fighting.",
+          "category": "india",
+          "badge": "breaking",
+          "sourceUrl": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "headline": "No new immigration rules today; more HC 791 changes start Monday 4 January",
+          "summary": "No Statement of Changes newer than HC 791 (10 December 2026) appears on GOV.UK. Its remaining general changes take effect on Monday, including the return of Transit Without Visa for air passengers with a valid Australian, Canadian, New Zealand or US visa, and tighter checks on financial evidence in family applications.",
+          "whyItMatters": "Indian travellers changing planes in the UK should check whether they qualify again from Monday.",
+          "category": "immigration",
+          "badge": "status",
+          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "headline": "Reminder: 10-year Skilled Worker settlement starts 27 January",
+          "summary": "From 27 January the standard wait for ILR on the Skilled Worker route rises from five to ten years. Five years remains for those paid at least £50,271 by their sponsor and for eligible public-sector roles at RQF level 6 and above, and many existing visa holders get one chance at five years if they apply within 28 days of reaching it.",
+          "whyItMatters": "Indian nationals are among the largest groups on this route; anyone near five years should check their dates now.",
+          "category": "immigration",
+          "badge": "confirmed",
+          "sourceUrl": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-10/hcws564"
+        },
+        {
+          "headline": "Odegaard double puts Arsenal seven points clear",
+          "summary": "Arsenal beat Ipswich 2-0 at the Emirates with Martin Odegaard scoring both. They lead second-placed Brighton by seven points and Manchester City by nine; City play Tottenham on Sunday.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://guardian.ng/sport/football/epl-arsenal-go-seven-points-clear-on-top/"
+        },
+        {
+          "headline": "Eight-goal thriller at Brentford; Brighton beat Man United",
+          "summary": "Brighton 4-2 Manchester United; Brentford 4-4 Crystal Palace with a deep stoppage-time equaliser from Axel Disasi; Liverpool 2-1 Coventry; Nottingham Forest 1-0 Fulham; Sunderland 0-1 Hull. Bournemouth v Aston Villa was still in play at the time of writing.",
+          "category": "sport",
+          "badge": "confirmed",
+          "sourceUrl": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-brentford-palace-forest-hull-january-2/"
+        },
+        {
+          "headline": "Cricket: England's series decider at Newlands starts Sunday",
+          "summary": "The third Test against South Africa begins at 08:30 GMT on Sunday with the series level at 1-1. Tonight Luke Littler and Luke Humphries meet in the World Darts Championship semi-finals.",
+          "category": "sport",
+          "sourceUrl": "https://www.espn.co.uk/cricket/series/24198/game/1525673/south-africa-vs-england-3rd-test-24198"
+        },
+        {
+          "headline": "India open ODI series against Zimbabwe in Kolkata on Sunday",
+          "summary": "Shreyas Iyer captains India in the first of three ODIs at Eden Gardens, with Sikandar Raza leading Zimbabwe; the later games are in Hyderabad on 6 January and Mumbai on 9 January.",
+          "category": "sport",
+          "sourceUrl": "https://www.outlookindia.com/sports/cricket/india-vs-zimbabwe-odis-2027-schedule-squads-live-streaming-all-you-need-to-know-ind-vs-zim"
+        },
+        {
+          "headline": "2027's big missions: Gaganyaan crew flight, Artemis III and Plato",
+          "summary": "ISRO has set 2027 for Gaganyaan-4, India's first crewed flight, planned as three astronauts on a three-day mission at about 400 km. NASA's Artemis III, now a 14-day low-Earth-orbit test of the SpaceX and Blue Origin landers, is also due, and ESA's Plato telescope is set for the first half of 2027.",
+          "whyItMatters": "A successful Gaganyaan flight would make India the fourth country to launch people on its own rocket.",
+          "category": "space",
+          "sourceUrl": "https://www.euronews.com/2027/01/02/space-2027-missions-technologies-and-trends-to-watch"
+        },
+        {
+          "headline": "Hormuz closure sets up an oil shock for Monday's open",
+          "summary": "All markets are closed for the weekend. Brent settled at $90.33 on Thursday, up 7.1%, and has not traded since the Strait was declared closed; oil futures reopen on Sunday evening UK time. India trades first on Monday from 03:45 GMT, then London at 08:00 and New York at 14:30.",
+          "whyItMatters": "Higher crude hits India hardest as a big importer and feeds UK petrol and energy prices.",
+          "category": "markets",
+          "badge": "developing",
+          "sourceUrl": "https://www.iranintl.com/en/202701028523"
+        },
+        {
+          "headline": "Sensex and Nifty dipped on Friday as crude rose",
+          "summary": "Friday 1 January close (15:30 IST): Sensex 82,154.55, down 94.64 (0.12%); Nifty 50 25,275.50, down 34.40 (0.14%). Autos and FMCG held up on December sales while oil and gas, PSU banks and metals lagged.",
+          "category": "markets",
+          "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-january-1-2027-sensex-nifty-edge-lower-on-first-trading-day-of-2027-as-oil-boils"
+        },
+        {
+          "headline": "FTSE 100 ended 2026 up 10.3%, reopens Monday",
+          "summary": "Thursday 31 December close (half day, 12:30 GMT): FTSE 100 10,954.1, up 5.5 (0.05%), a sixth straight yearly gain. London was shut on Friday for New Year's Day.",
+          "category": "markets",
+          "sourceUrl": "https://www.share-talk.com/ftse-100-closes-2026-at-10954-as-london-matches-historic-six-year-winning-streak/"
+        },
+        {
+          "headline": "Wall Street closed 2026 on a four-day slide",
+          "summary": "Thursday 31 December close (16:00 ET): S&P 500 7,265.61, down 0.90%; Dow Jones 49,520.78, down 0.88%; Nasdaq Composite 24,493.17, down 0.96%. Oil's jump on Iran reports hit airlines and tech, while copper miners rallied on a new 15% US copper tariff.",
+          "category": "markets",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-morning",
       "type": "briefing",
@@ -529,178 +723,6 @@
           "category": "markets",
           "badge": "developing",
           "sourceUrl": "https://hdfcsky.com/news/bse-nse-sensex-january-1-2027-open-report-sensex-nifty-kick-off-new-year-on-weak-note-as-crude-tops-90"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-evening",
-      "type": "briefing",
-      "edition": "evening",
-      "date": "2026-12-31",
-      "generatedAt": "2026-12-31T18:46:51Z",
-      "title": "Evening Briefing · 31 December 2026",
-      "artifactUrl": "https://claude.ai/artifact/W5TkMKfUVDSHFEcXkdV51p",
-      "headlines": [
-        "Wall Street slides on 2026's last day as oil jumps",
-        "New Year truce holds as Russia and Ukraine swap more prisoners",
-        "US 15% copper tariff starts tomorrow",
-        "FTSE 100 ends 2026 up 10.3%; Sensex and Nifty end the year lower",
-        "UK visa rules switch at midnight"
-      ],
-      "categories": [
-        {
-          "key": "world",
-          "label": "World",
-          "count": 3
-        },
-        {
-          "key": "uk",
-          "label": "UK",
-          "count": 1
-        },
-        {
-          "key": "india",
-          "label": "India",
-          "count": 2
-        },
-        {
-          "key": "immigration",
-          "label": "UK immigration",
-          "count": 3
-        },
-        {
-          "key": "sport",
-          "label": "Sport",
-          "count": 2
-        },
-        {
-          "key": "space",
-          "label": "Space",
-          "count": 1
-        },
-        {
-          "key": "markets",
-          "label": "Markets",
-          "count": 3
-        }
-      ],
-      "stories": [
-        {
-          "headline": "Trump weighs new Iran strikes, reports say; oil jumps about 6%",
-          "summary": "The New York Times reported that President Trump is considering renewed large-scale strikes on Iran as talks stall, with no final decision made; Axios and the Times said he held a national security meeting at Mar-a-Lago on Wednesday. Brent crude rose about 6% to near 89 to 90 dollars a barrel on Thursday.",
-          "whyItMatters": "A strike would break a fragile ceasefire and put Gulf shipping at risk. Dearer oil adds to inflation just as the Fed and the Bank of England are raising rates.",
-          "category": "world",
-          "badge": "developing",
-          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
-        },
-        {
-          "headline": "New Year truce in force as Russia and Ukraine swap more prisoners",
-          "summary": "The US-brokered 48-hour truce that began at midnight Moscow time runs until Friday night. After 350 prisoners from each side were exchanged on Wednesday, the same number again was due to be swapped on Thursday via Belarus. A third truce is planned for 6 to 8 January, with a 500-for-500 swap around 7 January.",
-          "whyItMatters": "Hours before the truce, Russian strikes cut water and power in parts of Kyiv, and Russian officials said a Ukrainian drone strike killed 19 in Lgov. Trump says he spoke to Putin on Wednesday; another round of talks is planned in Abu Dhabi next month, with no breakthrough on core issues.",
-          "category": "world",
-          "badge": "update",
-          "sourceUrl": "https://www.usnews.com/news/world/articles/2026-12-31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners"
-        },
-        {
-          "headline": "US 15% tariff on refined copper takes effect tomorrow",
-          "summary": "The White House announced late on Wednesday a 15% tariff on imports of refined copper from 1 January 2027, rising to 30% in 2028, citing national security. Copper futures jumped about 10% to around 6 dollars a pound, Freeport-McMoRan rose about 12%, and Antofagasta, Glencore and Anglo American gained 5 to 6% in London.",
-          "whyItMatters": "Copper goes into power grids, electric cars and data centres, so the tariff raises costs for US manufacturers and shifts trade flows from producers such as Chile.",
-          "category": "world",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
-        },
-        {
-          "headline": "New Year's Day snow warning widened to south of London",
-          "summary": "The Met Office updated its yellow snow warning for 03:00 to 15:00 on Friday at 09:58 on Thursday to take in higher ground south of London, including parts of Greater London, Surrey, Kent and West Sussex, as well as South Wales, the South West, the Midlands and parts of eastern England. Up to 2 to 5cm is possible above 100 to 150m and up to 10cm above 300m; Storm Eric brings gusts of 60 to 70mph to Devon and Cornwall from 03:00 to noon.",
-          "whyItMatters": "Road, rail and air journeys on New Year's Day could be delayed, and the UKHSA cold-health alert for England runs until 08:00 on Monday.",
-          "category": "uk",
-          "badge": "update",
-          "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings"
-        },
-        {
-          "headline": "IAF airlifts 195 people as snow and avalanches hit J&K and Ladakh",
-          "summary": "Indian Air Force helicopters have evacuated 195 civilians and dropped 580kg of rations. Three more bodies were recovered at Minamarg in Ladakh, taking the death toll there to seven, and officials count 23 weather-related deaths in Jammu and Kashmir over four days. Srinagar airport is set to resume night flights.",
-          "whyItMatters": "Heavy snow has cut roads and supplies across the region, and rescue work is continuing.",
-          "category": "india",
-          "badge": "developing",
-          "sourceUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752"
-        },
-        {
-          "headline": "Adani rejects Rahul Gandhi's Adivasi land claim",
-          "summary": "The Adani Group rejected the Congress leader's claim that 1.5 lakh acres of Adivasi land went to the group, saying a Congress list of 44 projects covering 1,46,690 acres wrongly treats project areas as land Adani owns.",
-          "whyItMatters": "The row keeps corporate land deals at the centre of opposition campaigning ahead of the 2027 state elections.",
-          "category": "india",
-          "sourceUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752"
-        },
-        {
-          "headline": "At midnight: Temporary Shortage List starts, Graduate visa drops to 18 months",
-          "summary": "Under HC 791 the Immigration Salary List closes and the Temporary Shortage List of 28 occupations, running until 31 July 2028, applies to sponsorship certificates issued from 1 January. Graduate visa applications made from 1 January get 18 months instead of two years; doctoral graduates still get three years.",
-          "whyItMatters": "Indian graduates who apply for the Graduate visa on or before today keep the two-year grant. Existing Skilled Workers in occupations formerly on the salary list can still extend or change jobs, but not in occupations removed from the new list.",
-          "category": "immigration",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
-        },
-        {
-          "headline": "No new immigration rules today; 10-year settlement still due 27 January",
-          "summary": "GOV.UK still lists HC 791 of 10 December 2026 as the latest Statement of Changes. Already-confirmed dates: a credibility check on partner and child applications from 4 January, and a 10-year default route to settlement for Skilled Workers from 27 January, with five years kept for those paid at least 50,271 pounds and for transitional cases.",
-          "category": "immigration",
-          "badge": "status",
-          "sourceUrl": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-        },
-        {
-          "headline": "Earned settlement: further changes still only proposals",
-          "summary": "A three-year route for the highest earners, best-years earnings tests, a shorter route for people with a recognised British connection and wider English, debt and compliance requirements come from the earned settlement consultation and are not yet in the rules. HC 791 says more changes and details are expected during 2027.",
-          "whyItMatters": "Anyone planning an ILR application should go by the rules in force on the date they apply, not by these proposals.",
-          "category": "immigration",
-          "badge": "proposal",
-          "sourceUrl": "https://www.fragomen.com/insights/united-kingdom-new-immigration-rules-introduce-phased-settlement-reforms-revised-temporary-shortage-list-and-transitional-protections.html"
-        },
-        {
-          "headline": "England call up Leach and Pope before the Cape Town decider",
-          "summary": "Before the third Test against South Africa at Newlands from Sunday 3 January, with the series at 1-1, England have summoned spinner Jack Leach as cover for uncapped Liam Patterson-White and recalled Ollie Pope as cover, after adding James Rew. A spinner is almost certain to play; seamer Sonny Baker, who has a sore heel, could make way, and Jamie Smith's place at No 3 is under scrutiny after 9 runs in two innings.",
-          "whyItMatters": "England were beaten by 191 runs at Centurion, so new coach Stephen Fleming's selection for the decider is under close watch.",
-          "category": "sport",
-          "badge": "update",
-          "sourceUrl": "https://www.sowetan.co.za/sport/2026-12-31-england-ponder-changes-for-series-deciding-third-test-against-proteas/"
-        },
-        {
-          "headline": "Premier League's New Year round opens with Leeds v Everton",
-          "summary": "Leeds host Everton at 20:00 on Friday. On Saturday Brighton play Manchester United at 12:30, leaders Arsenal host Ipswich and Liverpool host Coventry, and Bournemouth meet Aston Villa at 17:30. Chelsea play Newcastle at 14:00 and Manchester City host Tottenham at 16:30 on Sunday.",
-          "whyItMatters": "Arsenal go in six points clear, so the chasing clubs need wins to keep pace.",
-          "category": "sport",
-          "sourceUrl": "https://www.newshub.co.uk/sport/2026/12/31/premier-league-new-year-fixtures-2027-kick-off-times-and-tv/"
-        },
-        {
-          "headline": "ISRO plans about 14 launches in 2027; first uncrewed Gaganyaan in early 2027",
-          "summary": "ISRO chairman V Narayanan said the agency is aiming for about 14 satellite launches in 2027, including two navigation satellites. The first of three uncrewed Gaganyaan flights, carrying a half-humanoid robot, is targeted for the first quarter, and the first crewed flight for the end of 2028. He also said ISRO will not be privatised.",
-          "whyItMatters": "This sets India's space calendar for 2027 and confirms the crewed Gaganyaan flight is now a 2028 goal.",
-          "category": "space",
-          "badge": "update",
-          "sourceUrl": "https://www.business-standard.com/technology/tech-news/pvt-sector-participation-to-drive-india-s-space-ambitions-isro-chief-126123101244_1.html"
-        },
-        {
-          "headline": "FTSE 100 ends 2026 up 10.3%, a record-equalling sixth yearly gain",
-          "summary": "Thursday 31 December close (half-day session, 12:30 GMT): FTSE 100 10,954.15, up 5.52 points (+0.05%), a ninth straight daily rise and about 24 points short of the 9 December record. Miners rose on the US copper tariff and oil majors on dearer crude; for the year Shell gained about 43% and BP about 35%.",
-          "whyItMatters": "Six annual gains in a row match the 1984 to 1989 run. London is closed on Friday and reopens on Monday 4 January.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.lse.co.uk/news/londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years-9vcbz3crbq3ptdq.html"
-        },
-        {
-          "headline": "Sensex and Nifty rise 0.9% but close 2026 lower",
-          "summary": "Thursday 31 December close (15:30 IST, 10:00 GMT): Sensex 82,249.19, up 702.77 (+0.86%); Nifty 50 25,309.90, up 231.25 (+0.92%). Metal, auto and financial shares led after the RBI said bank asset quality should stay stable; pharma fell.",
-          "whyItMatters": "Both indices still lost about 3% in 2026, ending a decade-long run of yearly gains, as foreign investors pulled out about 11 billion dollars and the rupee closed at 93.46 to the dollar.",
-          "category": "markets",
-          "badge": "confirmed",
-          "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
-        },
-        {
-          "headline": "Wall Street LIVE: down about 1.2% on the year's final session",
-          "summary": "Still trading at 13:33 ET (18:33 GMT): S&P 500 7,241.60 (-1.23%), Dow Jones 49,374.35 (-1.18%), Nasdaq Composite 24,381.65 (-1.41%). Oil's jump on the Iran reports, a 10-year Treasury yield near 5.2% (its highest since October) and hawkish Fed minutes weighed; airlines fell while copper miners rose.",
-          "whyItMatters": "Even with this drop the S&P 500 is on course for a gain of roughly 6% in 2026. US markets close at 21:00 GMT and are shut on Friday.",
-          "category": "markets",
-          "badge": "developing",
-          "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
         }
       ]
     }
